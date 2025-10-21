@@ -1,0 +1,978 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\di\\container\\appcontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\di\\container\\appcontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\di\\container\\idimodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\di\\container\\idimodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\util\\mock\\apimockclientfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\util\\mock\\apimockclientfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\util\\mock\\testdispatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\util\\mock\\testdispatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\util\\dispatcher\\dispatcherimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\util\\dispatcher\\dispatcherimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\util\\crypto\\cryptoserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\util\\crypto\\cryptoserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\util\\mock\\mockauthenticationhttpmessagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\util\\mock\\mockauthenticationhttpmessagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\util\\mock\\mockcryptoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\util\\mock\\mockcryptoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\util\\mock\\mockwishlisthttpmessagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\util\\mock\\mockwishlisthttpmessagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\util\\mock\\mockdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\util\\mock\\mockdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\util\\mock\\mockproducthttpmessagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\util\\mock\\mockproducthttpmessagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\util\\mock\\mockhttpmessagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\util\\mock\\mockhttpmessagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\util\\extension\\observablevalidatorextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\util\\extension\\observablevalidatorextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\util\\dispatcher\\idispatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\util\\dispatcher\\idispatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\util\\api\\apiservicebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\util\\api\\apiservicebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\util\\api\\apiservicelogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\util\\api\\apiservicelogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\util\\api\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\util\\api\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\util\\api\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\util\\api\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\util\\api\\apiexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\util\\api\\apiexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CF97530-B3D7-4E7F-AFF6-E37963786984}|Core.Tests\\Core.Tests.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core.tests\\pocketgoodsdatabasecontexttest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CF97530-B3D7-4E7F-AFF6-E37963786984}|Core.Tests\\Core.Tests.csproj|solutionrelative:core.tests\\pocketgoodsdatabasecontexttest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CF97530-B3D7-4E7F-AFF6-E37963786984}|Core.Tests\\Core.Tests.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core.tests\\core.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4CF97530-B3D7-4E7F-AFF6-E37963786984}|Core.Tests\\Core.Tests.csproj|solutionrelative:core.tests\\core.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\pocketgoods\\pocketgoods.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|solutionrelative:pocketgoods\\pocketgoods.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\local\\database\\pocketgoodsdatabasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\local\\database\\pocketgoodsdatabasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\util\\api\\resource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\util\\api\\resource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\mapper\\paginationmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\mapper\\paginationmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\mapper\\wishlistmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\mapper\\wishlistmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\util\\extension\\stringextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\util\\extension\\stringextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\domain\\model\\pagination\\searchpaginationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\domain\\model\\pagination\\searchpaginationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\mapper\\usermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\mapper\\usermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\mapper\\productmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\mapper\\productmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\mapper\\appsettingsmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\mapper\\appsettingsmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\mapper\\imagemapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\mapper\\imagemapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\local\\entity\\productentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\local\\entity\\productentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\local\\database\\localobservable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\local\\database\\localobservable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\local\\entity\\wishlistitementity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\local\\entity\\wishlistitementity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\local\\entity\\userentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\local\\entity\\userentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\local\\entity\\imageentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\local\\entity\\imageentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\local\\entity\\appsettingsentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\local\\entity\\appsettingsentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\domain\\model\\pagination\\paginationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\domain\\model\\pagination\\paginationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\domain\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\domain\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\domain\\model\\wishlistitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\domain\\model\\wishlistitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\domain\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\domain\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\domain\\model\\productpreview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\domain\\model\\productpreview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\domain\\model\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\domain\\model\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\domain\\model\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\domain\\model\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\remote\\dto\\pagination\\searchpaginationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\remote\\dto\\pagination\\searchpaginationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\remote\\dto\\pagination\\paginationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\remote\\dto\\pagination\\paginationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\remote\\dto\\pagination\\paginationlinksdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\remote\\dto\\pagination\\paginationlinksdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\remote\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\remote\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\remote\\dto\\pagination\\paginationmetadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\remote\\dto\\pagination\\paginationmetadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\remote\\dto\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\remote\\dto\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\remote\\dto\\wishlistresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\remote\\dto\\wishlistresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\remote\\dto\\wishlistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\remote\\dto\\wishlistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\remote\\dto\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\remote\\dto\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\remote\\dto\\productpreviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\remote\\dto\\productpreviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\data\\remote\\dto\\imagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\data\\remote\\dto\\imagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 444,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppContainer.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\DI\\Container\\AppContainer.cs",
+              "RelativeDocumentMoniker": "Core\\DI\\Container\\AppContainer.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\DI\\Container\\AppContainer.cs*",
+              "RelativeToolTip": "Core\\DI\\Container\\AppContainer.cs*",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:28:03.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IDIModule.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\DI\\Container\\IDIModule.cs",
+              "RelativeDocumentMoniker": "Core\\DI\\Container\\IDIModule.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\DI\\Container\\IDIModule.cs",
+              "RelativeToolTip": "Core\\DI\\Container\\IDIModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:26:02.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TestDispatcher.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Mock\\TestDispatcher.cs",
+              "RelativeDocumentMoniker": "Core\\Util\\Mock\\TestDispatcher.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Mock\\TestDispatcher.cs",
+              "RelativeToolTip": "Core\\Util\\Mock\\TestDispatcher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:20:48.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MockCryptoService.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Mock\\MockCryptoService.cs",
+              "RelativeDocumentMoniker": "Core\\Util\\Mock\\MockCryptoService.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Mock\\MockCryptoService.cs",
+              "RelativeToolTip": "Core\\Util\\Mock\\MockCryptoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:11:04.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MockWishlistHttpMessageHandler.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Mock\\MockWishlistHttpMessageHandler.cs",
+              "RelativeDocumentMoniker": "Core\\Util\\Mock\\MockWishlistHttpMessageHandler.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Mock\\MockWishlistHttpMessageHandler.cs",
+              "RelativeToolTip": "Core\\Util\\Mock\\MockWishlistHttpMessageHandler.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAUwH8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T13:43:13.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MockAuthenticationHttpMessageHandler.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Mock\\MockAuthenticationHttpMessageHandler.cs",
+              "RelativeDocumentMoniker": "Core\\Util\\Mock\\MockAuthenticationHttpMessageHandler.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Mock\\MockAuthenticationHttpMessageHandler.cs",
+              "RelativeToolTip": "Core\\Util\\Mock\\MockAuthenticationHttpMessageHandler.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T10:50:27.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApiMockClientFactory.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Mock\\ApiMockClientFactory.cs",
+              "RelativeDocumentMoniker": "Core\\Util\\Mock\\ApiMockClientFactory.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Mock\\ApiMockClientFactory.cs",
+              "RelativeToolTip": "Core\\Util\\Mock\\ApiMockClientFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T10:07:42.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MockData.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Mock\\MockData.cs",
+              "RelativeDocumentMoniker": "Core\\Util\\Mock\\MockData.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Mock\\MockData.cs",
+              "RelativeToolTip": "Core\\Util\\Mock\\MockData.cs",
+              "ViewState": "AgIAANYAAAAAAAAAAAAvwOYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T18:47:39.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CryptoServiceImpl.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Crypto\\CryptoServiceImpl.cs",
+              "RelativeDocumentMoniker": "Core\\Util\\Crypto\\CryptoServiceImpl.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Crypto\\CryptoServiceImpl.cs",
+              "RelativeToolTip": "Core\\Util\\Crypto\\CryptoServiceImpl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T08:11:41.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DispatcherImpl.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Dispatcher\\DispatcherImpl.cs",
+              "RelativeDocumentMoniker": "Core\\Util\\Dispatcher\\DispatcherImpl.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Dispatcher\\DispatcherImpl.cs",
+              "RelativeToolTip": "Core\\Util\\Dispatcher\\DispatcherImpl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T08:35:10.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MockProductHttpMessageHandler.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Mock\\MockProductHttpMessageHandler.cs",
+              "RelativeDocumentMoniker": "Core\\Util\\Mock\\MockProductHttpMessageHandler.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Mock\\MockProductHttpMessageHandler.cs",
+              "RelativeToolTip": "Core\\Util\\Mock\\MockProductHttpMessageHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIcAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T10:18:05.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MockHttpMessageHandler.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Mock\\MockHttpMessageHandler.cs",
+              "RelativeDocumentMoniker": "Core\\Util\\Mock\\MockHttpMessageHandler.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Mock\\MockHttpMessageHandler.cs",
+              "RelativeToolTip": "Core\\Util\\Mock\\MockHttpMessageHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T10:01:13.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ObservableValidatorExtension.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Extension\\ObservableValidatorExtension.cs",
+              "RelativeDocumentMoniker": "Core\\Util\\Extension\\ObservableValidatorExtension.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Extension\\ObservableValidatorExtension.cs",
+              "RelativeToolTip": "Core\\Util\\Extension\\ObservableValidatorExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T08:48:37.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IDispatcher.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Dispatcher\\IDispatcher.cs",
+              "RelativeDocumentMoniker": "Core\\Util\\Dispatcher\\IDispatcher.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Dispatcher\\IDispatcher.cs",
+              "RelativeToolTip": "Core\\Util\\Dispatcher\\IDispatcher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T08:33:40.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ApiServiceBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Api\\ApiServiceBuilder.cs",
+              "RelativeDocumentMoniker": "Core\\Util\\Api\\ApiServiceBuilder.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Api\\ApiServiceBuilder.cs",
+              "RelativeToolTip": "Core\\Util\\Api\\ApiServiceBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T21:06:12.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ApiServiceLogger.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Api\\ApiServiceLogger.cs",
+              "RelativeDocumentMoniker": "Core\\Util\\Api\\ApiServiceLogger.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Api\\ApiServiceLogger.cs",
+              "RelativeToolTip": "Core\\Util\\Api\\ApiServiceLogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T20:27:52.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Api\\ApiService.cs",
+              "RelativeDocumentMoniker": "Core\\Util\\Api\\ApiService.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Api\\ApiService.cs",
+              "RelativeToolTip": "Core\\Util\\Api\\ApiService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAjwAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T19:31:57.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Api\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "Core\\Util\\Api\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Api\\ApiResponse.cs",
+              "RelativeToolTip": "Core\\Util\\Api\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T19:30:13.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ApiException.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Api\\ApiException.cs",
+              "RelativeDocumentMoniker": "Core\\Util\\Api\\ApiException.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Api\\ApiException.cs",
+              "RelativeToolTip": "Core\\Util\\Api\\ApiException.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T19:26:30Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PocketGoodsDatabaseContextTest.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core.Tests\\PocketGoodsDatabaseContextTest.cs",
+              "RelativeDocumentMoniker": "Core.Tests\\PocketGoodsDatabaseContextTest.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core.Tests\\PocketGoodsDatabaseContextTest.cs",
+              "RelativeToolTip": "Core.Tests\\PocketGoodsDatabaseContextTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T11:02:31.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PocketGoods.csproj",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\PocketGoods.csproj",
+              "RelativeDocumentMoniker": "PocketGoods\\PocketGoods.csproj",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\PocketGoods.csproj",
+              "RelativeToolTip": "PocketGoods\\PocketGoods.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-19T10:57:29.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Core.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core.Tests\\Core.Tests.csproj",
+              "RelativeDocumentMoniker": "Core.Tests\\Core.Tests.csproj",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core.Tests\\Core.Tests.csproj",
+              "RelativeToolTip": "Core.Tests\\Core.Tests.csproj",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-19T10:57:15.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PocketGoodsDatabaseContext.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Local\\Database\\PocketGoodsDatabaseContext.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Local\\Database\\PocketGoodsDatabaseContext.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Local\\Database\\PocketGoodsDatabaseContext.cs",
+              "RelativeToolTip": "Core\\Data\\Local\\Database\\PocketGoodsDatabaseContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwBAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T18:20:52.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Resource.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Api\\Resource.cs",
+              "RelativeDocumentMoniker": "Core\\Util\\Api\\Resource.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Api\\Resource.cs",
+              "RelativeToolTip": "Core\\Util\\Api\\Resource.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T10:05:06.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PaginationMapper.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Mapper\\PaginationMapper.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Mapper\\PaginationMapper.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Mapper\\PaginationMapper.cs",
+              "RelativeToolTip": "Core\\Data\\Mapper\\PaginationMapper.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAiwCQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:53:06.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "StringExtension.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Extension\\StringExtension.cs",
+              "RelativeDocumentMoniker": "Core\\Util\\Extension\\StringExtension.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Extension\\StringExtension.cs",
+              "RelativeToolTip": "Core\\Util\\Extension\\StringExtension.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:47:50.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UserMapper.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Mapper\\UserMapper.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Mapper\\UserMapper.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Mapper\\UserMapper.cs",
+              "RelativeToolTip": "Core\\Data\\Mapper\\UserMapper.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAkwCkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:45:24.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "WishlistMapper.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Mapper\\WishlistMapper.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Mapper\\WishlistMapper.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Mapper\\WishlistMapper.cs",
+              "RelativeToolTip": "Core\\Data\\Mapper\\WishlistMapper.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAqwEsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:35:22.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SearchPaginationResponse.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Domain\\Model\\Pagination\\SearchPaginationResponse.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Model\\Pagination\\SearchPaginationResponse.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Domain\\Model\\Pagination\\SearchPaginationResponse.cs",
+              "RelativeToolTip": "Core\\Domain\\Model\\Pagination\\SearchPaginationResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T16:45:46.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ProductMapper.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Mapper\\ProductMapper.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Mapper\\ProductMapper.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Mapper\\ProductMapper.cs",
+              "RelativeToolTip": "Core\\Data\\Mapper\\ProductMapper.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAkwEsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:27:57.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AppSettingsMapper.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Mapper\\AppSettingsMapper.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Mapper\\AppSettingsMapper.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Mapper\\AppSettingsMapper.cs",
+              "RelativeToolTip": "Core\\Data\\Mapper\\AppSettingsMapper.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:21:41.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ImageMapper.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Mapper\\ImageMapper.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Mapper\\ImageMapper.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Mapper\\ImageMapper.cs",
+              "RelativeToolTip": "Core\\Data\\Mapper\\ImageMapper.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAcwAYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:26:45.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "LocalObservable.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Local\\Database\\LocalObservable.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Local\\Database\\LocalObservable.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Local\\Database\\LocalObservable.cs",
+              "RelativeToolTip": "Core\\Data\\Local\\Database\\LocalObservable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T19:53:23.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UserEntity.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Local\\Entity\\UserEntity.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Local\\Entity\\UserEntity.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Local\\Entity\\UserEntity.cs",
+              "RelativeToolTip": "Core\\Data\\Local\\Entity\\UserEntity.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBoAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T19:41:51.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "WishlistItemEntity.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Local\\Entity\\WishlistItemEntity.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Local\\Entity\\WishlistItemEntity.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Local\\Entity\\WishlistItemEntity.cs",
+              "RelativeToolTip": "Core\\Data\\Local\\Entity\\WishlistItemEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T19:38:44.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ProductEntity.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Local\\Entity\\ProductEntity.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Local\\Entity\\ProductEntity.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Local\\Entity\\ProductEntity.cs",
+              "RelativeToolTip": "Core\\Data\\Local\\Entity\\ProductEntity.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAcwCsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T18:53:32.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ImageEntity.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Local\\Entity\\ImageEntity.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Local\\Entity\\ImageEntity.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Local\\Entity\\ImageEntity.cs",
+              "RelativeToolTip": "Core\\Data\\Local\\Entity\\ImageEntity.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAowCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T18:49:14.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "AppSettingsEntity.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Local\\Entity\\AppSettingsEntity.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Local\\Entity\\AppSettingsEntity.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Local\\Entity\\AppSettingsEntity.cs",
+              "RelativeToolTip": "Core\\Data\\Local\\Entity\\AppSettingsEntity.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T18:44:12.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PaginationResponse.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Domain\\Model\\Pagination\\PaginationResponse.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Model\\Pagination\\PaginationResponse.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Domain\\Model\\Pagination\\PaginationResponse.cs",
+              "RelativeToolTip": "Core\\Domain\\Model\\Pagination\\PaginationResponse.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAwwAQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T16:45:33.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Domain\\Model\\User.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Model\\User.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Domain\\Model\\User.cs",
+              "RelativeToolTip": "Core\\Domain\\Model\\User.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA5wCEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T16:41:17.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "WishlistItem.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Domain\\Model\\WishlistItem.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Model\\WishlistItem.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Domain\\Model\\WishlistItem.cs",
+              "RelativeToolTip": "Core\\Domain\\Model\\WishlistItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T16:40:39.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Domain\\Model\\Product.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Model\\Product.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Domain\\Model\\Product.cs",
+              "RelativeToolTip": "Core\\Domain\\Model\\Product.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAA5wCgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T16:35:55.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ProductPreview.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Domain\\Model\\ProductPreview.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Model\\ProductPreview.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Domain\\Model\\ProductPreview.cs",
+              "RelativeToolTip": "Core\\Domain\\Model\\ProductPreview.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwBEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T16:34:35.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Image.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Domain\\Model\\Image.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Model\\Image.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Domain\\Model\\Image.cs",
+              "RelativeToolTip": "Core\\Domain\\Model\\Image.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T16:31:42.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AppSettings.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Domain\\Model\\AppSettings.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Model\\AppSettings.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Domain\\Model\\AppSettings.cs",
+              "RelativeToolTip": "Core\\Domain\\Model\\AppSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T16:28:52.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "SearchPaginationResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Remote\\DTO\\Pagination\\SearchPaginationResponseDTO.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Remote\\DTO\\Pagination\\SearchPaginationResponseDTO.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Remote\\DTO\\Pagination\\SearchPaginationResponseDTO.cs",
+              "RelativeToolTip": "Core\\Data\\Remote\\DTO\\Pagination\\SearchPaginationResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T16:25:37.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "PaginationResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Remote\\DTO\\Pagination\\PaginationResponseDTO.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Remote\\DTO\\Pagination\\PaginationResponseDTO.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Remote\\DTO\\Pagination\\PaginationResponseDTO.cs",
+              "RelativeToolTip": "Core\\Data\\Remote\\DTO\\Pagination\\PaginationResponseDTO.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAIBJwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T16:22:50.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "PaginationMetaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Remote\\DTO\\Pagination\\PaginationMetaDTO.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Remote\\DTO\\Pagination\\PaginationMetaDTO.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Remote\\DTO\\Pagination\\PaginationMetaDTO.cs",
+              "RelativeToolTip": "Core\\Data\\Remote\\DTO\\Pagination\\PaginationMetaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T16:22:29.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "PaginationLinksDTO.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Remote\\DTO\\Pagination\\PaginationLinksDTO.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Remote\\DTO\\Pagination\\PaginationLinksDTO.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Remote\\DTO\\Pagination\\PaginationLinksDTO.cs",
+              "RelativeToolTip": "Core\\Data\\Remote\\DTO\\Pagination\\PaginationLinksDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T16:20:59.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "LoginResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Remote\\DTO\\LoginResponseDTO.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Remote\\DTO\\LoginResponseDTO.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Remote\\DTO\\LoginResponseDTO.cs",
+              "RelativeToolTip": "Core\\Data\\Remote\\DTO\\LoginResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T16:19:52.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "WishlistResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Remote\\DTO\\WishlistResponseDTO.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Remote\\DTO\\WishlistResponseDTO.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Remote\\DTO\\WishlistResponseDTO.cs",
+              "RelativeToolTip": "Core\\Data\\Remote\\DTO\\WishlistResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T16:19:10.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Remote\\DTO\\UserDTO.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Remote\\DTO\\UserDTO.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Remote\\DTO\\UserDTO.cs",
+              "RelativeToolTip": "Core\\Data\\Remote\\DTO\\UserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T16:17:53.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "WishlistItemDTO.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Remote\\DTO\\WishlistItemDTO.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Remote\\DTO\\WishlistItemDTO.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Remote\\DTO\\WishlistItemDTO.cs",
+              "RelativeToolTip": "Core\\Data\\Remote\\DTO\\WishlistItemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T16:16:55.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ProductDTO.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Remote\\DTO\\ProductDTO.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Remote\\DTO\\ProductDTO.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Remote\\DTO\\ProductDTO.cs",
+              "RelativeToolTip": "Core\\Data\\Remote\\DTO\\ProductDTO.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAmwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T16:02:38.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ProductPreviewDTO.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Remote\\DTO\\ProductPreviewDTO.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Remote\\DTO\\ProductPreviewDTO.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Remote\\DTO\\ProductPreviewDTO.cs",
+              "RelativeToolTip": "Core\\Data\\Remote\\DTO\\ProductPreviewDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T16:00:38.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ImageDTO.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Remote\\DTO\\ImageDTO.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\Remote\\DTO\\ImageDTO.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Remote\\DTO\\ImageDTO.cs",
+              "RelativeToolTip": "Core\\Data\\Remote\\DTO\\ImageDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T15:57:44.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

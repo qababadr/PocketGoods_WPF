@@ -1,0 +1,41 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "PocketGoods/1.0.0": {
+        "dependencies": {
+          "DotNetProjects.SVGImage": "5.2.12"
+        },
+        "runtime": {
+          "PocketGoods.dll": {}
+        }
+      },
+      "DotNetProjects.SVGImage/5.2.12": {
+        "runtime": {
+          "lib/net8.0-windows7.0/DotNetProjects.SVGImage.dll": {
+            "assemblyVersion": "5.2.12.0",
+            "fileVersion": "5.2.12.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PocketGoods/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DotNetProjects.SVGImage/5.2.12": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-DQADfxSxxp2jsEHipa7k8v9AIBF8Bbv7UcNRSg/hf4XiConRCSp5PSKJxY0iru5yw+T4Ps0Tfgdzp5T2ErUADg==",
+      "path": "dotnetprojects.svgimage/5.2.12",
+      "hashPath": "dotnetprojects.svgimage.5.2.12.nupkg.sha512"
+    }
+  }
+}

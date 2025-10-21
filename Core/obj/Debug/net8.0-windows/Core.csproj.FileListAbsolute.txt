@@ -1,0 +1,14 @@
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core\bin\Debug\net8.0-windows\Core.deps.json
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core\bin\Debug\net8.0-windows\Core.runtimeconfig.json
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core\bin\Debug\net8.0-windows\Core.dll
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core\bin\Debug\net8.0-windows\Core.pdb
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core\obj\Debug\net8.0-windows\Core.csproj.AssemblyReference.cache
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core\obj\Debug\net8.0-windows\Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core\obj\Debug\net8.0-windows\Core.AssemblyInfoInputs.cache
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core\obj\Debug\net8.0-windows\Core.AssemblyInfo.cs
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core\obj\Debug\net8.0-windows\Core.csproj.CoreCompileInputs.cache
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core\obj\Debug\net8.0-windows\Core.dll
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core\obj\Debug\net8.0-windows\refint\Core.dll
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core\obj\Debug\net8.0-windows\Core.pdb
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core\obj\Debug\net8.0-windows\Core.genruntimeconfig.cache
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core\obj\Debug\net8.0-windows\ref\Core.dll
