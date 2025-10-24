@@ -1,0 +1,67 @@
+﻿<UserControl x:Class="CoreUI.Component.ProgressButton"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:CoreUI.Component" 
+             xmlns:Converter="clr-namespace:CoreUI.Converter"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+
+    <UserControl.Resources>
+        <Converter:NotOrBooleanMultiConverter
+            x:Key="NotOrBooleanMultiConverter" />
+        <Converter:OrBooleanToVisibilityMultiConverter
+            x:Key="OrBooleanToVisibilityMultiConverter"/>
+    </UserControl.Resources>
+
+    <Button
+        AutomationProperties.AutomationId="{Binding
+        AID,
+        RelativeSource={RelativeSource AncestorType=UserControl}}"
+        Command="{Binding 
+        Command, 
+        RelativeSource={RelativeSource AncestorType=UserControl}}"
+        CommandParameter="{Binding 
+        CommandParameter, 
+        RelativeSource={RelativeSource AncestorType=UserControl}}">
+        <Button.IsEnabled>
+            <MultiBinding
+                Converter="{StaticResource NotOrBooleanMultiConverter}">
+                <Binding
+                    Path="IsCommandRunning"
+                    RelativeSource="{RelativeSource AncestorType=UserControl}" />
+                <Binding
+                    Path="IsLoading"
+                    RelativeSource="{RelativeSource AncestorType=UserControl}" />
+            </MultiBinding>
+        </Button.IsEnabled>
+        <StackPanel
+            Orientation="Horizontal">
+            <ProgressBar
+                Margin="0,0,10,0"
+                VerticalAlignment="Center"
+                Foreground="{StaticResource MaterialDesign.Brush.Primary.Foreground}"
+                IsIndeterminate="True"
+                Style="{StaticResource MaterialDesignCircularProgressBar}"
+                Value="0">
+                <ProgressBar.Visibility>
+                    <MultiBinding
+                        Converter="{StaticResource OrBooleanToVisibilityMultiConverter}">
+                        <Binding
+                            Path="IsCommandRunning"
+                            RelativeSource="{RelativeSource AncestorType=UserControl}" />
+                        <Binding
+                            Path="IsLoading"
+                            RelativeSource="{RelativeSource AncestorType=UserControl}" />
+                    </MultiBinding>
+                </ProgressBar.Visibility>
+            </ProgressBar>
+            <ContentControl
+                VerticalAlignment="Center"
+                Content="{Binding 
+                Slot, 
+                RelativeSource={RelativeSource AncestorType=UserControl}}" />
+        </StackPanel>
+    </Button>
+</UserControl>

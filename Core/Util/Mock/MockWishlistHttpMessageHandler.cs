@@ -83,17 +83,16 @@ internal static class MockWishlistHttpMessageHandler
                 }
             );
             code = HttpStatusCode.OK;
-
-            var response = new HttpResponseMessage(code)
-            {
-                Content = new StringContent(
+        }
+        var response = new HttpResponseMessage(code)
+        {
+            Content = new StringContent(
                     jsonResponse,
                     Encoding.UTF8,
                     new MediaTypeHeaderValue("application/json")
                 ),
-            };
-            return response;
-        }
+        };
+        return response;
     }
     internal static HttpResponseMessage GetEntireWishlist(HttpRequestMessage request)
     {

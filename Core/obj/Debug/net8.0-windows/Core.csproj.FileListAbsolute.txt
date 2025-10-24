@@ -12,3 +12,4 @@ C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core\o
 C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core\obj\Debug\net8.0-windows\Core.pdb
 C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core\obj\Debug\net8.0-windows\Core.genruntimeconfig.cache
 C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core\obj\Debug\net8.0-windows\ref\Core.dll
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core\obj\Debug\net8.0-windows\Core.sourcelink.json

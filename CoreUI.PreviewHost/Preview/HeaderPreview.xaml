@@ -1,0 +1,98 @@
+﻿<Window x:Class="CoreUI.PreviewHost.Preview.HeaderPreview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CoreUI.PreviewHost.Preview" 
+        xmlns:CoreUI="clr-namespace:CoreUI.Component;assembly=CoreUI" 
+        xmlns:svgl="https://github.com/dotnetprojects/SVGImage"
+        xmlns:CoreUIImages="clr-namespace:CoreUI.Assets.Images;assembly=CoreUI"
+        xmlns:Strings="clr-namespace:CoreUI.Local;assembly=CoreUI"
+        mc:Ignorable="d"
+        Title="HeaderPreview" Height="450" Width="800">
+    <Grid>
+        <Grid>
+            
+            <CoreUI:Header
+                Height="800"
+                VerticalAlignment="Top"
+                LogoClick="Header_LogoClick">
+
+                <CoreUI:Header.SearchInput>
+                    <CoreUI:TextField
+                        Width="300"
+                        Margin="16,0,0,0"
+                        HorizontalAlignment="Left"
+                        VerticalAlignment="Top"
+                        AutoCompleteBackgroundColor="{DynamicResource MaterialDesign.Brush.Surface}"
+                        BorderRadius="25"
+                        BorderWeight="1.5"
+                        Suggestions="{Binding Suggestions}"
+                        Type="AutoComplete"
+                        HasFocusChanged="TextField_HasFocusChanged">
+                        <CoreUI:TextField.Text>
+                            <Binding
+                                NotifyOnValidationError="True"
+                                Path="DataContext.SearchQuery"
+                                RelativeSource="{RelativeSource AncestorType=UserControl}"
+                                UpdateSourceTrigger="PropertyChanged"
+                                ValidatesOnNotifyDataErrors="True" />
+                        </CoreUI:TextField.Text>
+                        <CoreUI:TextField.TrailingContent>
+                            <Border
+                                Width="20"
+                                Height="20"
+                                Margin="0,0,4,2"
+                                HorizontalAlignment="Center"
+                                VerticalAlignment="Center"
+                                Background="Transparent"
+                                MouseDown="SVGImage_MouseDown">
+                                <svgl:SVGImage
+                                    OverrideFillColor="{Binding 
+                                    Source={StaticResource MaterialDesign.Brush.Secondary}, 
+                                    Path=Color}"
+                                    Source="{x:Static CoreUIImages:ImageResources.Magnify}" />
+                            </Border>
+                        </CoreUI:TextField.TrailingContent>
+                        <CoreUI:TextField.AutoCompleteTemplate>
+                            <DataTemplate>
+                                <TextBlock
+                                    Margin="4"
+                                    VerticalAlignment="Center"
+                                    FontFamily="{StaticResource LatoMedium}"
+                                    Foreground="{StaticResource MaterialDesign.Brush.Primary}"
+                                    Text="{Binding}" />
+                            </DataTemplate>
+                        </CoreUI:TextField.AutoCompleteTemplate>
+                    </CoreUI:TextField>
+                </CoreUI:Header.SearchInput>
+
+                <CoreUI:Header.Toolbar>
+                    <Button
+                        HorizontalAlignment="Right"
+                        VerticalAlignment="Top"
+                        Background="Transparent"
+                        BorderBrush="Transparent">
+                        <StackPanel
+                            Orientation="Horizontal">
+                            <TextBlock
+                                Margin="0,0,5,5"
+                                VerticalAlignment="Center"
+                                FontWeight="SemiBold"
+                                Style="{StaticResource MaterialDesignBody1TextBlock}"
+                                Text="Login" />
+                            <svgl:SVGImage
+                                Width="26"
+                                Height="26"
+                                VerticalAlignment="Center"
+                                OverrideFillColor="{Binding 
+                                Source={StaticResource MaterialDesign.Brush.Primary.Foreground}, 
+                                Path=Color}"
+                                Source="{x:Static CoreUIImages:ImageResources.Login}" />
+                        </StackPanel>
+                    </Button>
+                </CoreUI:Header.Toolbar>
+            </CoreUI:Header>
+        </Grid>
+    </Grid>
+</Window>

@@ -1,0 +1,52 @@
+﻿<Window x:Class="CoreUI.PreviewHost.Preview.CardPreview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CoreUI.PreviewHost.Preview" xmlns:CoreUI="clr-namespace:CoreUI.Component;assembly=CoreUI"
+        mc:Ignorable="d"
+        Title="CardPreview" 
+        Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition
+                Height="Auto" />
+            <RowDefinition
+                Height="*" />
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition
+                Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <CoreUI:Card
+            CardBackground="{DynamicResource MaterialDesign.Brush.Surface}"
+            BorderRadius="6"
+            Width="400"
+            MinHeight="100"
+            HorizontalAlignment="Center"
+            Margin="0,10">
+
+            <TextBlock
+                Text="Card 1"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"/>
+
+        </CoreUI:Card>
+
+        <CoreUI:Card
+            MinHeight="100"
+            Grid.Row="1"
+            Grid.Column="0"
+            CardBackground="{DynamicResource MaterialDesign.Brush.Surface}"
+            BorderRadius="6"
+            HorizontalAlignment="Stretch"
+            Margin="10">
+            <TextBlock
+                Text="Card 2"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center" />
+        </CoreUI:Card>
+        
+    </Grid>
+</Window>

@@ -1,0 +1,191 @@
+﻿<UserControl x:Class="CoreUI.PreviewHost.Preview.DialogPreview.Form"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:CoreUI.PreviewHost.Preview.DialogPreview"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800"
+             xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+             xmlns:CoreUIDialog="clr-namespace:CoreUI.Component.Dialog;assembly=CoreUI" 
+             xmlns:CoreUIImages="clr-namespace:CoreUI.Assets.Images;assembly=CoreUI"
+             xmlns:CoreUI="clr-namespace:CoreUI.Component;assembly=CoreUI" 
+             xmlns:svgl="https://github.com/dotnetprojects/SVGImage" 
+             xmlns:Converter="clr-namespace:CoreUI.Converter;assembly=CoreUI">
+    <UserControl.Resources>
+        <Converter:BoolToTextFieldTypeConverter
+            x:Key="BoolToTextFieldTypeConverter" />
+
+    </UserControl.Resources>
+    <CoreUIDialog:DialogContent
+        Width="{x:Static CoreUIDialog:DialogSize.MD}"
+        Background="{DynamicResource MaterialDesign.Background}"
+        HeaderBackground="{DynamicResource MaterialDesign.Brush.Primary}">
+        <CoreUIDialog:DialogContent.Header>
+            <TextBlock
+                Foreground="{DynamicResource MaterialDesign.Brush.Primary.Foreground}"
+                Style="{StaticResource MaterialDesignBody2TextBlock}"
+                Text="Login"/>
+        </CoreUIDialog:DialogContent.Header>
+        <CoreUIDialog:DialogContent.MainContent>
+            <StackPanel Margin="20">
+
+                <StackPanel.Resources>
+                    <Style
+                        TargetType="CoreUI:TextField">
+                        <Setter
+                            Property="Margin"
+                            Value="0,5,0,40" />
+                    </Style>
+                </StackPanel.Resources>
+
+                <CoreUI:TextField
+                    BorderRadius="{StaticResource MDBorderRadius}"
+                    BorderWeight="1.5"
+                    Label="Email"
+                    Text="{Binding 
+                    DataContext.Email,
+                    RelativeSource={RelativeSource AncestorType=UserControl},
+                    UpdateSourceTrigger=PropertyChanged, 
+                    ValidatesOnDataErrors=True, 
+                    NotifyOnValidationError=True, 
+                    Mode=TwoWay}"
+                    ErrorMessage="{Binding 
+                    DataContext.EmailError,
+                    RelativeSource={RelativeSource AncestorType=UserControl}}">
+                    <CoreUI:TextField.LeadingContent>
+                        <svgl:SVGImage
+                            Width="20"
+                            Height="20"
+                            Margin="0,0,4,2"
+                            VerticalAlignment="Center"
+                            OverrideFillColor="{Binding 
+                            Source={StaticResource MaterialDesign.Brush.Secondary}, 
+                            Path=Color}"
+                            Source="{x:Static CoreUIImages:ImageResources.EmailOutline}"/>
+                    </CoreUI:TextField.LeadingContent>
+                </CoreUI:TextField>
+
+                <CoreUI:TextField
+                    BorderRadius="{StaticResource MDBorderRadius}"
+                    BorderWeight="1.5"
+                    Label="Password"
+                    Text="{Binding 
+                    DataContext.Password,
+                    RelativeSource={RelativeSource AncestorType=UserControl}, 
+                    UpdateSourceTrigger=PropertyChanged, 
+                    ValidatesOnDataErrors=True,
+                    NotifyOnValidationError=True,
+                    Mode=TwoWay}"
+                    Type="{Binding
+                    DataContext.IsPassowrdVisible,
+                    RelativeSource={RelativeSource AncestorType=UserControl},
+                    Converter={StaticResource BoolToTextFieldTypeConverter}}"
+                    ErrorMessage="{Binding 
+                    DataContext.PasswordError,
+                    RelativeSource={RelativeSource AncestorType=UserControl}}">    
+                    <CoreUI:TextField.LeadingContent>
+                        <svgl:SVGImage
+                            Width="20"
+                            Height="20"
+                            Margin="0,0,4,2"
+                            VerticalAlignment="Center"
+                            OverrideFillColor="{Binding 
+                            Source={StaticResource MaterialDesign.Brush.Secondary}, 
+                            Path=Color}"
+                            Source="{x:Static CoreUIImages:ImageResources.Lock}" />
+                    </CoreUI:TextField.LeadingContent>
+                    <CoreUI:TextField.TrailingContent>
+                        <Border
+                            Width="20"
+                            Height="20"
+                            Margin="0,0,8,2"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center"
+                            Background="Transparent"
+                            MouseDown="OnTogglePasswordVisible">
+                            <svgl:SVGImage
+                                OverrideFillColor="{Binding 
+                                Source={StaticResource MaterialDesign.Brush.Secondary}, 
+                                Path=Color}"
+                                Source="{x:Static CoreUIImages:ImageResources.Eye}" />
+                        </Border>
+                    </CoreUI:TextField.TrailingContent>
+                </CoreUI:TextField>
+
+                <CoreUI:TextField
+                    AutoCompleteBackgroundColor="{DynamicResource MaterialDesign.Brush.Surface}"
+                    BorderRadius="25"
+                    BorderWeight="1.5"
+                    Label="Search"
+                    Suggestions="{Binding Suggestions}"
+                    Type="AutoComplete">
+                    <CoreUI:TextField.Text>
+                        <Binding
+                            NotifyOnValidationError="True"
+                            Path="DataContext.SearchQuery"
+                            RelativeSource="{RelativeSource AncestorType=UserControl}"
+                            UpdateSourceTrigger="PropertyChanged"
+                            ValidatesOnNotifyDataErrors="True" />   
+                    </CoreUI:TextField.Text>
+                    <CoreUI:TextField.TrailingContent>
+                        <Border
+                            Width="20"
+                            Height="20"
+                            Margin="0,0,4,2"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center"
+                            Background="Transparent"
+                            MouseDown="OnSearch">
+                            <svgl:SVGImage
+                                OverrideFillColor="{Binding 
+                                Source={StaticResource MaterialDesign.Brush.Secondary}, 
+                                Path=Color}"
+                                Source="{x:Static CoreUIImages:ImageResources.Magnify}" />
+                        </Border>
+                    </CoreUI:TextField.TrailingContent>
+                    <CoreUI:TextField.AutoCompleteTemplate>
+                        <DataTemplate>
+                            <TextBlock
+                                Margin="4"
+                                VerticalAlignment="Center"
+                                FontFamily="{StaticResource LatoMedium}"
+                                Foreground="{StaticResource MaterialDesign.Brush.Primary}"
+                                Text="{Binding}" />
+                        </DataTemplate>
+                    </CoreUI:TextField.AutoCompleteTemplate>
+                </CoreUI:TextField>
+
+                <Grid HorizontalAlignment="Right" Margin="0,40,0,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="auto" />
+                    </Grid.ColumnDefinitions>
+                    <Button
+                        Width="100"
+                        HorizontalAlignment="Center"
+                        Content="Close"
+                        Click="Close_Click"
+                        BorderBrush="Transparent"
+                        Background="{StaticResource MaterialDesign.Brush.Secondary}"/>
+
+                    <CoreUI:ProgressButton
+                        Grid.Column="1"
+                        Margin="10,0,0,0"
+                        Command="{Binding 
+                        DataContext.LoginCommand,
+                        RelativeSource={RelativeSource AncestorType=UserControl}}">
+
+                        <CoreUI:ProgressButton.Slot>
+                            <TextBlock
+                                Foreground="{StaticResource MaterialDesign.Brush.Primary.Foreground}"
+                                Style="{StaticResource MaterialDesignButtonTextBlock}"
+                                Text="Login"/>
+                        </CoreUI:ProgressButton.Slot>
+                        
+                    </CoreUI:ProgressButton>
+                </Grid>
+            </StackPanel>
+        </CoreUIDialog:DialogContent.MainContent>
+    </CoreUIDialog:DialogContent>
+</UserControl>

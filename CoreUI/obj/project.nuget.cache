@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "dgSpecHash": "NYsj25zDWdU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\CoreUI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\backu\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.0\\communitytoolkit.mvvm.8.4.0.nupkg.sha512",
+    "C:\\Users\\backu\\.nuget\\packages\\dotnetprojects.svgimage\\5.2.12\\dotnetprojects.svgimage.5.2.12.nupkg.sha512",
+    "C:\\Users\\backu\\.nuget\\packages\\gu.wpf.flipview\\2.0.2\\gu.wpf.flipview.2.0.2.nupkg.sha512",
+    "C:\\Users\\backu\\.nuget\\packages\\lottiesharp\\2.4.3\\lottiesharp.2.4.3.nupkg.sha512",
+    "C:\\Users\\backu\\.nuget\\packages\\materialdesigncolors\\5.3.0\\materialdesigncolors.5.3.0.nupkg.sha512",
+    "C:\\Users\\backu\\.nuget\\packages\\materialdesignthemes\\5.3.0\\materialdesignthemes.5.3.0.nupkg.sha512",
+    "C:\\Users\\backu\\.nuget\\packages\\microsoft.netcore.platforms\\3.1.9\\microsoft.netcore.platforms.3.1.9.nupkg.sha512",
+    "C:\\Users\\backu\\.nuget\\packages\\microsoft.win32.systemevents\\4.7.0\\microsoft.win32.systemevents.4.7.0.nupkg.sha512",
+    "C:\\Users\\backu\\.nuget\\packages\\microsoft.xaml.behaviors.wpf\\1.1.135\\microsoft.xaml.behaviors.wpf.1.1.135.nupkg.sha512",
+    "C:\\Users\\backu\\.nuget\\packages\\skiasharp\\2.88.9\\skiasharp.2.88.9.nupkg.sha512",
+    "C:\\Users\\backu\\.nuget\\packages\\skiasharp.nativeassets.macos\\2.88.9\\skiasharp.nativeassets.macos.2.88.9.nupkg.sha512",
+    "C:\\Users\\backu\\.nuget\\packages\\skiasharp.nativeassets.win32\\2.88.9\\skiasharp.nativeassets.win32.2.88.9.nupkg.sha512",
+    "C:\\Users\\backu\\.nuget\\packages\\skiasharp.skottie\\2.88.9\\skiasharp.skottie.2.88.9.nupkg.sha512",
+    "C:\\Users\\backu\\.nuget\\packages\\skiasharp.views.desktop.common\\2.88.9\\skiasharp.views.desktop.common.2.88.9.nupkg.sha512",
+    "C:\\Users\\backu\\.nuget\\packages\\skiasharp.views.wpf\\2.88.9\\skiasharp.views.wpf.2.88.9.nupkg.sha512",
+    "C:\\Users\\backu\\.nuget\\packages\\system.drawing.common\\4.7.3\\system.drawing.common.4.7.3.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,381 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AIThemeSwitch" xml:space="preserve">
+    <value>theme switch</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>Pocket Goods</value>
+  </data>
+  <data name="BadFormatEmail" xml:space="preserve">
+    <value>Please provide a valid email</value>
+  </data>
+  <data name="AICheckedIcon" xml:space="preserve">
+    <value>checked dark theme icon</value>
+  </data>
+  <data name="ConfirmPasswordValidationError" xml:space="preserve">
+    <value>Passwords do not match</value>
+  </data>
+  <data name="ErrRegistration" xml:space="preserve">
+    <value>Ops…! an error occurred while registering please try again.</value>
+  </data>
+  <data name="FullNameValidationError" xml:space="preserve">
+    <value>First and Last Name are required (at least 5 characters)</value>
+  </data>
+  <data name="HeaderText" xml:space="preserve">
+    <value>Welcome to your ultimate destination for unbeatable deals and exclusive offers! Our platform is dedicated to helping you save time and money by curating the best discounts across a wide range of products, from fashion and electronics to travel and everyday essentials. Start exploring, start saving , the best deals shouldn't be hard to find.</value>
+  </data>
+  <data name="PasswordValidationError" xml:space="preserve">
+    <value>Please provide a valid password (at least one symbol, one uppercase and 8 characters in total at least)</value>
+  </data>
+  <data name="RequiredPassword" xml:space="preserve">
+    <value>The password is required</value>
+  </data>
+  <data name="TxtLogin" xml:space="preserve">
+    <value>Login</value>
+  </data>
+  <data name="TxtRegister" xml:space="preserve">
+    <value>Register</value>
+  </data>
+  <data name="TxtRegistered" xml:space="preserve">
+    <value>We are glad to have you with us {0}</value>
+  </data>
+  <data name="TxtWrongLoginCredentials" xml:space="preserve">
+    <value>No such user found with the given credentials. Please try again</value>
+  </data>
+  <data name="Text404" xml:space="preserve">
+    <value>🐾 We searched high and low but couldn’t locate it. Let’s get you back on track.</value>
+  </data>
+  <data name="LearnMore" xml:space="preserve">
+    <value>Learn more</value>
+  </data>
+  <data name="ErrFetchingData" xml:space="preserve">
+    <value>An error occurred while loading data</value>
+  </data>
+  <data name="AIErrorFetching" xml:space="preserve">
+    <value>error_fetching_data</value>
+  </data>
+  <data name="LblPrice" xml:space="preserve">
+    <value>Price</value>
+  </data>
+  <data name="LblDescription" xml:space="preserve">
+    <value>Description</value>
+  </data>
+  <data name="LblLeftInStock" xml:space="preserve">
+    <value>Left In Stock</value>
+  </data>
+  <data name="LblCategory" xml:space="preserve">
+    <value>Category</value>
+  </data>
+  <data name="AIRemoveFromWishlist" xml:space="preserve">
+    <value>AIRemoveFromWishlist</value>
+  </data>
+  <data name="AIAddToWishlist" xml:space="preserve">
+    <value>AIAddToWishlist</value>
+  </data>
+  <data name="LblRemoveFromWishlist" xml:space="preserve">
+    <value>Remove From Wishlist</value>
+  </data>
+  <data name="LblAddToWishlist" xml:space="preserve">
+    <value>Add To Wishlist</value>
+  </data>
+  <data name="LblEmail" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="LblPassword" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="LblRegisterNow" xml:space="preserve">
+    <value>Register Now</value>
+  </data>
+  <data name="LblClose" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="LblFirstAndLastName" xml:space="preserve">
+    <value>First And Last Name</value>
+  </data>
+  <data name="LblConfirmPassword" xml:space="preserve">
+    <value>Confirm Password</value>
+  </data>
+  <data name="LblAlreadyRegistered" xml:space="preserve">
+    <value>Already Registered?</value>
+  </data>
+  <data name="LblRegister" xml:space="preserve">
+    <value>Register</value>
+  </data>
+  <data name="LblMyWishlist" xml:space="preserve">
+    <value>My Wishlist</value>
+  </data>
+  <data name="LblSwitchTheme" xml:space="preserve">
+    <value>Switch Theme</value>
+  </data>
+  <data name="LblLogout" xml:space="preserve">
+    <value>Logout</value>
+  </data>
+  <data name="TxtEmptyWishlist" xml:space="preserve">
+    <value>There is no product in your wishlist</value>
+  </data>
+  <data name="LblOutOfStock" xml:space="preserve">
+    <value>Out of stock</value>
+  </data>
+  <data name="LblConfirmation" xml:space="preserve">
+    <value>Confirmation</value>
+  </data>
+  <data name="TxtWishlistDeletionConfirmationPt1" xml:space="preserve">
+    <value>Are you sure you want to delete</value>
+  </data>
+  <data name="TxtWishlistDeletionConfirmationPt2" xml:space="preserve">
+    <value>from your wishlist ?</value>
+  </data>
+  <data name="TxtCopyRight" xml:space="preserve">
+    <value>©2025 {0} all rights reserved</value>
+  </data>
+  <data name="LblSearch" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="AIClearSearch" xml:space="preserve">
+    <value>AIClearSearch</value>
+  </data>
+  <data name="AISearchProducts" xml:space="preserve">
+    <value>AISearchProducts</value>
+  </data>
+  <data name="TxtLoggedOut" xml:space="preserve">
+    <value>You have logged out successfully</value>
+  </data>
+  <data name="ErrLoggedOut" xml:space="preserve">
+    <value>An error occurred while logging out</value>
+  </data>
+  <data name="TxtLoggedIn" xml:space="preserve">
+    <value>Welcome back {0}</value>
+  </data>
+  <data name="ErrRefreshUserData" xml:space="preserve">
+    <value>An error occurred while preparing data</value>
+  </data>
+  <data name="TxtUnauthenticated" xml:space="preserve">
+    <value>Please login to proceed</value>
+  </data>
+  <data name="TxtAddedToWishlist" xml:space="preserve">
+    <value>The product is added to your wishlist</value>
+  </data>
+  <data name="TxtRemovedFromWishlist" xml:space="preserve">
+    <value>The product has been removed from your wishlist</value>
+  </data>
+  <data name="ErrRemoveFromWishlist" xml:space="preserve">
+    <value>An error occurred while deleting {0} from wishlist</value>
+  </data>
+  <data name="AIImage" xml:space="preserve">
+    <value>Image for {0}</value>
+  </data>
+  <data name="AIProductCard" xml:space="preserve">
+    <value>Product card for {0}</value>
+  </data>
+  <data name="LblPriceValue" xml:space="preserve">
+    <value>{0}$</value>
+  </data>
+  <data name="AIButtonLearnMore" xml:space="preserve">
+    <value>AIButtonLearnMore {0}</value>
+  </data>
+  <data name="AIToolbarLogin" xml:space="preserve">
+    <value>AIToolbarLogin</value>
+  </data>
+  <data name="AIToolbarUserMenu" xml:space="preserve">
+    <value>AIToolbarUserMenu</value>
+  </data>
+  <data name="AIButtonLogin" xml:space="preserve">
+    <value>AIButtonLogin</value>
+  </data>
+  <data name="AIRegisterNow" xml:space="preserve">
+    <value>AIRegisterNow</value>
+  </data>
+  <data name="AIButtonRegister" xml:space="preserve">
+    <value>AIButtonRegister</value>
+  </data>
+  <data name="AIToggleWishlist" xml:space="preserve">
+    <value>AIToggleWishlist {0}</value>
+  </data>
+  <data name="AIProductCardImageButton" xml:space="preserve">
+    <value>AIProductCardImageButton {0}</value>
+  </data>
+  <data name="AIProductInWishlist" xml:space="preserve">
+    <value>AIProductInWishlist {0}</value>
+  </data>
+  <data name="AIProductNotInWishlist" xml:space="preserve">
+    <value>ProductNotInWishlist {0}</value>
+  </data>
+  <data name="AIWishlistUserMenu" xml:space="preserve">
+    <value>AIWishlistUserMenu</value>
+  </data>
+  <data name="AISwitchThemeUserMenu" xml:space="preserve">
+    <value>AISwitchThemeUserMenu</value>
+  </data>
+  <data name="AIDeleteWishlistItem" xml:space="preserve">
+    <value>AIDeleteWishlistItem {0}</value>
+  </data>
+  <data name="AIOpenDeleteModal" xml:space="preserve">
+    <value>AIOpenDeleteModal {0}</value>
+  </data>
+  <data name="AIUncheckedIcon" xml:space="preserve">
+    <value>AIUncheckedIcon</value>
+  </data>
+  <data name="AISearchInputListTestTag" xml:space="preserve">
+    <value>AISearchInputListTestTag</value>
+  </data>
+  <data name="AISuggestedProduct" xml:space="preserve">
+    <value>AISuggestedProduct {0}</value>
+  </data>
+  <data name="AISearchInputSearchButton" xml:space="preserve">
+    <value>AISearchInputSearchButton</value>
+  </data>
+  <data name="TxtEmptyProductList" xml:space="preserve">
+    <value>Sorry we couldn't find what you're looking for</value>
+  </data>
+  <data name="LblBackHome" xml:space="preserve">
+    <value>Return Home</value>
+  </data>
+  <data name="Txt401" xml:space="preserve">
+    <value>🚧 Oops! You're not authorized.</value>
+  </data>
+  <data name="lblDelete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="LoadingAppSettingsTxt" xml:space="preserve">
+    <value>Loading application settings...</value>
+  </data>
+  <data name="AuthCheckTxt" xml:space="preserve">
+    <value>Checking credentials...</value>
+  </data>
+  <data name="CacheCheckTxt" xml:space="preserve">
+    <value>Checking application cache...</value>
+  </data>
+  <data name="LoadingStoreTxt" xml:space="preserve">
+    <value>Loading PocketGoods store...</value>
+  </data>
+  <data name="ErrEmailValidationError" xml:space="preserve">
+    <value>Please provide your email</value>
+  </data>
+  <data name="TxtDiscount" xml:space="preserve">
+    <value>Save on today's offers</value>
+  </data>
+  <data name="LblSwitchToLightTheme" xml:space="preserve">
+    <value>Switch to light theme</value>
+  </data>
+  <data name="LblSwitchToDarkTheme" xml:space="preserve">
+    <value>Switch to dark theme</value>
+  </data>
+</root>

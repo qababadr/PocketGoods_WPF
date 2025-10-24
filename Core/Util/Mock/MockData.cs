@@ -22,6 +22,11 @@ public static class MockData
     public const string OriginalImage =
                                 $"{Constant.HOST}/media/5/headphones-814055_1280image-by-stephanie-robertson-from-pixabay.jpg";
 
+    public static string[] CarouselImages => SunGlassesProductResponse
+        .Data
+        .ToProduct()
+        .OriginalUrls;
+
     public static UserDTO UserDTO = new()
     {
         Id = 6,

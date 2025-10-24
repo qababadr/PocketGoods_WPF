@@ -1,0 +1,41 @@
+﻿<Window x:Class="CoreUI.PreviewHost.Preview.SnackbarPreview.SnackbarPreview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CoreUI.PreviewHost.Preview.SnackbarPreview" 
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        mc:Ignorable="d"
+        Title="SnackbarPreview" Height="450" Width="800">
+    <Grid>
+        <StackPanel 
+            HorizontalAlignment="Center"
+            VerticalAlignment="Center">
+          
+            <Button
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                Click="ShowErrorSnackbar"
+                Content="Show Snackbar Error" 
+                BorderBrush="{StaticResource MaterialDesign.Brush.Error}"
+                Background="{StaticResource MaterialDesign.Brush.Error}"/>
+
+            <Button 
+                Margin="0,20,0,0"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                Click="ShowSuccessSnackbar"
+                Content="Show Snackbar Success"
+                BorderBrush="{StaticResource MaterialDesign.Brush.Success}"
+                Background="{StaticResource MaterialDesign.Brush.Success}"/>
+        </StackPanel>
+
+        <materialDesign:Snackbar
+            Margin="16"
+            HorizontalAlignment="Right"
+            VerticalAlignment="Bottom"
+            Background="{Binding State.BackgroundBrush}"
+            IsActive="{Binding State.IsVisible}"
+            MessageQueue="{Binding MessageQueue}" />
+    </Grid>
+</Window>

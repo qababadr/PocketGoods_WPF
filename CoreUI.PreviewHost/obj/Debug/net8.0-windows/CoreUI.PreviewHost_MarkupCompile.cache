@@ -1,0 +1,20 @@
+﻿CoreUI.PreviewHost
+
+
+winexe
+C#
+.cs
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\CoreUI.PreviewHost\obj\Debug\net8.0-windows\
+CoreUI.PreviewHost
+none
+false
+TRACE;DEBUG;NET;NET8_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\CoreUI.PreviewHost\App.xaml
+15-769158108
+
+20-741510907
+235-1565892834
+MainWindow.xaml;Preview\AsyncImagePreview.xaml;Preview\BreadcrumbPreview.xaml;Preview\CardPreview.xaml;Preview\CarouselPreview.xaml;Preview\DialogPreview\Form.xaml;Preview\DialogPreview\FormDialogPreview.xaml;Preview\HeaderPreview.xaml;Preview\Page401Preview.xaml;Preview\Page404Preview.xaml;Preview\PaginationPreview.xaml;Preview\SkeletonPreview.xaml;Preview\SnackbarPreview\SnackbarPreview.xaml;Preview\ThemeSwitchPreview.xaml;Preview\WarningMessagePreview.xaml;
+
+False
+

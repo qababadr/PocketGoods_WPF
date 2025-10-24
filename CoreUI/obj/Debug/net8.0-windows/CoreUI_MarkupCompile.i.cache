@@ -1,0 +1,20 @@
+﻿CoreUI
+1.0.0.0
+
+library
+C#
+.cs
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\CoreUI\obj\Debug\net8.0-windows\
+CoreUI
+none
+false
+TRACE;DEBUG;NET;NET8_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+
+23-976002760
+26275810146
+55-538302028
+2112057027791
+Component\AsyncImage.xaml;Component\Breadcrumb.xaml;Component\Carousel.xaml;Component\Dialog\DialogContent.xaml;Component\DiscountAnimation.xaml;Component\Footer.xaml;Component\Header.xaml;Component\Page401.xaml;Component\Page404.xaml;Component\Pagination.xaml;Component\ProgressButton.xaml;Component\Skeleton.xaml;Component\Snackbar\SnackbarContent.xaml;Component\TextField.xaml;Component\ThemeSwitch.xaml;Component\TypingTextBlock.xaml;Component\WarningMessage.xaml;Properties\DesignTimeResources.xaml;Theme\Card.xaml;Theme\PocketGoodsTheme.xaml;Theme\Scrollbar.xaml;Theme\Theme.Dark.xaml;Theme\Theme.Light.xaml;
+
+True
+

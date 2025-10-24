@@ -21,3 +21,4 @@ C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Pocket
 C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\PocketGoods\obj\Debug\net8.0-windows\PocketGoods.pdb
 C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\PocketGoods\obj\Debug\net8.0-windows\PocketGoods.genruntimeconfig.cache
 C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\PocketGoods\obj\Debug\net8.0-windows\ref\PocketGoods.dll
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\PocketGoods\obj\Debug\net8.0-windows\PocketGoods.sourcelink.json

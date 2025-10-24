@@ -1,0 +1,186 @@
+﻿<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:System="clr-namespace:System;assembly=mscorlib"
+    xmlns:po="http://schemas.microsoft.com/winfx/2006/xaml/presentation/options">
+
+    <FontFamily x:Key="LatoRegular" po:Freeze="True">Font/#Lato Regular</FontFamily>
+    <FontFamily x:Key="LatoMedium" po:Freeze="True">Font/#Lato Regular</FontFamily>
+    <FontFamily x:Key="LatoBold" po:Freeze="True">Font/#Lato Bold</FontFamily>
+    <FontFamily x:Key="LatoItalic" po:Freeze="True">Font/#Lato Italic</FontFamily>
+
+    <SolidColorBrush
+        x:Key="MaterialDesign.Brush.Primary.Lighter"
+        po:Freeze="True"
+        Color="#1C2D39" />
+    <SolidColorBrush
+        x:Key="MaterialDesign.Brush.Primary.Light"
+        po:Freeze="True"
+        Color="#11c7a0" />
+    <SolidColorBrush
+        x:Key="MaterialDesign.Brush.Primary.Light.Foreground"
+        po:Freeze="True"
+        Color="#FFFFFF" />
+    <SolidColorBrush
+        x:Key="MaterialDesign.Brush.Primary"
+        po:Freeze="True"
+        Color="#0ea282" />
+    <SolidColorBrush
+        x:Key="MaterialDesign.Brush.Primary.Foreground"
+        po:Freeze="True"
+        Color="#FFFFFF" />
+    <SolidColorBrush
+        x:Key="MaterialDesign.Brush.Primary.Dark"
+        po:Freeze="True"
+        Color="#0fa181" />
+    <SolidColorBrush
+        x:Key="MaterialDesign.Brush.Primary.Dark.Foreground"
+        po:Freeze="True"
+        Color="#FFFFFF" />
+
+    <SolidColorBrush
+        x:Key="MaterialDesign.Brush.Secondary.Light"
+        po:Freeze="True"
+        Color="#FF424242" />
+    <SolidColorBrush
+        x:Key="MaterialDesign.Brush.Secondary.Light.Foreground"
+        po:Freeze="True"
+        Color="#212121" />
+    <SolidColorBrush
+        x:Key="MaterialDesign.Brush.Secondary"
+        po:Freeze="True"
+        Color="#8A8D93" />
+    <SolidColorBrush
+        x:Key="MaterialDesign.Brush.Secondary.Foreground"
+        po:Freeze="True"
+        Color="#FFFFFF" />
+    <SolidColorBrush
+        x:Key="MaterialDesign.Brush.Secondary.Dark"
+        po:Freeze="True"
+        Color="#9ca0a8" />
+    <SolidColorBrush
+        x:Key="MaterialDesign.Brush.Secondary.Dark.Foreground"
+        po:Freeze="True"
+        Color="#FFFFFF" />
+
+    <SolidColorBrush
+        x:Key="MaterialDesign.Background"
+        po:Freeze="True"
+        Color="#FF1e1e2f" />
+    <SolidColorBrush
+        x:Key="MaterialDesign.Foreground"
+        po:Freeze="True"
+        Color="#f1f1f1" />
+    <SolidColorBrush
+        x:Key="MaterialDesign.Brush.Surface"
+        po:Freeze="True"
+        Color="#FF27293d" />
+    <SolidColorBrush
+        x:Key="MaterialDesign.Brush.Surface.Foreground"
+        po:Freeze="True"
+        Color="#FFf1f1f1" />
+    <SolidColorBrush
+        x:Key="MaterialDesign.Brush.SurfaceVariant"
+        po:Freeze="True"
+        Color="#FF424242" />
+
+    <SolidColorBrush
+        x:Key="MaterialDesign.Brush.Success"
+        po:Freeze="True"
+        Color="#34C759" />
+    <SolidColorBrush
+        x:Key="MaterialDesign.Brush.Info"
+        po:Freeze="True"
+        Color="#64B5F6" />
+    <SolidColorBrush
+        x:Key="MaterialDesign.Brush.Warning"
+        po:Freeze="True"
+        Color="#FFA726" />
+    <SolidColorBrush
+        x:Key="MaterialDesign.Brush.Error"
+        po:Freeze="True"
+        Color="#F44336" />
+
+    <SolidColorBrush
+        x:Key="DisabledTextColor"
+        po:Freeze="True"
+        Color="#555555" />
+    <SolidColorBrush
+        x:Key="Dark.DisabledTextColor"
+        po:Freeze="True"
+        Color="#AAAAAA" />
+    
+    <SolidColorBrush
+        x:Key="ColorStart"
+        Color="#2f3149" />
+    <SolidColorBrush
+        x:Key="ColorMiddle"
+        Color="#44476b" />
+    <SolidColorBrush
+        x:Key="ColorEnd"
+        Color="#2b2d44" />
+
+    <System:Double x:Key="XSmallFontSize" po:Freeze="True">10</System:Double>
+    <System:Double x:Key="SmallFontSize" po:Freeze="True">12</System:Double>
+    <System:Double x:Key="ButtonFontSize" po:Freeze="True">14</System:Double>
+    <System:Double x:Key="MediumFontSize" po:Freeze="True">14</System:Double>
+    <System:Double x:Key="LargeFontSize" po:Freeze="True">16</System:Double>
+    <System:Double x:Key="XLargeFontSize" po:Freeze="True">18</System:Double>
+
+    <System:Double x:Key="XSmallIconSize" po:Freeze="True">16</System:Double>
+    <System:Double x:Key="SmallIconSize" po:Freeze="True">18</System:Double>
+    <System:Double x:Key="MediumIconSize" po:Freeze="True">20</System:Double>
+    <System:Double x:Key="LargeIconSize" po:Freeze="True">24</System:Double>
+    <System:Double x:Key="XLargeIconSize" po:Freeze="True">32</System:Double>
+
+    <System:Double x:Key="SmallButtonSize" po:Freeze="True">30</System:Double>
+    <System:Double x:Key="MediumButtonSize" po:Freeze="True">40</System:Double>
+    <System:Double x:Key="LargeButtonSize" po:Freeze="True">65</System:Double>
+
+
+    <Style
+        x:Key="TextRegular"
+        po:Freeze="True"
+        TargetType="{x:Type TextBlock}">
+        <Setter Property="FontFamily" Value="{StaticResource LatoRegular}" />
+    </Style>
+    <Style
+        x:Key="TextButton"
+        po:Freeze="True"
+        TargetType="{x:Type TextBlock}">
+        <Setter Property="FontFamily" Value="{StaticResource LatoRegular}" />
+    </Style>
+    <Style
+        x:Key="TextItalic"
+        po:Freeze="True"
+        TargetType="{x:Type TextBlock}">
+        <Setter Property="FontFamily" Value="{StaticResource LatoItalic}" />
+        <Setter Property="FontStyle" Value="Italic" />
+    </Style>
+
+    <Style
+        x:Key="TextBold"
+        po:Freeze="True"
+        TargetType="{x:Type TextBlock}">
+        <Setter Property="FontFamily" Value="{StaticResource LatoBold}" />
+        <Setter Property="FontWeight" Value="Bold" />
+    </Style>
+
+    <System:Double x:Key="XSScreen" po:Freeze="True">768</System:Double>
+    <System:Double x:Key="SMScreen" po:Freeze="True">992</System:Double>
+    <System:Double x:Key="MDScreen" po:Freeze="True">1200</System:Double>
+    <System:Double x:Key="LGScreen" po:Freeze="True">960</System:Double>
+    <System:Double x:Key="XLScreen" po:Freeze="True">1279</System:Double>
+
+    <System:Double x:Key="XSModal" po:Freeze="True">480</System:Double>
+    <System:Double x:Key="MSModal" po:Freeze="True">640</System:Double>
+    <System:Double x:Key="LGModal" po:Freeze="True">1080</System:Double>
+    <System:Double x:Key="XLModal" po:Freeze="True">1279</System:Double>
+
+    <CornerRadius x:Key="XLBorderRadius" po:Freeze="True">12</CornerRadius>
+    <CornerRadius x:Key="LGBorderRadius" po:Freeze="True">10</CornerRadius>
+    <CornerRadius x:Key="MDBorderRadius" po:Freeze="True">8</CornerRadius>
+    <CornerRadius x:Key="SMBorderRadius" po:Freeze="True">6</CornerRadius>
+    <CornerRadius x:Key="XSBorderRadius" po:Freeze="True">2</CornerRadius>
+
+</ResourceDictionary>

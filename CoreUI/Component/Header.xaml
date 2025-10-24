@@ -1,0 +1,123 @@
+﻿<UserControl x:Class="CoreUI.Component.Header"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:CoreUI.Component" 
+             xmlns:svgl="https://github.com/dotnetprojects/SVGImage"
+             mc:Ignorable="d" 
+             xmlns:Strings="clr-namespace:CoreUI.Local"
+             xmlns:Font="clr-namespace:CoreUI.Assets.Fonts"
+             d:DesignHeight="450" d:DesignWidth="800"
+             xmlns:Responsive="clr-namespace:CoreUI.Behavior.MediaQuery"
+             xmlns:Images="clr-namespace:CoreUI.Assets.Images" 
+             xmlns:lottie="clr-namespace:LottieSharp.WPF;assembly=LottieSharp"
+             xmlns:Animation="clr-namespace:CoreUI.Assets.Animation">
+
+    <Grid>
+        <svgl:SVGImage
+            HorizontalAlignment="Stretch"
+            VerticalAlignment="Stretch"
+            Panel.ZIndex="0"
+            SizeType="ContentToSizeStretch"
+            Source="{x:Static Images:ImageResources.BlobBg}"/>
+
+        <Grid Panel.ZIndex="1">
+            <Grid.RowDefinitions>
+                <RowDefinition
+                    Height="Auto" />
+                <RowDefinition
+                    Height="*" />
+            </Grid.RowDefinitions>
+
+            <Grid
+                Grid.Row="0"
+                Margin="20">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition
+                        Width="Auto" />
+                    <ColumnDefinition
+                        Width="*" />
+                    <ColumnDefinition
+                        Width=".3*" />
+                </Grid.ColumnDefinitions>
+
+                <Border
+                    Grid.Column="0"
+                    Width="80"
+                    Height="60"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Center"
+                    Background="Transparent"
+                    MouseDown="OnLogoClick">
+
+                    <svgl:SVGImage
+                        Source="{x:Static Images:ImageResources.FullLogo}"/>
+
+                </Border>
+
+                <ContentControl
+                    Grid.Column="1"
+                    Content="{Binding 
+                    SearchInput, 
+                    RelativeSource={RelativeSource AncestorType=UserControl}}" />
+
+                <ContentControl
+                    Grid.Column="2"
+                    Content="{Binding 
+                    Toolbar, 
+                    RelativeSource={RelativeSource AncestorType=UserControl}}" />
+                 
+            </Grid>
+
+            <Grid
+                Grid.Row="1"
+                HorizontalAlignment="Left"
+                Responsive:MediaQuery.OnExtraLargeScreen="70%"
+                Responsive:MediaQuery.OnLargeScreen="70%"
+                Responsive:MediaQuery.OnMediumScreen="100%"
+                Responsive:MediaQuery.OnSmallScreen="100%"
+                Responsive:MediaQuery.TargetProperty="{x:Static Responsive:VisualProperty.Width}">
+
+
+                <local:TypingTextBlock
+                    Padding="12"
+                    Alignment="Left"
+                    FontSize="27"
+                    FontFamily="{DynamicResource Font:FontResource.LatoRegular}"
+                    Foreground="{StaticResource MaterialDesign.Brush.Primary.Foreground}"
+                    LineHeight="60"
+                    Text="{x:Static Strings:StringResource.HeaderText}"
+                    TextWrapping="Wrap"
+                    TypingSpeed="35"/>
+
+            </Grid>
+        </Grid>
+
+        <lottie:LottieAnimationView
+            Grid.Column="1"
+            Width="700"
+            Height="700"
+            HorizontalAlignment="Right"
+            VerticalAlignment="Bottom"
+            Panel.ZIndex="3"
+            Responsive:MediaQuery.OnExtraLargeScreen="Visible"
+            Responsive:MediaQuery.OnLargeScreen="Visible"
+            Responsive:MediaQuery.OnMediumScreen="Hidden"
+            Responsive:MediaQuery.OnSmallScreen="Hidden"
+            Responsive:MediaQuery.TargetProperty="{x:Static Responsive:VisualProperty.Visibility}"
+            AutoPlay="True"
+            RepeatCount="-1"
+            ResourcePath="{x:Static Animation:AnimationResource.BackgroundAnimation}">
+
+            <lottie:LottieAnimationView.RenderTransform>
+                <TransformGroup>
+                    <TranslateTransform
+                        X="30"
+                        Y="60"/>
+                </TransformGroup>
+            </lottie:LottieAnimationView.RenderTransform>
+
+        </lottie:LottieAnimationView>
+    </Grid>
+</UserControl>

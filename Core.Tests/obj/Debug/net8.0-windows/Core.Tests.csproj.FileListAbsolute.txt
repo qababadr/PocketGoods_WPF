@@ -150,3 +150,4 @@ C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core.T
 C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core.Tests\obj\Debug\net8.0-windows\Core.Tests.pdb
 C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core.Tests\obj\Debug\net8.0-windows\Core.Tests.genruntimeconfig.cache
 C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core.Tests\obj\Debug\net8.0-windows\ref\Core.Tests.dll
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Core.Tests\obj\Debug\net8.0-windows\Core.Tests.sourcelink.json

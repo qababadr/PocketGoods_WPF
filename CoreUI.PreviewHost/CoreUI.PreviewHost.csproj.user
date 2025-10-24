@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="Preview\AsyncImagePreview.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Preview\BreadcrumbPreview.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Preview\CardPreview.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Preview\CarouselPreview.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Preview\DialogPreview\FormDialogPreview.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Preview\DialogPreview\Form.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Preview\HeaderPreview.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Preview\Page401Preview.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Preview\Page404Preview.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Preview\PaginationPreview.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Preview\SkeletonPreview.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Preview\SnackbarPreview\SnackbarPreview.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Preview\ThemeSwitchPreview.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Preview\WarningMessagePreview.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,16 @@
+﻿<Window x:Class="CoreUI.PreviewHost.Preview.CarouselPreview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CoreUI.PreviewHost.Preview" 
+        xmlns:CoreUI="clr-namespace:CoreUI.Component;assembly=CoreUI"
+        xmlns:Mock="clr-namespace:Core.Util.Mock;assembly=Core"
+        mc:Ignorable="d"
+        Title="CarouselPreview" Height="450" Width="800">
+    <Grid>
+        <CoreUI:Carousel
+            Source="{x:Static Mock:MockData.CarouselImages}"
+            BorderRadius="{StaticResource MDBorderRadius}"/>
+    </Grid>
+</Window>

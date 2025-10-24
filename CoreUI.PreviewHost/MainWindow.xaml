@@ -1,0 +1,76 @@
+﻿<Window x:Class="CoreUI.PreviewHost.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CoreUI.PreviewHost"
+        mc:Ignorable="d"
+        Title="MainWindow" 
+        Height="450" 
+        Width="800"
+        FontFamily="{StaticResource LatoRegular}"
+        Style="{StaticResource MaterialDesignWindow}">
+    <ScrollViewer Background="{DynamicResource MaterialDesign.Background}">
+        <StackPanel Margin="10" VerticalAlignment="Center">
+            <Button
+                Margin="5"
+                Click="OpenDialogPreview"
+                Content="Dialog Preview" />
+
+            <Button
+                Margin="5"
+                Click="OpenSnackbarPreview"
+                Content="Snackbar Preview" />
+
+            <Button
+                Margin="5"
+                Click="OpenAsyncImagePreview"
+                Content="AsyncImage Preview" />
+
+            <Button
+                Margin="5"
+                Click="OpenBreadcrumbPreview"
+                Content="Breadcrumb Preview" />
+
+            <Button
+                Margin="5"
+                Click="OpenHeaderPreview"
+                Content="Header Preview" />
+
+            <Button
+                Margin="5"
+                Click="OpenCarouselPreview"
+                Content="Carousel Preview" />
+            <Button
+                Margin="5"
+                Click="OpenPage401Preview"
+                Content="Page 401 Preview" />
+
+            <Button
+                Margin="5"
+                Click="OpenPage404Preview"
+                Content="Page 404 Preview" />
+
+            <Button
+                Margin="5"
+                Click="OpenWarningMessagePreview"
+                Content="Warning message Preview" />
+
+            <Button
+                Margin="5"
+                Click="OpenPaginationPreview"
+                Content="Pagination Preview" />
+
+            <Button
+                Margin="5"
+                Click="OpenSkeletonPreview"
+                Content="Skeleton Preview" />
+
+            <Button
+                Margin="5"
+                Click="OpenThemeSwitchPreview"
+                Content="ThemeSwitch Preview" />
+
+        </StackPanel>
+    </ScrollViewer>
+</Window>
