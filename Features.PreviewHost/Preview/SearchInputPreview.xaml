@@ -1,0 +1,29 @@
+﻿<Window x:Class="Features.PreviewHost.Preview.SearchInputPreview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Features.PreviewHost.Preview" 
+        xmlns:ProductFeature="clr-namespace:ProductFeature.Presentation.Component;assembly=ProductFeature"
+        xmlns:Strings="clr-namespace:CoreUI.Local;assembly=CoreUI"
+        mc:Ignorable="d"
+        Title="SearchInputPreview" Height="450" Width="800">
+    <Grid 
+        Margin="10" 
+        Background="BlueViolet"
+        Height="400"
+        VerticalAlignment="Top">
+        <ProductFeature:SearchInput
+            Margin="15,15,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Clear="SearchInput_Clear"
+            IsProcessing="{Binding IsSearching}"
+            Query="{Binding SearchQuery}"
+            RequiredWidth="300"
+            Search="SearchInput_Search"
+            SearchLabel="{x:Static Strings:StringResource.LblSearch}"
+            SuggestedProductSelected="SearchInput_SuggestedProductSelected"
+            SuggestedProducts="{Binding PState.SuggestedProducts}"/>
+    </Grid>
+</Window>

@@ -271,7 +271,6 @@ public static class MockData
         }
     };
 
-
     public static async Task SeedUserData(PocketGoodsDatabaseContext context)
     {
         UserDTO userDTO = UserDTO;

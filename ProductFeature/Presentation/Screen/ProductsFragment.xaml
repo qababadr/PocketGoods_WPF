@@ -1,0 +1,115 @@
+﻿<UserControl x:Class="ProductFeature.Presentation.Screen.ProductsFragment"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:ProductFeature.Presentation.Screen" 
+             xmlns:Component="clr-namespace:ProductFeature.Presentation.Component" xmlns:Converter="clr-namespace:CoreUI.Converter;assembly=CoreUI"
+             xmlns:AID="clr-namespace:CoreUI.Util;assembly=CoreUI" 
+             xmlns:LocalConverter="clr-namespace:ProductFeature.Util.Converter" xmlns:CoreUI="clr-namespace:CoreUI.Component;assembly=CoreUI"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+
+    <UserControl.Resources>
+        <Converter:BooleanToVisibilityConverter
+                x:Key="BooleanToVisibilityConverter" />
+        
+        <Converter:InverseBooleanToVisibilityConverter
+                x:Key="InverseBooleanToVisibilityConverter" />
+
+        <Converter:InverseNullToBoolConverter
+            x:Key="InverseNullToBoolConverter" />
+
+        <LocalConverter:WishlistContainsProductMultiConverter
+            x:Key="WishlistContainsProductMultiConverter"/>
+
+    </UserControl.Resources>
+
+    <Grid>
+        <Component:ProductsLoadingIndicator
+            HorizontalAlignment="Center"
+            VerticalAlignment="Center"
+            Visibility="{Binding 
+            State.IsPageLoading, 
+            Converter={StaticResource BooleanToVisibilityConverter},
+            RelativeSource={RelativeSource AncestorType=UserControl}}"
+            AutomationProperties.AutomationId="{x:Static AID:UIConstants.AILoadingIndicator}"/>
+
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <ItemsControl
+                HorizontalAlignment="Center"
+                ItemsSource="{Binding 
+                State.Products, 
+                RelativeSource={RelativeSource AncestorType=UserControl}}"
+                VirtualizingPanel.IsVirtualizing="True"
+                VirtualizingPanel.VirtualizationMode="Recycling"
+                Visibility="{Binding 
+                State.IsPageLoading, 
+                Converter={StaticResource InverseBooleanToVisibilityConverter},
+                RelativeSource={RelativeSource AncestorType=UserControl}}">
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <WrapPanel />
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <Component:ProductCard
+                            Product="{Binding}"
+                            IsAuthenticated="{Binding 
+                            AuthenticatedUser,
+                            RelativeSource={RelativeSource AncestorType=UserControl}, 
+                            Converter={StaticResource InverseNullToBoolConverter}}"
+                            ToggleWishlistCommand="{Binding 
+                            ToggleWishlistCommand,
+                            RelativeSource={RelativeSource AncestorType=UserControl}}"
+                            ToggleWishlistCommandParameter="{Binding Path=Id}"
+                            LearMoreClick="OnLearMoreClick"
+                            AutomationProperties.AutomationId="{Binding 
+                            Id, 
+                            StringFormat={x:Static AID:UIConstants.AIProductPreviewID}}">
+
+                            <Component:ProductCard.InWishlist>
+                                <MultiBinding
+                                    Converter="{StaticResource WishlistContainsProductMultiConverter}">
+                                    <Binding
+                                        Path="AuthenticatedUser.ProductsIdFromWishlist"
+                                        RelativeSource="{RelativeSource AncestorType=UserControl}" />
+                                    <Binding
+                                        Path="Id"
+                                        UpdateSourceTrigger="PropertyChanged"/>
+                                </MultiBinding>
+                            </Component:ProductCard.InWishlist>
+                        </Component:ProductCard>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+            <CoreUI:Pagination
+                Grid.Row="1"
+                Margin="0,50,0,8"
+                HorizontalAlignment="Center"
+                PaginationButtonWidth="35"
+                PaginationButtonHeight="35"
+                Command="{Binding 
+                PaginationTriggerCommand, 
+                RelativeSource={RelativeSource AncestorType=UserControl}}"
+                CurrentPage="{Binding 
+                State.CurrentPage, 
+                RelativeSource={RelativeSource AncestorType=UserControl}}"
+                LastVisiblePageIndex="5"
+                PaginationCount="{Binding 
+                State.LastPage, 
+                RelativeSource={RelativeSource AncestorType=UserControl}}"
+                Visibility="{Binding 
+                State.IsPageLoading, 
+                RelativeSource={RelativeSource AncestorType=UserControl}, 
+                Converter={StaticResource InverseBooleanToVisibilityConverter}}"/>
+        </Grid>
+    </Grid>
+</UserControl>

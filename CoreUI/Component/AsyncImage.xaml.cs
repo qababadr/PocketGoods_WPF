@@ -254,7 +254,12 @@ public partial class AsyncImage : UserControl
                 image.PART_ImageControl.Source = bitmap;
                 image.PART_LoadingIndicator.Visibility = Visibility.Collapsed;
                 image.PART_ErrorIndicator.Visibility = Visibility.Collapsed;
-                AutomationProperties.SetHelpText(image.PART_ImageControl, image.Url);
+
+                if (!string.IsNullOrWhiteSpace(image.Url))
+                    AutomationProperties.SetHelpText(image.PART_ImageControl, image.Url);
+                else
+                    AutomationProperties.SetHelpText(image.PART_ImageControl, "AsyncImage");
+
                 image.RaiseEvent(new RoutedEventArgs(LoadingCompletedEvent));
             });
         }

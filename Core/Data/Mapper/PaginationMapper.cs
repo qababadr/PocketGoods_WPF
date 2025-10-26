@@ -5,7 +5,7 @@ namespace Core.Data.Mapper;
 
 public static class PaginationResponseDTOExtension
 {
-    public static PaginationResponse<Model> PaginationResponse<Model, DTO>(
+    public static PaginationResponse<Model> ToPaginationResponse<Model, DTO>(
         this PaginationResponseDTO<DTO> dto,
         Func<DTO, Model> selector
     )

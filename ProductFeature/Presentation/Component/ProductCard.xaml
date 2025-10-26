@@ -1,0 +1,259 @@
+﻿<UserControl x:Class="ProductFeature.Presentation.Component.ProductCard"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:ProductFeature.Presentation.Component" 
+             xmlns:CoreUI="clr-namespace:CoreUI.Component;assembly=CoreUI"
+             xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+             xmlns:AID="clr-namespace:CoreUI.Util;assembly=CoreUI" 
+             xmlns:svgl="https://github.com/dotnetprojects/SVGImage"
+             xmlns:Strings="clr-namespace:CoreUI.Local;assembly=CoreUI" 
+             xmlns:Images="clr-namespace:CoreUI.Assets.Images;assembly=CoreUI" xmlns:Converter="clr-namespace:CoreUI.Converter;assembly=CoreUI"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <d:ResourceDictionary
+                    Source="/CoreUI;component/Properties/DesignTimeResources.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+
+            <Converter:BooleanToVisibilityConverter
+                x:Key="BooleanToVisibilityConverter"/>
+
+            <Converter:AutomationIdFormatterConverter
+                x:Key="AutomationIdFormatterConverter" />
+
+            <Style
+                x:Key="ActionButtonsContainer"
+                TargetType="StackPanel">
+
+                <Setter
+                    Property="HorizontalAlignment"
+                    Value="Right"/>
+
+                <Setter
+                    Property="Margin">
+                    <Setter.Value>
+                        <Thickness
+                            Right="-40"
+                            Top="15" />
+                    </Setter.Value>
+                </Setter>
+
+                <Setter
+                    Property="Opacity"
+                    Value="0" />
+
+            </Style>
+
+            <Storyboard
+                x:Key="ShowMenuAnimationStoryboard"
+                Completed="OnShowMenuAnimationCompleted">
+
+                <ThicknessAnimation
+                    Storyboard.TargetName="ActionButtonsContainer"
+                    Storyboard.TargetProperty="Margin"
+                    From="0,15,-40,0"
+                    To="0,15,10,0"
+                    Duration="0:0:0.25">
+                    <ThicknessAnimation.EasingFunction>
+                        <QuadraticEase
+                            EasingMode="EaseIn" />
+                    </ThicknessAnimation.EasingFunction>
+                </ThicknessAnimation>
+                <DoubleAnimation
+                    Storyboard.TargetName="ActionButtonsContainer"
+                    Storyboard.TargetProperty="Opacity"
+                    From="0"
+                    To="1"
+                    Duration="0:0:0.25"/>
+            </Storyboard>
+
+            <Storyboard
+                x:Key="HideMenuAnimationStoryboard"
+                Completed="OnHideMenuAnimationCompleted">
+                <ThicknessAnimation
+                    Storyboard.TargetName="ActionButtonsContainer"
+                    Storyboard.TargetProperty="Margin"
+                    From="0,15,10,0"
+                    To="0,15,-40,0"
+                    Duration="0:0:0.25">
+                    <ThicknessAnimation.EasingFunction>
+                        <QuadraticEase
+                            EasingMode="EaseOut" />
+                    </ThicknessAnimation.EasingFunction>
+                </ThicknessAnimation>
+                <DoubleAnimation
+                    Storyboard.TargetName="ActionButtonsContainer"
+                    Storyboard.TargetProperty="Opacity"
+                    From="1"
+                    To="0"
+                    Duration="0:0:0.25" />
+            </Storyboard>
+
+        </ResourceDictionary>
+    </UserControl.Resources>
+
+    <Grid
+        MouseEnter="Grid_MouseEnter"
+        MouseLeave="Grid_MouseLeave">
+        <CoreUI:Card
+            Width="400"
+            Margin="85,0,85,25"
+            CardBackground="{DynamicResource MaterialDesign.Brush.Surface}"
+            BorderRadius="6">
+            <Grid
+                x:Name="Grid">
+                
+                <Grid.RowDefinitions>
+                    <RowDefinition
+                        Height="*" />
+                    <RowDefinition
+                        Height=".3*" />
+                    <RowDefinition
+                        Height=".4*" />
+                </Grid.RowDefinitions>
+
+                <Grid>
+                    <CoreUI:AsyncImage
+                       BorderRadius="6,6,0,0"
+                        QualityLevel="10"
+                        AID="{Binding
+                        Product.Id,
+                        RelativeSource={RelativeSource AncestorType=local:ProductCard},
+                        StringFormat={x:Static AID:UIConstants.AIProductPreviewImageID}}"
+                        Url="{Binding 
+                        Product.Thumbnail, 
+                        RelativeSource={RelativeSource AncestorType=local:ProductCard}}">
+
+                        <CoreUI:AsyncImage.LoadingIndicator>
+                            <Grid
+                                Height="300"
+                                Background="{DynamicResource MaterialDesign.Background}">
+                                <ProgressBar
+                                    Width="60"
+                                    HorizontalAlignment="Center"
+                                    VerticalAlignment="Center"
+                                    IsIndeterminate="True"
+                                    Style="{StaticResource MaterialDesignCircularProgressBar}"
+                                    Value="0" />
+                            </Grid>
+                        </CoreUI:AsyncImage.LoadingIndicator>
+                        <CoreUI:AsyncImage.ErrorIndicator>
+                            <svgl:SVGImage
+                                HorizontalAlignment="Center"
+                                VerticalAlignment="Center"
+                                Width="60"
+                                Height="60"
+                                OverrideFillColor="{Binding 
+                                Source={StaticResource MaterialDesign.Brush.Error},
+                                Path=Color}"
+                                Source="{x:Static Images:ImageResources.Information}" />
+                        </CoreUI:AsyncImage.ErrorIndicator>
+                    </CoreUI:AsyncImage>
+                    <StackPanel
+                        x:Name="ActionButtonsContainer"
+                        Style="{StaticResource ActionButtonsContainer}"
+                        Visibility="{Binding 
+                        IsAuthenticated,
+                        RelativeSource={RelativeSource AncestorType=local:ProductCard},
+                        Converter={StaticResource BooleanToVisibilityConverter}}">
+
+                        <local:ToggleWishlistButton
+                            Background="{DynamicResource MaterialDesign.Brush.Surface}"
+                            InWishlist="{Binding 
+                            InWishlist,
+                            RelativeSource={RelativeSource AncestorType=local:ProductCard}}"
+                            ToggleWishlistCommand="{Binding 
+                            ToggleWishlistCommand,
+                            RelativeSource={RelativeSource AncestorType=local:ProductCard}}"
+                            ToggleWishlistCommandParameter="{Binding 
+                            ToggleWishlistCommandParameter, 
+                            RelativeSource={RelativeSource AncestorType=local:ProductCard}}">
+                            <local:ToggleWishlistButton.AID>
+                                <MultiBinding
+                                    Converter="{StaticResource AutomationIdFormatterConverter}">
+
+                                    <Binding
+                                        Path="Product.Id"
+                                        RelativeSource="{RelativeSource AncestorType=local:ProductCard}" />
+
+                                    <Binding
+                                        Mode="OneTime"
+                                        Source="{x:Static AID:UIConstants.AIProductPreviewToggleWishlistButton}" />
+
+                                </MultiBinding>
+                            </local:ToggleWishlistButton.AID>
+                        </local:ToggleWishlistButton>
+                    </StackPanel>
+                </Grid>
+
+                <StackPanel
+                    Grid.Row="1"
+                    Margin="10,0,10,0">
+                    <TextBlock
+                        Margin="0,5"
+                        HorizontalAlignment="Center"
+                        FontSize="{StaticResource XLargeFontSize}"
+                        Foreground="{DynamicResource MaterialDesign.Foreground}"
+                        Text="{Binding 
+                        Product.Title, 
+                        RelativeSource={RelativeSource AncestorType=local:ProductCard}}"
+                        TextWrapping="WrapWithOverflow"
+                        AutomationProperties.AutomationId="{Binding 
+                        Product.Id,
+                        RelativeSource={RelativeSource AncestorType=local:ProductCard},
+                        StringFormat={x:Static AID:UIConstants.AIProductPreviewTitleID}}"/>
+                    <TextBlock
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Center"
+                        FontWeight="SemiBold"
+                        Foreground="{DynamicResource MaterialDesign.Brush.Secondary}"
+                        Style="{StaticResource MaterialDesignBody2TextBlock}"
+                        AutomationProperties.AutomationId="{Binding 
+                        Product.Id,
+                        RelativeSource={RelativeSource AncestorType=local:ProductCard},
+                        StringFormat={x:Static AID:UIConstants.AIProductPreviewPriceID}}">
+
+                        <TextBlock.Text>
+                            <Binding
+                                Path="Product.Price"
+                                RelativeSource="{RelativeSource AncestorType=local:ProductCard}"
+                                StringFormat="{x:Static Strings:StringResource.LblPriceValue}"/>
+                        </TextBlock.Text>
+
+                    </TextBlock>
+                </StackPanel>
+
+                <Button
+                    Name="LearnMoreButton"
+                    Grid.Row="2"
+                    Width="120"
+                    Margin="0,10,0,15"
+                    Content="{x:Static Strings:StringResource.LearnMore}"
+                    Click="OnLearnMoreClick"
+                    Visibility="Hidden">
+
+                    <AutomationProperties.AutomationId>
+                        <MultiBinding
+                            Converter="{StaticResource AutomationIdFormatterConverter}">
+                            <Binding
+                                Path="Product.Id"
+                                RelativeSource="{RelativeSource AncestorType=local:ProductCard}" />
+                            <Binding
+                                Mode="OneTime"
+                                Source="{x:Static AID:UIConstants.AIProductPreviewLearnMoreButtonID}" />
+                        </MultiBinding>
+                    </AutomationProperties.AutomationId>
+
+                    <Button.RenderTransform>
+                        <TranslateTransform X="-50"/>
+                    </Button.RenderTransform>
+                </Button>
+            </Grid>
+        </CoreUI:Card>   
+    </Grid>
+</UserControl>

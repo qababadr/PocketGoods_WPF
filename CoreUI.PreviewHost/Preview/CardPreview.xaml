@@ -47,6 +47,5 @@
                 HorizontalAlignment="Center"
                 VerticalAlignment="Center" />
         </CoreUI:Card>
-        
     </Grid>
 </Window>

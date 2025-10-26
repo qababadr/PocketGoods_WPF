@@ -16,8 +16,9 @@ public record User
 
     public int WishlistCount => Wishlist.Count;
 
-    public ObservableCollection<long> ProductsFromWishlist =>
-        [.. Wishlist.Select(item => item.ProductId)];
+    public ObservableCollection<long> ProductsIdFromWishlist
+        => [.. Wishlist.Select(item => item.ProductId)];
+
 
     public override string ToString()
     {
