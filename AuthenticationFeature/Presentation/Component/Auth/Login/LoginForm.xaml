@@ -1,0 +1,221 @@
+﻿<UserControl x:Class="AuthenticationFeature.Presentation.Component.Auth.Login.LoginForm"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:AuthenticationFeature.Presentation.Component.Auth.Login"
+             xmlns:Converter="clr-namespace:CoreUI.Converter;assembly=CoreUI"
+             xmlns:CoreUI="clr-namespace:CoreUI.Component;assembly=CoreUI"
+             xmlns:CoreUIImages="clr-namespace:CoreUI.Assets.Images;assembly=CoreUI"
+             xmlns:Strings="clr-namespace:CoreUI.Local;assembly=CoreUI"
+             xmlns:svgl="https://github.com/dotnetprojects/SVGImage"
+             xmlns:AID="clr-namespace:CoreUI.Util;assembly=CoreUI"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+
+    <UserControl.Resources>
+        <Converter:ValidationErrorToColorConverter
+            x:Key="ValidationErrorToColorConverter"
+            DefaultBrush="{StaticResource MaterialDesign.Brush.Secondary}"
+            ErrorBrush="{StaticResource MaterialDesign.Brush.Error}" />
+
+        <Converter:BoolToTextFieldTypeConverter
+            x:Key="BoolToTextFieldTypeConverter" />
+
+        <Converter:BooleanToIconConverter
+            x:Key="BooleanToIconConverter"
+            TrueIcon="{x:Static CoreUIImages:ImageResources.Eye}"
+            FalseIcon="{x:Static CoreUIImages:ImageResources.EyeClosed}" />
+
+    </UserControl.Resources>
+
+    <StackPanel Margin="10">
+        <StackPanel.Resources>
+            <Style
+                TargetType="CoreUI:TextField">
+                <Setter
+                    Property="Margin"
+                    Value="5,10,5,10" />
+            </Style>
+        </StackPanel.Resources>
+
+        <CoreUI:WarningMessage
+            Background="{StaticResource MaterialDesign.Brush.Error}"
+            Margin="16,0,16,26"
+            IconName="{x:Static CoreUIImages:ImageResources.Information}"
+            IconSize="40"
+            Text="{Binding
+            State.AlertText,
+            RelativeSource={RelativeSource AncestorType=UserControl}}"
+            IsVisible="{Binding 
+            State.AlertVisible,
+            RelativeSource={RelativeSource AncestorType=UserControl}}" />
+
+        <CoreUI:TextField
+            AID="{x:Static AID:UIConstants.AILoginFormEmailTextField}"
+            BorderRadius="{StaticResource MDBorderRadius}"
+            BorderWeight="1.5"
+            Label="{x:Static Strings:StringResource.LblEmail}"
+            Text="{Binding 
+            Email, 
+            RelativeSource={RelativeSource AncestorType=UserControl}, 
+            UpdateSourceTrigger=PropertyChanged, 
+            ValidatesOnDataErrors=True, 
+            NotifyOnValidationError=True, 
+            Mode=TwoWay}"
+            ErrorMessage="{Binding 
+            EmailErrorMessage,
+            RelativeSource={RelativeSource AncestorType=UserControl}}"
+            ApplyValidationStyle="{Binding
+            ShouldValidate,
+            RelativeSource={RelativeSource AncestorType=UserControl}}"
+            BackgroundColor="{DynamicResource MaterialDesign.Brush.Surface}">
+
+            <CoreUI:TextField.LeadingContent>
+                <svgl:SVGImage
+                    Width="20"
+                    Height="20"
+                    Margin="0,0,4,2"
+                    VerticalAlignment="Center"
+                    Source="{x:Static CoreUIImages:ImageResources.EmailOutline}">
+
+                    <svgl:SVGImage.OverrideFillColor>
+                        <MultiBinding 
+                            Converter="{StaticResource ValidationErrorToColorConverter}">
+                            <Binding
+                                Path="EmailErrorMessage"
+                                RelativeSource="{RelativeSource AncestorType=local:LoginForm}"/>
+
+                            <Binding
+                                Path="ShouldValidate"
+                                RelativeSource="{RelativeSource AncestorType=local:LoginForm}" />
+
+                        </MultiBinding>
+                    </svgl:SVGImage.OverrideFillColor>
+
+                </svgl:SVGImage>
+            </CoreUI:TextField.LeadingContent>
+
+        </CoreUI:TextField>
+
+        <CoreUI:TextField
+            AID="{x:Static AID:UIConstants.AILoginFormPasswordTextField}"
+            BorderRadius="{StaticResource MDBorderRadius}"
+            BorderWeight="1.5"
+            Label="{x:Static Strings:StringResource.LblPassword}"
+            Text="{Binding 
+            Password,
+            RelativeSource={RelativeSource AncestorType=UserControl},
+            UpdateSourceTrigger=PropertyChanged, ValidatesOnDataErrors=True,
+            NotifyOnValidationError=True,
+            Mode=TwoWay}"
+            Type="{Binding 
+            State.IsPasswordVisible,
+            RelativeSource={RelativeSource AncestorType=UserControl},
+            Converter={StaticResource BoolToTextFieldTypeConverter}}"
+            ErrorMessage="{Binding 
+            PasswordErrorMessage,
+            RelativeSource={RelativeSource AncestorType=UserControl}}"
+            ApplyValidationStyle="{Binding
+            ShouldValidate,
+            RelativeSource={RelativeSource AncestorType=UserControl}}"
+            BackgroundColor="{DynamicResource MaterialDesign.Brush.Surface}">
+
+            <CoreUI:TextField.LeadingContent>
+                <svgl:SVGImage
+                    Width="20"
+                    Height="20"
+                    Margin="0,0,4,2"
+                    VerticalAlignment="Center"
+                    Source="{x:Static CoreUIImages:ImageResources.Lock}">
+                    <svgl:SVGImage.OverrideFillColor>
+                        <MultiBinding
+                            Converter="{StaticResource ValidationErrorToColorConverter}">
+                            <Binding
+                                Path="PasswordErrorMessage"
+                                RelativeSource="{RelativeSource AncestorType=local:LoginForm}" />
+                            <Binding
+                                Path="ShouldValidate"
+                                RelativeSource="{RelativeSource AncestorType=local:LoginForm}" />
+                        </MultiBinding>
+                    </svgl:SVGImage.OverrideFillColor>
+                </svgl:SVGImage>
+            </CoreUI:TextField.LeadingContent>
+
+            <CoreUI:TextField.TrailingContent>
+                <Border
+                    Width="20"
+                    Height="20"
+                    Margin="0,0,8,2"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Center"
+                    Background="Transparent"
+                    MouseDown="OnTogglePasswordVisible"
+                    Cursor="Hand">
+                    <svgl:SVGImage
+                        OverrideFillColor="{Binding 
+                        Source={StaticResource MaterialDesign.Brush.Secondary}, 
+                        Path=Color}"
+                        Source="{Binding 
+                        State.IsPasswordVisible,
+                        RelativeSource={RelativeSource AncestorType=local:LoginForm},
+                        Converter={StaticResource BooleanToIconConverter}}"/>
+                </Border>
+            </CoreUI:TextField.TrailingContent>
+        </CoreUI:TextField>
+
+        <Button
+            AutomationProperties.AutomationId="{x:Static AID:UIConstants.AILoginFormRegisterNowButton}"
+            Padding="0"
+            Command="{Binding
+            Path=RegisterNowCommand,
+            RelativeSource={RelativeSource AncestorType=UserControl},
+            Mode=OneWay}"
+            HorizontalAlignment="Center"
+            Margin="0,25,0,25"
+            Style="{StaticResource MaterialDesignFlatButton}">
+
+            <TextBlock
+                Padding="0"
+                Foreground="{StaticResource MaterialDesign.Brush.Primary}"
+                Style="{StaticResource MaterialDesignBody1TextBlock}"
+                Text="{x:Static Strings:StringResource.LblRegisterNow}"
+                TextDecorations="Underline" />
+
+        </Button>
+
+        <Separator
+            Margin="0,20,0,20"
+            Background="{StaticResource MaterialDesign.Brush.Secondary.Light}" />
+
+        <StackPanel
+            Margin="0,20,0,10"
+            HorizontalAlignment="Right"
+            Orientation="Horizontal">
+
+            <Button
+                Margin="0,0,15,0"
+                Background="{StaticResource DisabledTextColor}"
+                BorderBrush="{StaticResource DisabledTextColor}"
+                Click="OnClose" 
+                Content="{x:Static Strings:StringResource.LblClose}" />
+
+            <CoreUI:ProgressButton
+                AID="{x:Static AID:UIConstants.AILoginFormLoginButton}"
+                Command="{Binding
+                Path=LoginCommand,
+                RelativeSource={RelativeSource AncestorType=UserControl},
+                Mode=OneWay}"
+                IsLoading="{Binding
+                State.IsLoading,
+                RelativeSource={RelativeSource AncestorType=UserControl}}">
+                <CoreUI:ProgressButton.Slot>
+                    <TextBlock
+                        Foreground="{StaticResource MaterialDesign.Brush.Primary.Foreground}"
+                        Style="{StaticResource MaterialDesignButtonTextBlock}"
+                        Text="{x:Static Strings:StringResource.TxtLogin}" />
+                </CoreUI:ProgressButton.Slot>
+            </CoreUI:ProgressButton>
+        </StackPanel>
+    </StackPanel>
+</UserControl>

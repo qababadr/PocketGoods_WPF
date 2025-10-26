@@ -1,0 +1,20 @@
+﻿AuthenticationFeature
+
+
+library
+C#
+.cs
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\AuthenticationFeature\obj\Debug\net8.0-windows\
+AuthenticationFeature
+none
+false
+TRACE;DEBUG;NET;NET8_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+
+51307939258
+
+301401140122
+235-1565892834
+Presentation\Component\Auth\AuthAccess.xaml;Presentation\Component\Auth\Login\LoginForm.xaml;Presentation\Component\Auth\Register\RegisterForm.xaml;Presentation\Component\Auth\Toolbar\Toolbar.xaml;Presentation\Component\UserMenu.xaml;
+
+False
+

@@ -174,3 +174,5 @@ C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Featur
 C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.Tests\obj\Debug\net8.0-windows\Features.Tests.pdb
 C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.Tests\obj\Debug\net8.0-windows\Features.Tests.genruntimeconfig.cache
 C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.Tests\obj\Debug\net8.0-windows\ref\Features.Tests.dll
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.Tests\bin\Debug\net8.0-windows\AuthenticationFeature.dll
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.Tests\bin\Debug\net8.0-windows\AuthenticationFeature.pdb

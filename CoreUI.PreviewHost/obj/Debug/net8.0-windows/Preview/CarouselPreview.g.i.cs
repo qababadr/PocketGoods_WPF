@@ -55,7 +55,7 @@ namespace CoreUI.PreviewHost.Preview {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/CoreUI.PreviewHost;V1.0.0.0;component/preview/carouselpreview.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/CoreUI.PreviewHost;component/preview/carouselpreview.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\Preview\CarouselPreview.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

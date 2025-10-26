@@ -54,7 +54,7 @@ namespace CoreUI.PreviewHost.Preview {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/CoreUI.PreviewHost;V1.0.0.0;component/preview/themeswitchpreview.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/CoreUI.PreviewHost;component/preview/themeswitchpreview.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\Preview\ThemeSwitchPreview.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

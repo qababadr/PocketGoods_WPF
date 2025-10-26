@@ -1,0 +1,340 @@
+﻿<UserControl x:Class="AuthenticationFeature.Presentation.Component.Auth.Register.RegisterForm"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:AuthenticationFeature.Presentation.Component.Auth.Register"
+             xmlns:Converter="clr-namespace:CoreUI.Converter;assembly=CoreUI"
+             xmlns:CoreUI="clr-namespace:CoreUI.Component;assembly=CoreUI"
+             xmlns:CoreUIImages="clr-namespace:CoreUI.Assets.Images;assembly=CoreUI"
+             xmlns:Strings="clr-namespace:CoreUI.Local;assembly=CoreUI"
+             xmlns:svgl="https://github.com/dotnetprojects/SVGImage"
+             xmlns:AID="clr-namespace:CoreUI.Util;assembly=CoreUI" 
+             xmlns:LocalConverter="clr-namespace:AuthenticationFeature.Presentation.Util.Converter"
+             mc:Ignorable="d" 
+             d:DesignHeight="520" d:DesignWidth="800">
+
+    <UserControl.Resources>
+
+        <Converter:BoolToTextFieldTypeConverter
+            x:Key="BoolToTextFieldTypeConverter" />
+
+        <Converter:ValidationErrorToColorConverter
+            x:Key="ValidationErrorToColorConverter"
+            DefaultBrush="{StaticResource MaterialDesign.Brush.Secondary}"
+            ErrorBrush="{StaticResource MaterialDesign.Brush.Error}" />
+
+        <Converter:BooleanToVisibilityConverter
+            x:Key="BooleanToVisibilityConverter" />
+
+        <LocalConverter:AlertTypeToBrushConverter
+            x:Key="AlertTypeToBrushConverter"
+            SuccessBrush="{StaticResource MaterialDesign.Brush.Success}"
+            ErrorBrush="{StaticResource MaterialDesign.Brush.Error}" />
+
+        <LocalConverter:AlertTypeToIconConverter
+            x:Key="AlertTypeToIconConverter"
+            SuccessIcon="{x:Static CoreUIImages:ImageResources.CheckCircle}"
+            ErrorIcon="{x:Static CoreUIImages:ImageResources.Information}" />
+
+        <Converter:BooleanToIconConverter
+            x:Key="BooleanToIconConverter"
+            TrueIcon="{x:Static CoreUIImages:ImageResources.Eye}"
+            FalseIcon="{x:Static CoreUIImages:ImageResources.EyeClosed}" />
+        
+    </UserControl.Resources>
+
+    <StackPanel
+        Margin="10">
+        <StackPanel.Resources>
+            <Style
+                TargetType="CoreUI:TextField">
+                <Setter
+                    Property="Margin"
+                    Value="5,5,5,10" />
+            </Style>
+        </StackPanel.Resources>
+
+        <CoreUI:WarningMessage
+            AID="{x:Static AID:UIConstants.AIWarningMessage}"
+            IsVisible="{Binding
+            State.AlertVisible,
+            RelativeSource={RelativeSource AncestorType=UserControl}}"
+            Background="{Binding
+            State.AlertType,
+            RelativeSource={RelativeSource AncestorType=UserControl},
+            Converter={StaticResource AlertTypeToBrushConverter}}"
+            Margin="16,16,16, 26"
+            IconName="{Binding 
+            State.AlertType, 
+            RelativeSource={RelativeSource AncestorType=UserControl},
+            Converter={StaticResource AlertTypeToIconConverter}}"
+            IconSize="40"
+            Text="{Binding
+            State.AlertText,
+            RelativeSource={RelativeSource AncestorType=UserControl}}"
+            Visibility="{Binding 
+            State.AlertVisible,
+            RelativeSource={RelativeSource AncestorType=UserControl},
+            Converter={StaticResource BooleanToVisibilityConverter}}" />
+
+        <CoreUI:TextField
+            AID="{x:Static AID:UIConstants.AIRegisterFormFullNameField}"
+            BorderRadius="{StaticResource MDBorderRadius}"
+            BorderWeight="1.5"
+            Label="{x:Static Strings:StringResource.LblFirstAndLastName}"
+            Text="{Binding 
+            FullName, 
+            RelativeSource={RelativeSource AncestorType=UserControl}, 
+            UpdateSourceTrigger=PropertyChanged, 
+            ValidatesOnDataErrors=True, 
+            NotifyOnValidationError=True, 
+            Mode=TwoWay}"
+            ErrorMessage="{Binding 
+            FullNameError,
+            RelativeSource={RelativeSource AncestorType=UserControl}}"
+            ApplyValidationStyle="{Binding
+            ShouldValidate,
+            RelativeSource={RelativeSource AncestorType=UserControl}}"
+            BackgroundColor="{DynamicResource MaterialDesign.Brush.Surface}">
+            <CoreUI:TextField.LeadingContent>
+                <svgl:SVGImage
+                    Width="20"
+                    Height="20"
+                    Margin="0,0,4,2"
+                    VerticalAlignment="Center"
+                    Source="{x:Static CoreUIImages:ImageResources.Tag}">
+                    <svgl:SVGImage.OverrideFillColor>
+                        <MultiBinding
+                            Converter="{StaticResource ValidationErrorToColorConverter}">
+                            <Binding
+                                Path="FullNameError"
+                                RelativeSource="{RelativeSource AncestorType=local:RegisterForm}" />
+                            <Binding
+                                Path="ShouldValidate"
+                                RelativeSource="{RelativeSource AncestorType=local:RegisterForm}" />
+                        </MultiBinding>
+                    </svgl:SVGImage.OverrideFillColor>
+                </svgl:SVGImage>
+            </CoreUI:TextField.LeadingContent>
+        </CoreUI:TextField>
+
+        <CoreUI:TextField
+            AID="{x:Static AID:UIConstants.AIRegisterFormEmailField}"
+            BorderRadius="{StaticResource MDBorderRadius}"
+            BorderWeight="1.5"
+            Label="{x:Static Strings:StringResource.LblEmail}"
+            Text="{Binding 
+            Email, 
+            RelativeSource={RelativeSource AncestorType=UserControl}, 
+            UpdateSourceTrigger=PropertyChanged, 
+            ValidatesOnDataErrors=True, 
+            NotifyOnValidationError=True, 
+            Mode=TwoWay}"
+            ErrorMessage="{Binding 
+            EmailError,
+            RelativeSource={RelativeSource AncestorType=UserControl}}"
+            ApplyValidationStyle="{Binding
+            ShouldValidate,
+            RelativeSource={RelativeSource AncestorType=UserControl}}"
+            BackgroundColor="{DynamicResource MaterialDesign.Brush.Surface}">
+            <CoreUI:TextField.LeadingContent>
+                <svgl:SVGImage
+                    Width="20"
+                    Height="20"
+                    Margin="0,0,4,2"
+                    VerticalAlignment="Center"
+                    Source="{x:Static CoreUIImages:ImageResources.EmailOutline}">
+                    <svgl:SVGImage.OverrideFillColor>
+                        <MultiBinding
+                            Converter="{StaticResource ValidationErrorToColorConverter}">
+                            <Binding
+                                Path="EmailError"
+                                RelativeSource="{RelativeSource AncestorType=local:RegisterForm}" />
+                            <Binding
+                                Path="ShouldValidate"
+                                RelativeSource="{RelativeSource AncestorType=local:RegisterForm}" />
+                        </MultiBinding>
+                    </svgl:SVGImage.OverrideFillColor>
+                </svgl:SVGImage>
+            </CoreUI:TextField.LeadingContent>
+        </CoreUI:TextField>
+
+        <CoreUI:TextField
+            AID="{x:Static AID:UIConstants.AIRegisterFormPasswordField}"
+            BorderRadius="{StaticResource MDBorderRadius}"
+            BorderWeight="1.5"
+            Label="{x:Static Strings:StringResource.LblPassword}"
+            Text="{Binding 
+            Password,
+            RelativeSource={RelativeSource AncestorType=UserControl},
+            UpdateSourceTrigger=PropertyChanged, ValidatesOnDataErrors=True,
+            NotifyOnValidationError=True,
+            Mode=TwoWay}"
+            Type="{Binding 
+            State.IsPasswordVisible,
+            RelativeSource={RelativeSource AncestorType=UserControl},
+            Converter={StaticResource BoolToTextFieldTypeConverter}}"
+            ErrorMessage="{Binding 
+            PasswordError,
+            RelativeSource={RelativeSource AncestorType=UserControl}}"
+            ApplyValidationStyle="{Binding
+            ShouldValidate,
+            RelativeSource={RelativeSource AncestorType=UserControl}}"
+            BackgroundColor="{DynamicResource MaterialDesign.Brush.Surface}">
+            <CoreUI:TextField.LeadingContent>
+                <svgl:SVGImage
+                    Width="20"
+                    Height="20"
+                    Margin="0,0,4,2"
+                    VerticalAlignment="Center"
+                    Source="{x:Static CoreUIImages:ImageResources.Lock}">
+                    <svgl:SVGImage.OverrideFillColor>
+                        <MultiBinding
+                            Converter="{StaticResource ValidationErrorToColorConverter}">
+                            <Binding
+                                Path="PasswordError"
+                                RelativeSource="{RelativeSource AncestorType=local:RegisterForm}" />
+                            <Binding
+                                Path="ShouldValidate"
+                                RelativeSource="{RelativeSource AncestorType=local:RegisterForm}" />
+                        </MultiBinding>
+                    </svgl:SVGImage.OverrideFillColor>
+                </svgl:SVGImage>
+            </CoreUI:TextField.LeadingContent>
+            <CoreUI:TextField.TrailingContent>
+                <Border
+                    Width="20"
+                    Height="20"
+                    Margin="0,0,8,2"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Center"
+                    Background="Transparent"
+                    Cursor="Hand"
+                    MouseDown="OnTogglePasswordVisible">
+                    <svgl:SVGImage
+                        OverrideFillColor="{Binding 
+                        Source={StaticResource MaterialDesign.Brush.Secondary}, 
+                        Path=Color}"
+                        Source="{Binding 
+                        State.IsPasswordVisible,
+                        RelativeSource={RelativeSource AncestorType=local:RegisterForm},
+                        Converter={StaticResource BooleanToIconConverter}}" />
+                </Border>
+            </CoreUI:TextField.TrailingContent>
+        </CoreUI:TextField>
+
+        <CoreUI:TextField
+            AID="{x:Static AID:UIConstants.AIRegisterFormConfirmPasswordField}"
+            BorderRadius="{StaticResource MDBorderRadius}"
+            BorderWeight="1.5"
+            Label="{x:Static Strings:StringResource.LblConfirmPassword}"
+            Text="{Binding 
+            PasswordConfirmation,
+            RelativeSource={RelativeSource AncestorType=UserControl},
+            UpdateSourceTrigger=PropertyChanged, ValidatesOnDataErrors=True,
+            NotifyOnValidationError=True,
+            Mode=TwoWay}"
+            Type="{Binding 
+            State.IsConfirmPasswordVisible,
+            RelativeSource={RelativeSource AncestorType=UserControl},
+            Converter={StaticResource BoolToTextFieldTypeConverter}}"
+            ErrorMessage="{Binding 
+            PasswordConfirmationError,
+            RelativeSource={RelativeSource AncestorType=UserControl}}"
+            ApplyValidationStyle="{Binding
+            ShouldValidate,
+            RelativeSource={RelativeSource AncestorType=UserControl}}"
+            BackgroundColor="{DynamicResource MaterialDesign.Brush.Surface}">
+            <CoreUI:TextField.LeadingContent>
+                <svgl:SVGImage
+                    Width="20"
+                    Height="20"
+                    Margin="0,0,4,2"
+                    VerticalAlignment="Center"
+                    Source="{x:Static CoreUIImages:ImageResources.Lock}">
+                    <svgl:SVGImage.OverrideFillColor>
+                        <MultiBinding
+                            Converter="{StaticResource ValidationErrorToColorConverter}">
+                            <Binding
+                                Path="PasswordConfirmationError"
+                                RelativeSource="{RelativeSource AncestorType=local:RegisterForm}" />
+                            <Binding
+                                Path="ShouldValidate"
+                                RelativeSource="{RelativeSource AncestorType=local:RegisterForm}" />
+                        </MultiBinding>
+                    </svgl:SVGImage.OverrideFillColor>
+                </svgl:SVGImage>
+            </CoreUI:TextField.LeadingContent>
+            <CoreUI:TextField.TrailingContent>
+                <Border
+                    Width="20"
+                    Height="20"
+                    Margin="0,0,8,2"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Center"
+                    Background="Transparent"
+                    Cursor="Hand"
+                    MouseDown="OnToggleConfirmPasswordVisible">
+                    <svgl:SVGImage
+                        OverrideFillColor="{Binding 
+                        Source={StaticResource MaterialDesign.Brush.Secondary}, 
+                        Path=Color}"
+                        Source="{Binding 
+                        State.IsConfirmPasswordVisible,
+                        RelativeSource={RelativeSource AncestorType=local:RegisterForm},
+                        Converter={StaticResource BooleanToIconConverter}}" />
+                </Border>
+            </CoreUI:TextField.TrailingContent>
+        </CoreUI:TextField>
+
+        <Button
+            Padding="0"
+            Command="{Binding
+            Path=LoginNowCommand,
+            RelativeSource={RelativeSource AncestorType=UserControl},
+            Mode=OneWay}"
+            HorizontalAlignment="Center"
+            Margin="0,25,0,25"
+            Style="{StaticResource MaterialDesignFlatButton}">
+            <TextBlock
+                Padding="0"
+                Foreground="{StaticResource MaterialDesign.Brush.Primary}"
+                Style="{StaticResource MaterialDesignBody1TextBlock}"
+                Text="{x:Static Strings:StringResource.LblAlreadyRegistered}"
+                TextDecorations="Underline" />
+        </Button>
+
+        <Separator
+            Margin="0,20,0,20"
+            Background="{StaticResource MaterialDesign.Brush.Secondary.Light}" />
+
+        <StackPanel
+            Margin="0,20,0,10"
+            HorizontalAlignment="Right"
+            Orientation="Horizontal">
+
+            <Button
+                Margin="0,0,15,0"
+                Background="{StaticResource DisabledTextColor}"
+                BorderBrush="{StaticResource DisabledTextColor}"
+                Click="OnClose"
+                Content="{x:Static Strings:StringResource.LblClose}" />
+
+            <CoreUI:ProgressButton
+                AID="{x:Static AID:UIConstants.AIRegisterFormRegisterButton}"
+                Command="{Binding
+                Path=RegisterCommand,
+                RelativeSource={RelativeSource AncestorType=UserControl},
+                Mode=OneWay}">
+                <CoreUI:ProgressButton.Slot>
+                    <TextBlock
+                        Foreground="{StaticResource MaterialDesign.Brush.Primary.Foreground}"
+                        Style="{StaticResource MaterialDesignButtonTextBlock}"
+                        Text="{x:Static Strings:StringResource.LblRegister}" />
+                </CoreUI:ProgressButton.Slot>
+            </CoreUI:ProgressButton>
+        </StackPanel>
+
+    </StackPanel>
+</UserControl>

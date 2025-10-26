@@ -1,0 +1,105 @@
+﻿<Window x:Class="Features.PreviewHost.Preview.AuthenticationFeaturePreview.ToolbarPreview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Features.PreviewHost.Preview.AuthenticationFeaturePreview" 
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes" 
+        xmlns:Auth="clr-namespace:AuthenticationFeature.Presentation.Component.Auth.Toolbar;assembly=AuthenticationFeature"
+        mc:Ignorable="d"
+        Title="ToolbarPreview" Height="450" Width="800">
+    <Grid
+        Background="{DynamicResource MaterialDesign.Foreground}">
+
+        <Auth:Toolbar
+            Name="PART_Toolbar"
+            Margin="10,20,10,10"
+            ToggleLoginPasswordVisible="OnToggleLoginPasswordVisible"
+            ToggleRegisterPasswordVisible="OnToggleRegisterPasswordVisible"
+            ToggleRegisterConfirmPasswordVisible="OnToggleRegisterConfirmPasswordVisible"
+            CurrentForm="{Binding
+            DataContext.ToolbarViewModel.FormType,
+            RelativeSource={RelativeSource AncestorType=Window}}"
+            AuthenticatedUser="{Binding
+            DataContext.ToolbarViewModel.AuthenticatedUser,
+            RelativeSource={RelativeSource AncestorType=Window}}"
+            DialogTitle="{Binding 
+            DataContext.ToolbarViewModel.DialogTitle,
+            RelativeSource={RelativeSource AncestorType=Window}}"
+            LoginState="{Binding 
+            DataContext.LoginViewModel.State,
+            RelativeSource={RelativeSource AncestorType=Window}}"
+            RegisterState="{Binding 
+            DataContext.RegisterViewModel.State,
+            RelativeSource={RelativeSource AncestorType=Window}}"
+            RegisterNowCommand="{Binding
+            DataContext.ToolbarViewModel.RegisterClickCommand,
+            RelativeSource={RelativeSource AncestorType=Window}}"
+            LoginNowCommand="{Binding
+            DataContext.ToolbarViewModel.LoginNowClickCommand,
+            RelativeSource={RelativeSource AncestorType=Window}}"
+            SwitchThemeCommand="{Binding
+            DataContext.ToolbarViewModel.SwitchThemeCommand,
+            RelativeSource={RelativeSource AncestorType=Window}}"
+            LoginCommand="{Binding
+            DataContext.LoginViewModel.LoginCommand,
+            RelativeSource={RelativeSource AncestorType=Window}}"
+            LoginEmail="{Binding
+            DataContext.LoginViewModel.Email,
+            RelativeSource={RelativeSource AncestorType=Window},
+            UpdateSourceTrigger=PropertyChanged, 
+            ValidatesOnDataErrors=True, 
+            NotifyOnValidationError=True, 
+            Mode=TwoWay}"
+            LoginPassword="{Binding
+            DataContext.LoginViewModel.Password,
+            RelativeSource={RelativeSource AncestorType=Window},
+            UpdateSourceTrigger=PropertyChanged,
+            ValidatesOnDataErrors=True,
+            NotifyOnValidationError=True}"
+            FullName="{Binding
+            DataContext.RegisterViewModel.FirstAndLastName,
+            RelativeSource={RelativeSource AncestorType=Window},
+            UpdateSourceTrigger=PropertyChanged,
+            ValidatesOnDataErrors=True,
+            NotifyOnValidationError=True}"
+            Email="{Binding
+            DataContext.RegisterViewModel.Email,
+            RelativeSource={RelativeSource AncestorType=Window},
+            UpdateSourceTrigger=PropertyChanged,
+            ValidatesOnDataErrors=True,
+            NotifyOnValidationError=True}"
+            Password="{Binding
+            DataContext.RegisterViewModel.Password,
+            RelativeSource={RelativeSource AncestorType=Window},
+            UpdateSourceTrigger=PropertyChanged,
+            ValidatesOnDataErrors=True,
+            NotifyOnValidationError=True}"
+            PasswordConfirmation="{Binding
+            DataContext.RegisterViewModel.PasswordConfirmation,
+            RelativeSource={RelativeSource AncestorType=Window},
+            UpdateSourceTrigger=PropertyChanged,
+            ValidatesOnDataErrors=True,
+            NotifyOnValidationError=True}"
+            RegisterCommand="{Binding
+            DataContext.RegisterViewModel.RegisterCommand,
+            RelativeSource={RelativeSource AncestorType=Window}}"
+            LogoutCommand="{Binding
+            DataContext.ToolbarViewModel.LogoutCommand,
+            RelativeSource={RelativeSource AncestorType=Window}}" />
+
+        <materialDesign:Snackbar
+            Margin="16"
+            HorizontalAlignment="Right"
+            VerticalAlignment="Bottom"
+            Background="{Binding 
+            DataContext.SnackbarController.State.BackgroundBrush,
+            RelativeSource={RelativeSource AncestorType=Window}}"
+            IsActive="{Binding 
+            DataContext.SnackbarController.State.IsVisible,
+            RelativeSource={RelativeSource AncestorType=Window}}"
+            MessageQueue="{Binding 
+            DataContext.SnackbarController.MessageQueue,
+            RelativeSource={RelativeSource AncestorType=Window}}" />
+    </Grid>
+</Window>

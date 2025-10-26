@@ -28,6 +28,26 @@
                 Click="OpenSearchInputPreview"
                 Content="Open SearchInput Preview" />
 
+            <Button
+                Margin="5"
+                Click="OpenUserMenuPreview"
+                Content="Open UserMenu Preview" />
+
+            <Button
+                Margin="5"
+                Click="OpenLoginFormPreview"
+                Content="Login form preview" />
+
+            <Button
+                Margin="5"
+                Click="OpenRegisterFormPreview"
+                Content="Register form preview" />
+
+            <Button
+                Margin="5"
+                Click="OpenToolbarPreview"
+                Content="Toolbar preview" />
+
         </StackPanel>
     </ScrollViewer>
 </Window>

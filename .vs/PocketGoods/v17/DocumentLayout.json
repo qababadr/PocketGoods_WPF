@@ -3,44 +3,200 @@
   "WorkspaceRootPath": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{33BDAC9D-A938-889A-06E5-5637024C86A1}|ProductFeature\\ProductFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\productfeature\\data\\di\\productfeaturedomainmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{33BDAC9D-A938-889A-06E5-5637024C86A1}|ProductFeature\\ProductFeature.csproj|solutionrelative:productfeature\\data\\di\\productfeaturedomainmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\data\\di\\authenticationfeaturedomainmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\data\\di\\authenticationfeaturedomainmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\data\\repository\\authenticationrepositoryimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\data\\repository\\authenticationrepositoryimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{36CB634D-3048-45CB-971D-6C0BF651CBC5}|Features.Tests\\Features.Tests.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\features.tests\\authenticationfeaturetests\\presentation\\screen\\authviewmodeltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36CB634D-3048-45CB-971D-6C0BF651CBC5}|Features.Tests\\Features.Tests.csproj|solutionrelative:features.tests\\authenticationfeaturetests\\presentation\\screen\\authviewmodeltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\domain\\usercase\\registerusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\domain\\usercase\\registerusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{36CB634D-3048-45CB-971D-6C0BF651CBC5}|Features.Tests\\Features.Tests.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\features.tests\\authenticationfeaturetests\\presentation\\screen\\register\\registerformviewmodeltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36CB634D-3048-45CB-971D-6C0BF651CBC5}|Features.Tests\\Features.Tests.csproj|solutionrelative:features.tests\\authenticationfeaturetests\\presentation\\screen\\register\\registerformviewmodeltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\domain\\usercase\\logoutusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\domain\\usercase\\logoutusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\features.previewhost\\preview\\authenticationfeaturepreview\\loginformpreview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|solutionrelative:features.previewhost\\preview\\authenticationfeaturepreview\\loginformpreview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\domain\\usercase\\loginusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\domain\\usercase\\loginusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{36CB634D-3048-45CB-971D-6C0BF651CBC5}|Features.Tests\\Features.Tests.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\features.tests\\authenticationfeaturetests\\presentation\\screen\\login\\loginformviewmodeltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36CB634D-3048-45CB-971D-6C0BF651CBC5}|Features.Tests\\Features.Tests.csproj|solutionrelative:features.tests\\authenticationfeaturetests\\presentation\\screen\\login\\loginformviewmodeltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\domain\\usercase\\getcachedauthenticateduserusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\domain\\usercase\\getcachedauthenticateduserusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\features.previewhost\\common\\toolbarpreviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|solutionrelative:features.previewhost\\common\\toolbarpreviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\domain\\usercase\\getauthenticateduserusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\domain\\usercase\\getauthenticateduserusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\features.previewhost\\preview\\authenticationfeaturepreview\\toolbarpreview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|solutionrelative:features.previewhost\\preview\\authenticationfeaturepreview\\toolbarpreview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\domain\\usercase\\clearcacheduserusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\domain\\usercase\\clearcacheduserusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\features.previewhost\\preview\\authenticationfeaturepreview\\loginformpreview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|solutionrelative:features.previewhost\\preview\\authenticationfeaturepreview\\loginformpreview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\domain\\repository\\iauthenticationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\domain\\repository\\iauthenticationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\features.previewhost\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|solutionrelative:features.previewhost\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\features.previewhost\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|solutionrelative:features.previewhost\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\features.previewhost\\preview\\authenticationfeaturepreview\\toolbarpreview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|solutionrelative:features.previewhost\\preview\\authenticationfeaturepreview\\toolbarpreview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\features.previewhost\\preview\\authenticationfeaturepreview\\registerformpreview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|solutionrelative:features.previewhost\\preview\\authenticationfeaturepreview\\registerformpreview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\features.previewhost\\preview\\authenticationfeaturepreview\\registerformpreview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|solutionrelative:features.previewhost\\preview\\authenticationfeaturepreview\\registerformpreview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\features.previewhost\\preview\\authenticationfeaturepreview\\usermenupreview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|solutionrelative:features.previewhost\\preview\\authenticationfeaturepreview\\usermenupreview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\features.previewhost\\common\\registerformpreviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|solutionrelative:features.previewhost\\common\\registerformpreviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\features.previewhost\\common\\loginformpreviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|solutionrelative:features.previewhost\\common\\loginformpreviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\features.previewhost\\common\\previewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|solutionrelative:features.previewhost\\common\\previewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\features.previewhost\\common\\streamhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|solutionrelative:features.previewhost\\common\\streamhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\presentation\\component\\auth\\toolbar\\toolbar.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\presentation\\component\\auth\\toolbar\\toolbar.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\presentation\\component\\auth\\authviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\presentation\\component\\auth\\authviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\presentation\\component\\auth\\authevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\presentation\\component\\auth\\authevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\presentation\\component\\auth\\toolbar\\toolbar.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\presentation\\component\\auth\\toolbar\\toolbar.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\presentation\\component\\auth\\authaccess.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\presentation\\component\\auth\\authaccess.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\presentation\\component\\auth\\authaccess.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\presentation\\component\\auth\\authaccess.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\coreui\\converter\\enumtovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|solutionrelative:coreui\\converter\\enumtovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\presentation\\component\\usermenu.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\presentation\\component\\usermenu.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\coreui\\converter\\inversenulltovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|solutionrelative:coreui\\converter\\inversenulltovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\domain\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\domain\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\presentation\\util\\converter\\fullnametoinitialsconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\presentation\\util\\converter\\fullnametoinitialsconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\presentation\\component\\auth\\toolbar\\toolbarviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\presentation\\component\\auth\\toolbar\\toolbarviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\presentation\\component\\auth\\formtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\presentation\\component\\auth\\formtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\presentation\\component\\auth\\register\\registerform.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\presentation\\component\\auth\\register\\registerform.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\presentation\\component\\auth\\register\\registerform.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\presentation\\component\\auth\\register\\registerform.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\presentation\\component\\auth\\login\\loginform.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\presentation\\component\\auth\\login\\loginform.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\presentation\\component\\auth\\login\\loginform.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\presentation\\component\\auth\\login\\loginform.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\presentation\\util\\converter\\alerttypetoiconconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\presentation\\util\\converter\\alerttypetoiconconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\presentation\\util\\converter\\alerttypetobrushconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\presentation\\util\\converter\\alerttypetobrushconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\presentation\\component\\auth\\register\\registerformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\presentation\\component\\auth\\register\\registerformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\presentation\\component\\auth\\login\\loginfromviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\presentation\\component\\auth\\login\\loginfromviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\presentation\\component\\auth\\register\\registerformevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\presentation\\component\\auth\\register\\registerformevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\presentation\\component\\auth\\register\\registerformstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\presentation\\component\\auth\\register\\registerformstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\presentation\\component\\auth\\login\\loginformstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\presentation\\component\\auth\\login\\loginformstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\presentation\\component\\auth\\login\\loginformevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\presentation\\component\\auth\\login\\loginformevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\coreui\\converter\\booleantoiconconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|solutionrelative:coreui\\converter\\booleantoiconconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\coreui\\converter\\validationerrortocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|solutionrelative:coreui\\converter\\validationerrortocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\coreui\\local\\stringresource.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|solutionrelative:coreui\\local\\stringresource.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\features.previewhost\\preview\\authenticationfeaturepreview\\usermenupreview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|solutionrelative:features.previewhost\\preview\\authenticationfeaturepreview\\usermenupreview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EFA794B-FBDA-4289-B207-9805EC1CE1B8}|CoreUI.PreviewHost\\CoreUI.PreviewHost.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\coreui.previewhost\\common\\coreuipreviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EFA794B-FBDA-4289-B207-9805EC1CE1B8}|CoreUI.PreviewHost\\CoreUI.PreviewHost.csproj|solutionrelative:coreui.previewhost\\common\\coreuipreviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\authenticationfeature\\presentation\\component\\usermenu.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8DF011AA-F0D9-4425-B79C-5F6F3E4AA65C}|AuthenticationFeature\\AuthenticationFeature.csproj|solutionrelative:authenticationfeature\\presentation\\component\\usermenu.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     }
   ],
   "DocumentGroupContainers": [
@@ -63,131 +219,627 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ProductFeatureDomainModule.cs",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\ProductFeature\\Data\\DI\\ProductFeatureDomainModule.cs",
-              "RelativeDocumentMoniker": "ProductFeature\\Data\\DI\\ProductFeatureDomainModule.cs",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\ProductFeature\\Data\\DI\\ProductFeatureDomainModule.cs",
-              "RelativeToolTip": "ProductFeature\\Data\\DI\\ProductFeatureDomainModule.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAxwBQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-26T14:38:58.028Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "AuthenticationFeatureDomainModule.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Data\\DI\\AuthenticationFeatureDomainModule.cs",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Data\\DI\\AuthenticationFeatureDomainModule.cs",
               "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Data\\DI\\AuthenticationFeatureDomainModule.cs",
               "RelativeToolTip": "AuthenticationFeature\\Data\\DI\\AuthenticationFeatureDomainModule.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwBwAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-26T14:37:54.691Z",
+              "WhenOpened": "2025-10-26T23:00:16.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthViewModelTest.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.Tests\\AuthenticationFeatureTests\\Presentation\\Screen\\AuthViewModelTest.cs",
+              "RelativeDocumentMoniker": "Features.Tests\\AuthenticationFeatureTests\\Presentation\\Screen\\AuthViewModelTest.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.Tests\\AuthenticationFeatureTests\\Presentation\\Screen\\AuthViewModelTest.cs",
+              "RelativeToolTip": "Features.Tests\\AuthenticationFeatureTests\\Presentation\\Screen\\AuthViewModelTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T22:32:42.197Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "AuthenticationRepositoryImpl.cs",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Data\\Repository\\AuthenticationRepositoryImpl.cs",
-              "RelativeDocumentMoniker": "AuthenticationFeature\\Data\\Repository\\AuthenticationRepositoryImpl.cs",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Data\\Repository\\AuthenticationRepositoryImpl.cs",
-              "RelativeToolTip": "AuthenticationFeature\\Data\\Repository\\AuthenticationRepositoryImpl.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAowAwAAAAiAAAAAAAAAA==",
+              "Title": "RegisterFormViewModelTest.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.Tests\\AuthenticationFeatureTests\\Presentation\\Screen\\Register\\RegisterFormViewModelTest.cs",
+              "RelativeDocumentMoniker": "Features.Tests\\AuthenticationFeatureTests\\Presentation\\Screen\\Register\\RegisterFormViewModelTest.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.Tests\\AuthenticationFeatureTests\\Presentation\\Screen\\Register\\RegisterFormViewModelTest.cs",
+              "RelativeToolTip": "Features.Tests\\AuthenticationFeatureTests\\Presentation\\Screen\\Register\\RegisterFormViewModelTest.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAmwDIAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-26T13:32:23.816Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "RegisterUseCase.cs",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Domain\\UserCase\\RegisterUseCase.cs",
-              "RelativeDocumentMoniker": "AuthenticationFeature\\Domain\\UserCase\\RegisterUseCase.cs",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Domain\\UserCase\\RegisterUseCase.cs",
-              "RelativeToolTip": "AuthenticationFeature\\Domain\\UserCase\\RegisterUseCase.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-26T13:31:27.178Z",
+              "WhenOpened": "2025-10-26T22:27:20.507Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "LogoutUseCase.cs",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Domain\\UserCase\\LogoutUseCase.cs",
-              "RelativeDocumentMoniker": "AuthenticationFeature\\Domain\\UserCase\\LogoutUseCase.cs",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Domain\\UserCase\\LogoutUseCase.cs",
-              "RelativeToolTip": "AuthenticationFeature\\Domain\\UserCase\\LogoutUseCase.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Title": "LoginFormViewModelTest.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.Tests\\AuthenticationFeatureTests\\Presentation\\Screen\\Login\\LoginFormViewModelTest.cs",
+              "RelativeDocumentMoniker": "Features.Tests\\AuthenticationFeatureTests\\Presentation\\Screen\\Login\\LoginFormViewModelTest.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.Tests\\AuthenticationFeatureTests\\Presentation\\Screen\\Login\\LoginFormViewModelTest.cs",
+              "RelativeToolTip": "Features.Tests\\AuthenticationFeatureTests\\Presentation\\Screen\\Login\\LoginFormViewModelTest.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwFQAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-26T13:31:17.887Z",
+              "WhenOpened": "2025-10-26T22:12:36.533Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "GetCachedAuthenticatedUserUseCase.cs",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Domain\\UserCase\\GetCachedAuthenticatedUserUseCase.cs",
-              "RelativeDocumentMoniker": "AuthenticationFeature\\Domain\\UserCase\\GetCachedAuthenticatedUserUseCase.cs",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Domain\\UserCase\\GetCachedAuthenticatedUserUseCase.cs",
-              "RelativeToolTip": "AuthenticationFeature\\Domain\\UserCase\\GetCachedAuthenticatedUserUseCase.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA5AAAAAAAAAA==",
+              "DocumentIndex": 11,
+              "Title": "RegisterFormPreview.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\RegisterFormPreview.xaml.cs",
+              "RelativeDocumentMoniker": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\RegisterFormPreview.xaml.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\RegisterFormPreview.xaml.cs",
+              "RelativeToolTip": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\RegisterFormPreview.xaml.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAmwEoAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-26T13:30:57.393Z",
+              "WhenOpened": "2025-10-26T21:32:56.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginFormPreview.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\LoginFormPreview.xaml.cs",
+              "RelativeDocumentMoniker": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\LoginFormPreview.xaml.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\LoginFormPreview.xaml.cs",
+              "RelativeToolTip": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\LoginFormPreview.xaml.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAuwDUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T21:26:20.647Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "GetAuthenticatedUserUseCase.cs",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Domain\\UserCase\\GetAuthenticatedUserUseCase.cs",
-              "RelativeDocumentMoniker": "AuthenticationFeature\\Domain\\UserCase\\GetAuthenticatedUserUseCase.cs",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Domain\\UserCase\\GetAuthenticatedUserUseCase.cs",
-              "RelativeToolTip": "AuthenticationFeature\\Domain\\UserCase\\GetAuthenticatedUserUseCase.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-26T13:30:43.065Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ClearCachedUserUseCase.cs",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Domain\\UserCase\\ClearCachedUserUseCase.cs",
-              "RelativeDocumentMoniker": "AuthenticationFeature\\Domain\\UserCase\\ClearCachedUserUseCase.cs",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Domain\\UserCase\\ClearCachedUserUseCase.cs",
-              "RelativeToolTip": "AuthenticationFeature\\Domain\\UserCase\\ClearCachedUserUseCase.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-26T13:30:14.235Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "LoginUseCase.cs",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Domain\\UserCase\\LoginUseCase.cs",
-              "RelativeDocumentMoniker": "AuthenticationFeature\\Domain\\UserCase\\LoginUseCase.cs",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Domain\\UserCase\\LoginUseCase.cs",
-              "RelativeToolTip": "AuthenticationFeature\\Domain\\UserCase\\LoginUseCase.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-26T13:28:14.285Z",
+              "Title": "LoginFormPreview.xaml",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\LoginFormPreview.xaml",
+              "RelativeDocumentMoniker": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\LoginFormPreview.xaml",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\LoginFormPreview.xaml",
+              "RelativeToolTip": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\LoginFormPreview.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-26T21:26:09.858Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "IAuthenticationRepository.cs",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Domain\\Repository\\IAuthenticationRepository.cs",
-              "RelativeDocumentMoniker": "AuthenticationFeature\\Domain\\Repository\\IAuthenticationRepository.cs",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Domain\\Repository\\IAuthenticationRepository.cs",
-              "RelativeToolTip": "AuthenticationFeature\\Domain\\Repository\\IAuthenticationRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Features.PreviewHost\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Features.PreviewHost\\MainWindow.xaml.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAcwDcAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-26T13:25:29.018Z",
+              "WhenOpened": "2025-10-26T17:00:20.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Features.PreviewHost\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\MainWindow.xaml",
+              "RelativeToolTip": "Features.PreviewHost\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-26T17:00:16.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ToolbarPreview.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\ToolbarPreview.xaml.cs",
+              "RelativeDocumentMoniker": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\ToolbarPreview.xaml.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\ToolbarPreview.xaml.cs",
+              "RelativeToolTip": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\ToolbarPreview.xaml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAhwBUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T21:35:39.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ToolbarPreviewViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Common\\ToolbarPreviewViewModel.cs",
+              "RelativeDocumentMoniker": "Features.PreviewHost\\Common\\ToolbarPreviewViewModel.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Common\\ToolbarPreviewViewModel.cs",
+              "RelativeToolTip": "Features.PreviewHost\\Common\\ToolbarPreviewViewModel.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T21:23:52.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RegisterFormPreview.xaml",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\RegisterFormPreview.xaml",
+              "RelativeDocumentMoniker": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\RegisterFormPreview.xaml",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\RegisterFormPreview.xaml",
+              "RelativeToolTip": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\RegisterFormPreview.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-26T21:33:20.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ToolbarPreview.xaml",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\ToolbarPreview.xaml",
+              "RelativeDocumentMoniker": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\ToolbarPreview.xaml",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\ToolbarPreview.xaml",
+              "RelativeToolTip": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\ToolbarPreview.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-26T21:35:07.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RegisterFormPreviewViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Common\\RegisterFormPreviewViewModel.cs",
+              "RelativeDocumentMoniker": "Features.PreviewHost\\Common\\RegisterFormPreviewViewModel.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Common\\RegisterFormPreviewViewModel.cs",
+              "RelativeToolTip": "Features.PreviewHost\\Common\\RegisterFormPreviewViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T21:21:53.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoginFormPreviewViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Common\\LoginFormPreviewViewModel.cs",
+              "RelativeDocumentMoniker": "Features.PreviewHost\\Common\\LoginFormPreviewViewModel.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Common\\LoginFormPreviewViewModel.cs",
+              "RelativeToolTip": "Features.PreviewHost\\Common\\LoginFormPreviewViewModel.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAwwCYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T21:19:59.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "StreamHelper.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Common\\StreamHelper.cs",
+              "RelativeDocumentMoniker": "Features.PreviewHost\\Common\\StreamHelper.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Common\\StreamHelper.cs",
+              "RelativeToolTip": "Features.PreviewHost\\Common\\StreamHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T21:04:01.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AuthEvent.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\AuthEvent.cs",
+              "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\AuthEvent.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\AuthEvent.cs",
+              "RelativeToolTip": "AuthenticationFeature\\Presentation\\Component\\Auth\\AuthEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T20:31:01.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AuthViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\AuthViewModel.cs",
+              "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\AuthViewModel.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\AuthViewModel.cs",
+              "RelativeToolTip": "AuthenticationFeature\\Presentation\\Component\\Auth\\AuthViewModel.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwFAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T20:30:13.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserMenuPreview.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\UserMenuPreview.xaml.cs",
+              "RelativeDocumentMoniker": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\UserMenuPreview.xaml.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\UserMenuPreview.xaml.cs",
+              "RelativeToolTip": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\UserMenuPreview.xaml.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T16:58:41.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EnumToVisibilityConverter.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Converter\\EnumToVisibilityConverter.cs",
+              "RelativeDocumentMoniker": "CoreUI\\Converter\\EnumToVisibilityConverter.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Converter\\EnumToVisibilityConverter.cs",
+              "RelativeToolTip": "CoreUI\\Converter\\EnumToVisibilityConverter.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T19:54:43.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AuthAccess.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\AuthAccess.xaml.cs",
+              "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\AuthAccess.xaml.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\AuthAccess.xaml.cs",
+              "RelativeToolTip": "AuthenticationFeature\\Presentation\\Component\\Auth\\AuthAccess.xaml.cs",
+              "ViewState": "AgIAADoBAAAAAAAAAAAgwEkBAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T19:36:21.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AuthAccess.xaml",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\AuthAccess.xaml",
+              "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\AuthAccess.xaml",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\AuthAccess.xaml",
+              "RelativeToolTip": "AuthenticationFeature\\Presentation\\Component\\Auth\\AuthAccess.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-26T19:36:12.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "InverseNullToVisibilityConverter.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Converter\\InverseNullToVisibilityConverter.cs",
+              "RelativeDocumentMoniker": "CoreUI\\Converter\\InverseNullToVisibilityConverter.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Converter\\InverseNullToVisibilityConverter.cs",
+              "RelativeToolTip": "CoreUI\\Converter\\InverseNullToVisibilityConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T19:25:25.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Toolbar.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Toolbar\\Toolbar.xaml.cs",
+              "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Toolbar\\Toolbar.xaml.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Toolbar\\Toolbar.xaml.cs",
+              "RelativeToolTip": "AuthenticationFeature\\Presentation\\Component\\Auth\\Toolbar\\Toolbar.xaml.cs",
+              "ViewState": "AgIAAIcBAAAAAAAAAAAqwJABAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T19:04:58.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Toolbar.xaml",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Toolbar\\Toolbar.xaml",
+              "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Toolbar\\Toolbar.xaml",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Toolbar\\Toolbar.xaml",
+              "RelativeToolTip": "AuthenticationFeature\\Presentation\\Component\\Auth\\Toolbar\\Toolbar.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-26T19:04:48.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PreviewViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Common\\PreviewViewModel.cs",
+              "RelativeDocumentMoniker": "Features.PreviewHost\\Common\\PreviewViewModel.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Common\\PreviewViewModel.cs",
+              "RelativeToolTip": "Features.PreviewHost\\Common\\PreviewViewModel.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAABkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T16:55:09.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Domain\\Model\\User.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Model\\User.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Domain\\Model\\User.cs",
+              "RelativeToolTip": "Core\\Domain\\Model\\User.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAUwBAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T19:20:28.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "FullNameToInitialsConverter.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Util\\Converter\\FullNameToInitialsConverter.cs",
+              "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Util\\Converter\\FullNameToInitialsConverter.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Util\\Converter\\FullNameToInitialsConverter.cs",
+              "RelativeToolTip": "AuthenticationFeature\\Presentation\\Util\\Converter\\FullNameToInitialsConverter.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T19:17:25.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FormType.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\FormType.cs",
+              "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\FormType.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\FormType.cs",
+              "RelativeToolTip": "AuthenticationFeature\\Presentation\\Component\\Auth\\FormType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T19:00:47.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ToolbarViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Toolbar\\ToolbarViewModel.cs",
+              "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Toolbar\\ToolbarViewModel.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Toolbar\\ToolbarViewModel.cs",
+              "RelativeToolTip": "AuthenticationFeature\\Presentation\\Component\\Auth\\Toolbar\\ToolbarViewModel.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAmwBYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T18:57:05.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AlertTypeToIconConverter.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Util\\Converter\\AlertTypeToIconConverter.cs",
+              "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Util\\Converter\\AlertTypeToIconConverter.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Util\\Converter\\AlertTypeToIconConverter.cs",
+              "RelativeToolTip": "AuthenticationFeature\\Presentation\\Util\\Converter\\AlertTypeToIconConverter.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T18:34:45.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UserMenu.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\UserMenu.xaml.cs",
+              "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\UserMenu.xaml.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\UserMenu.xaml.cs",
+              "RelativeToolTip": "AuthenticationFeature\\Presentation\\Component\\UserMenu.xaml.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T16:10:30.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AlertTypeToBrushConverter.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Util\\Converter\\AlertTypeToBrushConverter.cs",
+              "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Util\\Converter\\AlertTypeToBrushConverter.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Util\\Converter\\AlertTypeToBrushConverter.cs",
+              "RelativeToolTip": "AuthenticationFeature\\Presentation\\Util\\Converter\\AlertTypeToBrushConverter.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T18:33:20.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "RegisterForm.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterForm.xaml.cs",
+              "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterForm.xaml.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterForm.xaml.cs",
+              "RelativeToolTip": "AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterForm.xaml.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAuwLIAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T18:28:08.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "RegisterForm.xaml",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterForm.xaml",
+              "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterForm.xaml",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterForm.xaml",
+              "RelativeToolTip": "AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterForm.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-26T18:28:00.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "RegisterFormViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterFormViewModel.cs",
+              "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterFormViewModel.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterFormViewModel.cs",
+              "RelativeToolTip": "AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterFormViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T18:13:45.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "RegisterFormEvent.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterFormEvent.cs",
+              "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterFormEvent.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterFormEvent.cs",
+              "RelativeToolTip": "AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterFormEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T18:12:31.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "RegisterFormState.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterFormState.cs",
+              "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterFormState.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterFormState.cs",
+              "RelativeToolTip": "AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterFormState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T18:10:29.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "LoginForm.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginForm.xaml.cs",
+              "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginForm.xaml.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginForm.xaml.cs",
+              "RelativeToolTip": "AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginForm.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:33:59.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "LoginForm.xaml",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginForm.xaml",
+              "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginForm.xaml",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginForm.xaml",
+              "RelativeToolTip": "AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginForm.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-26T17:33:42.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "BooleanToIconConverter.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Converter\\BooleanToIconConverter.cs",
+              "RelativeDocumentMoniker": "CoreUI\\Converter\\BooleanToIconConverter.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Converter\\BooleanToIconConverter.cs",
+              "RelativeToolTip": "CoreUI\\Converter\\BooleanToIconConverter.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:55:32.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ValidationErrorToColorConverter.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Converter\\ValidationErrorToColorConverter.cs",
+              "RelativeDocumentMoniker": "CoreUI\\Converter\\ValidationErrorToColorConverter.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Converter\\ValidationErrorToColorConverter.cs",
+              "RelativeToolTip": "CoreUI\\Converter\\ValidationErrorToColorConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:44:47.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "StringResource.resx",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Local\\StringResource.resx",
+              "RelativeDocumentMoniker": "CoreUI\\Local\\StringResource.resx",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Local\\StringResource.resx",
+              "RelativeToolTip": "CoreUI\\Local\\StringResource.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-10-26T17:18:25.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "LoginFromViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginFromViewModel.cs",
+              "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginFromViewModel.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginFromViewModel.cs",
+              "RelativeToolTip": "AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginFromViewModel.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAowHIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:14:44.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "LoginFormEvent.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginFormEvent.cs",
+              "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginFormEvent.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginFormEvent.cs",
+              "RelativeToolTip": "AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginFormEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:14:06.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "LoginFormState.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginFormState.cs",
+              "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginFormState.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginFormState.cs",
+              "RelativeToolTip": "AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginFormState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:13:38.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "CoreUIPreviewViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI.PreviewHost\\Common\\CoreUIPreviewViewModel.cs",
+              "RelativeDocumentMoniker": "CoreUI.PreviewHost\\Common\\CoreUIPreviewViewModel.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI.PreviewHost\\Common\\CoreUIPreviewViewModel.cs",
+              "RelativeToolTip": "CoreUI.PreviewHost\\Common\\CoreUIPreviewViewModel.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAIA7wGwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T16:56:52.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "UserMenuPreview.xaml",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\UserMenuPreview.xaml",
+              "RelativeDocumentMoniker": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\UserMenuPreview.xaml",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\UserMenuPreview.xaml",
+              "RelativeToolTip": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\UserMenuPreview.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-26T16:51:13.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "UserMenu.xaml",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\UserMenu.xaml",
+              "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\UserMenu.xaml",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\UserMenu.xaml",
+              "RelativeToolTip": "AuthenticationFeature\\Presentation\\Component\\UserMenu.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-26T16:10:11.744Z",
               "EditorCaption": ""
             }
           ]

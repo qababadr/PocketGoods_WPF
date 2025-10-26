@@ -2,16 +2,25 @@
 <Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <PropertyGroup />
   <ItemGroup>
-    <Compile Update="Preview\ProductDetailScreenPreview.xaml.cs">
+    <Compile Update="Preview\AuthenticationFeaturePreview\LoginFormPreview.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
-    <Compile Update="Preview\ProductSearchResultScreenPreview.xaml.cs">
+    <Compile Update="Preview\AuthenticationFeaturePreview\ToolbarPreview.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
-    <Compile Update="Preview\ProductsFragmentPreview.xaml.cs">
+    <Compile Update="Preview\AuthenticationFeaturePreview\UserMenuPreview.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
-    <Compile Update="Preview\SearchInputPreview.xaml.cs">
+    <Compile Update="Preview\ProductFeature\ProductDetailScreenPreview.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Preview\ProductFeature\ProductSearchResultScreenPreview.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Preview\ProductFeature\ProductsFragmentPreview.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Preview\ProductFeature\SearchInputPreview.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
   </ItemGroup>

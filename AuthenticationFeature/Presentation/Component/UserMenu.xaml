@@ -1,0 +1,176 @@
+﻿<UserControl x:Class="AuthenticationFeature.Presentation.Component.UserMenu"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:AuthenticationFeature.Presentation.Component"
+             xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+             xmlns:Strings="clr-namespace:CoreUI.Local;assembly=CoreUI"
+             xmlns:svgl="https://github.com/dotnetprojects/SVGImage"
+             xmlns:CoreUIImages="clr-namespace:CoreUI.Assets.Images;assembly=CoreUI"
+             xmlns:CoreUI="clr-namespace:CoreUI.Component;assembly=CoreUI"
+             xmlns:AID="clr-namespace:CoreUI.Util;assembly=CoreUI"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <d:ResourceDictionary
+                    Source="/CoreUI;component/Properties/DesignTimeResources.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </UserControl.Resources>
+    
+    <Grid>
+        <Button
+            x:Name="MenuButton"
+            AutomationProperties.AutomationId="{x:Static AID:UIConstants.AIUserMenuButton}"
+            Click="OnMenuClick"
+            Style="{StaticResource MaterialDesignFloatingActionButton}"
+            BorderThickness="1"
+            ToolTip="Menu"
+            HorizontalAlignment="Right"
+            VerticalAlignment="Top"
+            Padding="8"
+            Width="{StaticResource MediumButtonSize}"
+            Height="{StaticResource MediumButtonSize}">
+
+            <TextBlock
+                Foreground="{DynamicResource MaterialDesign.Brush.Primary.Foreground}"
+                FontWeight="Bold"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                Text="{Binding 
+                Initials, 
+                RelativeSource={RelativeSource AncestorType=local:UserMenu}}" />
+        </Button>
+
+        <materialDesign:PopupBox
+            x:Name="PART_Menu"
+            Padding="0"
+            Margin="0"
+            PlacementMode="BottomAndAlignRightEdges"
+            IsPopupOpen="{Binding 
+            IsMenuOpen,
+            RelativeSource={RelativeSource AncestorType=local:UserMenu},
+            Mode=TwoWay}"
+            DataContext="{Binding 
+            RelativeSource={RelativeSource AncestorType=local:UserMenu}}">
+
+            <materialDesign:PopupBox.ToggleContent>
+                <materialDesign:PackIcon Kind="None"/>
+            </materialDesign:PopupBox.ToggleContent>
+
+            <StackPanel
+                Background="{DynamicResource MaterialDesign.Background}">
+
+                <MenuItem
+                    AutomationProperties.AutomationId="{x:Static AID:UIConstants.AIWishlistManagerMenuItem}"
+                    Click="OnWishlistMenuClick"
+                    Margin="0,10,0,10">
+
+                    <MenuItem.Icon>
+                        <svgl:SVGImage
+                            Name="WishlistIcon"
+                            Width="{StaticResource XSmallIconSize}"
+                            Height="{StaticResource XSmallIconSize}"
+                            OverrideFillColor="{Binding 
+                            Source={StaticResource MaterialDesign.Brush.Foreground}, 
+                            Path=Color}"
+                            Source="{x:Static CoreUIImages:ImageResources.BookHeart}" />
+                    </MenuItem.Icon>
+                    <MenuItem.Header>
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition
+                                    Width="180" />
+                                <ColumnDefinition
+                                    Width="*" />
+                            </Grid.ColumnDefinitions>
+
+                            <TextBlock
+                                Text="{x:Static Strings:StringResource.LblMyWishlist}" />
+
+                            <Border
+                                Grid.Column="1"
+                                Width="20"
+                                Height="20"
+                                Margin="5,0"
+                                HorizontalAlignment="Right"
+                                VerticalAlignment="Center"
+                                Background="{StaticResource MaterialDesign.Brush.Error}"
+                                CornerRadius="25">
+                                <TextBlock
+                                    HorizontalAlignment="Center"
+                                    VerticalAlignment="Center"
+                                    Foreground="{StaticResource MaterialDesign.Brush.Primary.Foreground}"
+                                    Text="{Binding WishlistCount}" />
+                            </Border>
+
+                        </Grid>
+                    </MenuItem.Header>
+                </MenuItem>
+
+                <MenuItem
+                    Margin="0,10,0,10">
+                    <MenuItem.Icon>
+                        <svgl:SVGImage
+                            Name="ThemeIcon"
+                            Width="{StaticResource XSmallIconSize}"
+                            Height="{StaticResource XSmallIconSize}"
+                            VerticalAlignment="Center"
+                            OverrideFillColor="{Binding 
+                            Source={StaticResource MaterialDesign.Brush.Foreground},
+                            Path=Color}"
+                            Source="{x:Static CoreUIImages:ImageResources.Palette}" />
+                    </MenuItem.Icon>
+                    <MenuItem.Header>
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition
+                                    Width="150" />
+                                <ColumnDefinition
+                                    Width="2*" />
+                            </Grid.ColumnDefinitions>
+                            <TextBlock
+                                VerticalAlignment="Center"
+                                Text="{x:Static Strings:StringResource.LblSwitchTheme}" />
+                            <CoreUI:ThemeSwitch
+                                AID="{x:Static AID:UIConstants.AIThemeToggle}"
+                                Name="ThemeToggle"
+                                Grid.Column="2"
+                                HorizontalAlignment="Right"
+                                Command="{Binding ThemeSwitchCommand}"
+                                IsDarkTheme="{Binding 
+                                IsDarkTheme, 
+                                Mode=TwoWay}" />    
+                        </Grid>
+                    </MenuItem.Header>
+                </MenuItem>
+
+                <Separator />
+
+                <MenuItem
+                    Margin="0,10,0,10"
+                    Command="{Binding LogoutCommand}"
+                    Header="{x:Static Strings:StringResource.LblLogout}">
+                    <MenuItem.Icon>
+                        <svgl:SVGImage
+                            Name="LogoutIcon"
+                            Width="{StaticResource XSmallIconSize}"
+                            Height="{StaticResource XSmallIconSize}"
+                            VerticalAlignment="Center"
+                            OverrideFillColor="{Binding 
+                            Source={StaticResource MaterialDesign.Brush.Foreground}, 
+                            Path=Color}"
+                            Source="{x:Static CoreUIImages:ImageResources.LogoutVariant}" />
+                    </MenuItem.Icon>
+                </MenuItem>
+
+            </StackPanel>
+
+        </materialDesign:PopupBox>
+
+    </Grid>
+</UserControl>

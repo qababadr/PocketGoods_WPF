@@ -3,6 +3,7 @@ using CommunityToolkit.Mvvm.Input;
 using Core.Data.Mapper;
 using Core.Domain.Model;
 using Core.Util.Mock;
+using CoreUI.Theme;
 using ProductFeature.Presentation.Screen;
 
 namespace Features.PreviewHost.Common;
@@ -20,6 +21,9 @@ public partial class PreviewViewModel : ObservableValidator
 
     [ObservableProperty]
     private bool isSearching = false;
+
+    [ObservableProperty]
+    private bool isDarkTheme = false;
 
     readonly List<ProductPreview> products = MockData
         .ProductsPaginationResponse
@@ -188,5 +192,20 @@ public partial class PreviewViewModel : ObservableValidator
         {
             SuggestedProducts = []
         };
+    }
+
+    [RelayCommand]
+    private void OnSwitchTheme()
+    {
+        if (IsDarkTheme)
+        {
+            ThemeSwitcher.ApplyLightTheme();
+            IsDarkTheme = false;
+        }
+        else
+        {
+            ThemeSwitcher.ApplyDarkTheme();
+            IsDarkTheme = true;
+        }
     }
 }

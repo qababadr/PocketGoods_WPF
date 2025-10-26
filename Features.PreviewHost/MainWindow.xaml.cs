@@ -1,4 +1,6 @@
-﻿using Features.PreviewHost.Preview;
+﻿using Features.PreviewHost.AuthenticationFeaturePreview;
+using Features.PreviewHost.Preview;
+using Features.PreviewHost.Preview.AuthenticationFeaturePreview;
 using System.Windows;
 
 namespace Features.PreviewHost;
@@ -31,5 +33,25 @@ public partial class MainWindow : Window
     private void OpenSearchInputPreview(object sender, RoutedEventArgs e)
     {
         new SearchInputPreview().Show();
+    }
+
+    private void OpenUserMenuPreview(object sender, RoutedEventArgs e)
+    {
+        new UserMenuPreview().Show();
+    }
+
+    private void OpenLoginFormPreview(object sender, RoutedEventArgs e)
+    {
+        new LoginFormPreview().Show();
+    }
+
+    private void OpenRegisterFormPreview(object sender, RoutedEventArgs e)
+    {
+        new RegisterFormPreview().Show();
+    }
+
+    private void OpenToolbarPreview(object sender, RoutedEventArgs e)
+    {
+        new ToolbarPreview().Show();
     }
 }

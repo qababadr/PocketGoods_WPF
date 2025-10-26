@@ -20,6 +20,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\AuthenticationFeature\AuthenticationFeature.csproj" />
     <ProjectReference Include="..\ProductFeature\ProductFeature.csproj" />
   </ItemGroup>
 

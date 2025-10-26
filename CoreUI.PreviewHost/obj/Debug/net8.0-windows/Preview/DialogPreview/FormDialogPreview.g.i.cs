@@ -64,8 +64,7 @@ namespace CoreUI.PreviewHost.Preview.DialogPreview {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/CoreUI.PreviewHost;V1.0.0.0;component/preview/dialogpreview/formdialogpreview.xa" +
-                    "ml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/CoreUI.PreviewHost;component/preview/dialogpreview/formdialogpreview.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\..\Preview\DialogPreview\FormDialogPreview.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);
