@@ -1,6 +1,7 @@
 ﻿using Features.PreviewHost.AuthenticationFeaturePreview;
 using Features.PreviewHost.Preview;
 using Features.PreviewHost.Preview.AuthenticationFeaturePreview;
+using Features.PreviewHost.Preview.WishlistFeature;
 using System.Windows;
 
 namespace Features.PreviewHost;
@@ -53,5 +54,10 @@ public partial class MainWindow : Window
     private void OpenToolbarPreview(object sender, RoutedEventArgs e)
     {
         new ToolbarPreview().Show();
+    }
+
+    private void OpenWishlistManagerScreenPreview(object sender, RoutedEventArgs e)
+    {
+        new WishlistManagerScreenPreview().Show();
     }
 }

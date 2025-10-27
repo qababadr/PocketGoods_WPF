@@ -14,6 +14,7 @@
           "Microsoft.EntityFrameworkCore.InMemory": "9.0.10",
           "Microsoft.NET.Test.Sdk": "17.8.0",
           "ProductFeature": "1.0.0",
+          "WishlistFeature": "1.0.0",
           "coverlet.collector": "6.0.0",
           "xunit": "2.5.3",
           "xunit.runner.visualstudio": "2.5.3"
@@ -1669,6 +1670,19 @@
             "fileVersion": "1.0.0.0"
           }
         }
+      },
+      "WishlistFeature/1.0.0": {
+        "dependencies": {
+          "Core": "1.0.0",
+          "CoreUI": "1.0.0",
+          "DotNetProjects.SVGImage": "5.2.12"
+        },
+        "runtime": {
+          "WishlistFeature.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
       }
     }
   },
@@ -2646,6 +2660,11 @@
       "sha512": ""
     },
     "ProductFeature/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "WishlistFeature/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

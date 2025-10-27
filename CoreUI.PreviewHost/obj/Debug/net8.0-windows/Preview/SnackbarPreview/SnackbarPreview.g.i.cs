@@ -56,7 +56,8 @@ namespace CoreUI.PreviewHost.Preview.SnackbarPreview {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/CoreUI.PreviewHost;component/preview/snackbarpreview/snackbarpreview.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/CoreUI.PreviewHost;V1.0.0.0;component/preview/snackbarpreview/snackbarpreview.xa" +
+                    "ml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\..\Preview\SnackbarPreview\SnackbarPreview.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

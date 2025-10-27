@@ -23,5 +23,8 @@
     <Compile Update="Preview\ProductFeature\SearchInputPreview.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
+    <Compile Update="Preview\WishlistFeature\WishlistManagerScreenPreview.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
   </ItemGroup>
 </Project>

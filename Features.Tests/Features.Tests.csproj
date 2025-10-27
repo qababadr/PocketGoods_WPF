@@ -22,6 +22,7 @@
   <ItemGroup>
     <ProjectReference Include="..\AuthenticationFeature\AuthenticationFeature.csproj" />
     <ProjectReference Include="..\ProductFeature\ProductFeature.csproj" />
+    <ProjectReference Include="..\WishlistFeature\WishlistFeature.csproj" />
   </ItemGroup>
 
   <ItemGroup>

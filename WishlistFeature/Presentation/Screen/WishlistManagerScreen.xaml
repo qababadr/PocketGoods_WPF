@@ -1,0 +1,123 @@
+﻿<Page x:Class="WishlistFeature.Presentation.Screen.WishlistManagerScreen"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WishlistFeature.Presentation.Screen" 
+      xmlns:CoreUI="clr-namespace:CoreUI.Component;assembly=CoreUI"
+      xmlns:AID="clr-namespace:CoreUI.Util;assembly=CoreUI"
+      xmlns:Converter="clr-namespace:CoreUI.Converter;assembly=CoreUI"
+      xmlns:CoreUIImages="clr-namespace:CoreUI.Assets.Images;assembly=CoreUI"
+      xmlns:Strings="clr-namespace:CoreUI.Local;assembly=CoreUI"
+      xmlns:LocalComponent="clr-namespace:WishlistFeature.Presentation.Component"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="WishlistManagerScreen">
+
+    <Page.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <d:ResourceDictionary
+                    Source="/CoreUI;component/Properties/DesignTimeResources.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+            <Converter:BooleanToVisibilityConverter
+                x:Key="BooleanToVisibilityConverter" />
+            <Converter:InverseBooleanToVisibilityConverter
+                x:Key="InverseBooleanToVisibilityConverter"/>
+        </ResourceDictionary>
+    </Page.Resources>
+
+    <Grid Margin="0,20,0,20">
+        <Grid.RowDefinitions>
+            <RowDefinition
+                Height="auto" />
+            <RowDefinition
+                Height="*" />
+        </Grid.RowDefinitions>
+
+        <CoreUI:Breadcrumb
+            Margin="80,16,10,16"
+            HorizontalAlignment="Left"
+            BreadcrumbItemClick="OnBreadcrumbItemClick"
+            BreadcrumbItems="{Binding 
+            State.NavigationItems, 
+            RelativeSource={RelativeSource AncestorType=Page}}" />
+
+        <Grid Grid.Row="1">
+            <ProgressBar
+                AutomationProperties.AcceleratorKey="{x:Static AID:UIConstants.AILoadingIndicator}"
+                Width="60"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                IsIndeterminate="True"
+                Style="{StaticResource MaterialDesignCircularProgressBar}"
+                Value="0"
+                Visibility="{Binding 
+                State.IsPageLoading, 
+                RelativeSource={RelativeSource AncestorType=Page}, 
+                Converter={StaticResource BooleanToVisibilityConverter}}"/>
+
+            <CoreUI:Card
+                Margin="80,30,80,30"
+                BorderRadius="6"
+                CardBackground="{DynamicResource MaterialDesign.Brush.Surface}"
+                Visibility="{Binding 
+                State.IsPageLoading, 
+                RelativeSource={RelativeSource AncestorType=Page}, 
+                Converter={StaticResource InverseBooleanToVisibilityConverter}}">
+
+                <StackPanel>
+                    <CoreUI:WarningMessage
+                        MaxWidth="{StaticResource XLModal}"
+                        MinHeight="80"
+                        IsVisible="{Binding
+                        State.IsEmptyWishlist,
+                        RelativeSource={RelativeSource AncestorType=Page}}"
+                        Background="{StaticResource MaterialDesign.Brush.Warning}"
+                        Visibility="{Binding
+                        State.IsEmptyWishlist,
+                        RelativeSource={RelativeSource AncestorType=Page},
+                        Converter={StaticResource BooleanToVisibilityConverter}}"
+                        Margin="16,30,16, 26"
+                        IconName="{x:Static CoreUIImages:ImageResources.Information}"
+                        IconSize="40"
+                        Text="{x:Static Strings:StringResource.TxtEmptyWishlist}"/>
+
+                    <ItemsControl 
+                        Margin="20"
+                        ItemsSource="{Binding 
+                        State.Wishlist, 
+                        RelativeSource={RelativeSource AncestorType=Page}}"
+                        Visibility="{Binding 
+                        State.IsEmptyWishlist, 
+                        RelativeSource={RelativeSource AncestorType=Page}, 
+                        Converter={StaticResource InverseBooleanToVisibilityConverter}}">
+
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate>
+                                <StackPanel
+                                    Margin="5" />
+                            </ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <LocalComponent:WishlistItemView
+                                    Margin="0,50,0,0"
+                                    DeleteButtonAID="{Binding 
+                                    Path=Id,
+                                    StringFormat={x:Static AID:UIConstants.AIWishlistItemDeleteButton}}"
+                                    WishlistItem="{Binding}"
+                                    DeleteClick="OnDeleteItemClick"
+                                    ProductClick="OnProductClick"/>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+
+                    </ItemsControl>
+                </StackPanel>
+                
+            </CoreUI:Card>
+            
+        </Grid>
+    </Grid>
+</Page>

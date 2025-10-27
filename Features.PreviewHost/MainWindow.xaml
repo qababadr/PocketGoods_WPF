@@ -48,6 +48,11 @@
                 Click="OpenToolbarPreview"
                 Content="Toolbar preview" />
 
+            <Button
+                Margin="5"
+                Click="OpenWishlistManagerScreenPreview"
+                Content="Open WishlistManagerScreen Preview" />
+
         </StackPanel>
     </ScrollViewer>
 </Window>

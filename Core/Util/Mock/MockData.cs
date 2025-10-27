@@ -324,4 +324,13 @@ public static class MockData
     {
         return new ApiResponse<bool?> { Data = hasCorrectToken ? true : null };
     }
+
+    public static readonly ApiResponse<LoginResponseDTO> LoginResponse = new()
+    {
+        Data = new LoginResponseDTO
+        {
+            User = UserDTO,
+            Token = TOKEN
+        }
+    };
 }

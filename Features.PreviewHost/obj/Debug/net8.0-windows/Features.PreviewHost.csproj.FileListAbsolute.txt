@@ -113,3 +113,7 @@ C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Featur
 C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.PreviewHost\obj\Debug\net8.0-windows\Preview\AuthenticationFeaturePreview\LoginFormPreview.baml
 C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.PreviewHost\obj\Debug\net8.0-windows\Preview\AuthenticationFeaturePreview\RegisterFormPreview.baml
 C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.PreviewHost\obj\Debug\net8.0-windows\Preview\AuthenticationFeaturePreview\ToolbarPreview.baml
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.PreviewHost\bin\Debug\net8.0-windows\WishlistFeature.dll
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.PreviewHost\bin\Debug\net8.0-windows\WishlistFeature.pdb
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.PreviewHost\obj\Debug\net8.0-windows\Preview\WishlistFeature\WishlistManagerScreenPreview.g.cs
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.PreviewHost\obj\Debug\net8.0-windows\Preview\WishlistFeature\WishlistManagerScreenPreview.baml

@@ -10,11 +10,11 @@ none
 false
 TRACE;DEBUG;NET;NET8_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
 C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.PreviewHost\App.xaml
-91640889855
+10-636067036
 
-18-307637171
-238-156011635
-MainWindow.xaml;Preview\AuthenticationFeaturePreview\LoginFormPreview.xaml;Preview\AuthenticationFeaturePreview\RegisterFormPreview.xaml;Preview\AuthenticationFeaturePreview\ToolbarPreview.xaml;Preview\AuthenticationFeaturePreview\UserMenuPreview.xaml;Preview\ProductFeature\ProductDetailScreenPreview.xaml;Preview\ProductFeature\ProductSearchResultScreenPreview.xaml;Preview\ProductFeature\ProductsFragmentPreview.xaml;Preview\ProductFeature\SearchInputPreview.xaml;
+191044416850
+239-175168884
+MainWindow.xaml;Preview\AuthenticationFeaturePreview\LoginFormPreview.xaml;Preview\AuthenticationFeaturePreview\RegisterFormPreview.xaml;Preview\AuthenticationFeaturePreview\ToolbarPreview.xaml;Preview\AuthenticationFeaturePreview\UserMenuPreview.xaml;Preview\ProductFeature\ProductDetailScreenPreview.xaml;Preview\ProductFeature\ProductSearchResultScreenPreview.xaml;Preview\ProductFeature\ProductsFragmentPreview.xaml;Preview\ProductFeature\SearchInputPreview.xaml;Preview\WishlistFeature\WishlistManagerScreenPreview.xaml;
 
 False
 

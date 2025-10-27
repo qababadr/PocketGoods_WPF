@@ -62,7 +62,7 @@ namespace CoreUI.PreviewHost.Preview {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/CoreUI.PreviewHost;component/preview/headerpreview.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/CoreUI.PreviewHost;V1.0.0.0;component/preview/headerpreview.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\Preview\HeaderPreview.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

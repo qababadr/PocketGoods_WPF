@@ -1,0 +1,20 @@
+﻿WishlistFeature
+1.0.0.0
+
+library
+C#
+.cs
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\WishlistFeature\obj\Debug\net8.0-windows\
+WishlistFeature
+none
+false
+TRACE;DEBUG;NET;NET8_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+
+3-2083794190
+
+161430466502
+235-1565892834
+Presentation\Component\DeleteWishlistItemDialogContent.xaml;Presentation\Component\WishlistItemView.xaml;Presentation\Screen\WishlistManagerScreen.xaml;
+
+False
+
