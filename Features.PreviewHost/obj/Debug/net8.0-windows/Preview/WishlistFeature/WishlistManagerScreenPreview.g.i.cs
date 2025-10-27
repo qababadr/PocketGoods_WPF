@@ -81,8 +81,8 @@ namespace Features.PreviewHost.Preview.WishlistFeature {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/Features.PreviewHost;component/preview/wishlistfeature/wishlistmanagerscreenprev" +
-                    "iew.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/Features.PreviewHost;V1.0.0.0;component/preview/wishlistfeature/wishlistmanagers" +
+                    "creenpreview.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\..\Preview\WishlistFeature\WishlistManagerScreenPreview.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

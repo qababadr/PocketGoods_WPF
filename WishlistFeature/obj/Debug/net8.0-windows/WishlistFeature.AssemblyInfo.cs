@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WishlistFeature")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+55213681afe2d584a64d0c549f61d66e574fa1d9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b84ce9c713501ec1fdf4ca7963144526eaf20f23")]
 [assembly: System.Reflection.AssemblyProductAttribute("WishlistFeature")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WishlistFeature")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

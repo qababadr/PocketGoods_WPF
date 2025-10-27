@@ -1,0 +1,16 @@
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\SettingsFeature\bin\Debug\net8.0-windows\SettingsFeature.deps.json
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\SettingsFeature\bin\Debug\net8.0-windows\SettingsFeature.dll
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\SettingsFeature\bin\Debug\net8.0-windows\SettingsFeature.pdb
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\SettingsFeature\bin\Debug\net8.0-windows\Core.dll
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\SettingsFeature\bin\Debug\net8.0-windows\Core.pdb
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\SettingsFeature\obj\Debug\net8.0-windows\SettingsFeature.csproj.AssemblyReference.cache
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\SettingsFeature\obj\Debug\net8.0-windows\SettingsFeature.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\SettingsFeature\obj\Debug\net8.0-windows\SettingsFeature.AssemblyInfoInputs.cache
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\SettingsFeature\obj\Debug\net8.0-windows\SettingsFeature.AssemblyInfo.cs
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\SettingsFeature\obj\Debug\net8.0-windows\SettingsFeature.csproj.CoreCompileInputs.cache
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\SettingsFeature\obj\Debug\net8.0-windows\SettingsFeature.sourcelink.json
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\SettingsFeature\obj\Debug\net8.0-windows\Settings.E8BC582B.Up2Date
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\SettingsFeature\obj\Debug\net8.0-windows\SettingsFeature.dll
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\SettingsFeature\obj\Debug\net8.0-windows\refint\SettingsFeature.dll
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\SettingsFeature\obj\Debug\net8.0-windows\SettingsFeature.pdb
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\SettingsFeature\obj\Debug\net8.0-windows\ref\SettingsFeature.dll

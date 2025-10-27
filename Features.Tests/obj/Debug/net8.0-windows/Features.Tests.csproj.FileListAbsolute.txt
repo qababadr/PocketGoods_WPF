@@ -178,3 +178,5 @@ C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Featur
 C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.Tests\bin\Debug\net8.0-windows\AuthenticationFeature.pdb
 C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.Tests\bin\Debug\net8.0-windows\WishlistFeature.dll
 C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.Tests\bin\Debug\net8.0-windows\WishlistFeature.pdb
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.Tests\bin\Debug\net8.0-windows\SettingsFeature.dll
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.Tests\bin\Debug\net8.0-windows\SettingsFeature.pdb

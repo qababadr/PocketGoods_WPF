@@ -3,12 +3,40 @@
   "WorkspaceRootPath": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{36CB634D-3048-45CB-971D-6C0BF651CBC5}|Features.Tests\\Features.Tests.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\features.tests\\wishlistfeaturetests\\presentation\\screen\\wishlistmanagerviewmodeltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{36CB634D-3048-45CB-971D-6C0BF651CBC5}|Features.Tests\\Features.Tests.csproj|solutionrelative:features.tests\\wishlistfeaturetests\\presentation\\screen\\wishlistmanagerviewmodeltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{36CB634D-3048-45CB-971D-6C0BF651CBC5}|Features.Tests\\Features.Tests.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\features.tests\\settingsfeature\\domain\\usecase\\appsettingsusecasestest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36CB634D-3048-45CB-971D-6C0BF651CBC5}|Features.Tests\\Features.Tests.csproj|solutionrelative:features.tests\\settingsfeature\\domain\\usecase\\appsettingsusecasestest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\core\\util\\mock\\mockdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{72C21C8C-260E-44A2-BDF0-D5A0E314A051}|Core\\Core.csproj|solutionrelative:core\\util\\mock\\mockdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8B49FC9-9601-4D4F-8AF4-7CD209AA56C2}|SettingsFeature\\SettingsFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\settingsfeature\\data\\di\\applicationsettingsfeaturedomainmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8B49FC9-9601-4D4F-8AF4-7CD209AA56C2}|SettingsFeature\\SettingsFeature.csproj|solutionrelative:settingsfeature\\data\\di\\applicationsettingsfeaturedomainmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8B49FC9-9601-4D4F-8AF4-7CD209AA56C2}|SettingsFeature\\SettingsFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\settingsfeature\\data\\repository\\applicationsettingsrepositoryimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8B49FC9-9601-4D4F-8AF4-7CD209AA56C2}|SettingsFeature\\SettingsFeature.csproj|solutionrelative:settingsfeature\\data\\repository\\applicationsettingsrepositoryimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8B49FC9-9601-4D4F-8AF4-7CD209AA56C2}|SettingsFeature\\SettingsFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\settingsfeature\\domain\\usecase\\appsettingsusecases.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8B49FC9-9601-4D4F-8AF4-7CD209AA56C2}|SettingsFeature\\SettingsFeature.csproj|solutionrelative:settingsfeature\\domain\\usecase\\appsettingsusecases.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8B49FC9-9601-4D4F-8AF4-7CD209AA56C2}|SettingsFeature\\SettingsFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\settingsfeature\\domain\\usecase\\saveapplicationsettingsusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8B49FC9-9601-4D4F-8AF4-7CD209AA56C2}|SettingsFeature\\SettingsFeature.csproj|solutionrelative:settingsfeature\\domain\\usecase\\saveapplicationsettingsusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8B49FC9-9601-4D4F-8AF4-7CD209AA56C2}|SettingsFeature\\SettingsFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\settingsfeature\\domain\\usecase\\getapplicationsettingsusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8B49FC9-9601-4D4F-8AF4-7CD209AA56C2}|SettingsFeature\\SettingsFeature.csproj|solutionrelative:settingsfeature\\domain\\usecase\\getapplicationsettingsusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8B49FC9-9601-4D4F-8AF4-7CD209AA56C2}|SettingsFeature\\SettingsFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\settingsfeature\\domain\\repository\\iapplicationsettingsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8B49FC9-9601-4D4F-8AF4-7CD209AA56C2}|SettingsFeature\\SettingsFeature.csproj|solutionrelative:settingsfeature\\domain\\repository\\iapplicationsettingsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36CB634D-3048-45CB-971D-6C0BF651CBC5}|Features.Tests\\Features.Tests.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\features.tests\\wishlistfeaturetests\\presentation\\screen\\wishlistmanagerviewmodeltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36CB634D-3048-45CB-971D-6C0BF651CBC5}|Features.Tests\\Features.Tests.csproj|solutionrelative:features.tests\\wishlistfeaturetests\\presentation\\screen\\wishlistmanagerviewmodeltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3D3BFA9C-4474-4C84-ADCE-ADB588E1DADB}|Features.PreviewHost\\Features.PreviewHost.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\features.previewhost\\common\\previewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -298,7 +326,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 444,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -310,20 +338,111 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppSettingsUseCasesTest.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.Tests\\SettingsFeature\\Domain\\UseCase\\AppSettingsUseCasesTest.cs",
+              "RelativeDocumentMoniker": "Features.Tests\\SettingsFeature\\Domain\\UseCase\\AppSettingsUseCasesTest.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.Tests\\SettingsFeature\\Domain\\UseCase\\AppSettingsUseCasesTest.cs",
+              "RelativeToolTip": "Features.Tests\\SettingsFeature\\Domain\\UseCase\\AppSettingsUseCasesTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T14:42:05.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationSettingsFeatureDomainModule.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\SettingsFeature\\Data\\DI\\ApplicationSettingsFeatureDomainModule.cs",
+              "RelativeDocumentMoniker": "SettingsFeature\\Data\\DI\\ApplicationSettingsFeatureDomainModule.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\SettingsFeature\\Data\\DI\\ApplicationSettingsFeatureDomainModule.cs",
+              "RelativeToolTip": "SettingsFeature\\Data\\DI\\ApplicationSettingsFeatureDomainModule.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAiwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T14:39:42.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationSettingsRepositoryImpl.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\SettingsFeature\\Data\\Repository\\ApplicationSettingsRepositoryImpl.cs",
+              "RelativeDocumentMoniker": "SettingsFeature\\Data\\Repository\\ApplicationSettingsRepositoryImpl.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\SettingsFeature\\Data\\Repository\\ApplicationSettingsRepositoryImpl.cs",
+              "RelativeToolTip": "SettingsFeature\\Data\\Repository\\ApplicationSettingsRepositoryImpl.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwvwcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T14:33:43.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SaveApplicationSettingsUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\SettingsFeature\\Domain\\UseCase\\SaveApplicationSettingsUseCase.cs",
+              "RelativeDocumentMoniker": "SettingsFeature\\Domain\\UseCase\\SaveApplicationSettingsUseCase.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\SettingsFeature\\Domain\\UseCase\\SaveApplicationSettingsUseCase.cs",
+              "RelativeToolTip": "SettingsFeature\\Domain\\UseCase\\SaveApplicationSettingsUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T14:32:42.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetApplicationSettingsUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\SettingsFeature\\Domain\\UseCase\\GetApplicationSettingsUseCase.cs",
+              "RelativeDocumentMoniker": "SettingsFeature\\Domain\\UseCase\\GetApplicationSettingsUseCase.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\SettingsFeature\\Domain\\UseCase\\GetApplicationSettingsUseCase.cs",
+              "RelativeToolTip": "SettingsFeature\\Domain\\UseCase\\GetApplicationSettingsUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T14:32:27.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppSettingsUseCases.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\SettingsFeature\\Domain\\UseCase\\AppSettingsUseCases.cs",
+              "RelativeDocumentMoniker": "SettingsFeature\\Domain\\UseCase\\AppSettingsUseCases.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\SettingsFeature\\Domain\\UseCase\\AppSettingsUseCases.cs",
+              "RelativeToolTip": "SettingsFeature\\Domain\\UseCase\\AppSettingsUseCases.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T14:32:22.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IApplicationSettingsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\SettingsFeature\\Domain\\Repository\\IApplicationSettingsRepository.cs",
+              "RelativeDocumentMoniker": "SettingsFeature\\Domain\\Repository\\IApplicationSettingsRepository.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\SettingsFeature\\Domain\\Repository\\IApplicationSettingsRepository.cs",
+              "RelativeToolTip": "SettingsFeature\\Domain\\Repository\\IApplicationSettingsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T14:31:04.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
               "Title": "MockData.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Mock\\MockData.cs",
               "RelativeDocumentMoniker": "Core\\Util\\Mock\\MockData.cs",
               "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Util\\Mock\\MockData.cs",
               "RelativeToolTip": "Core\\Util\\Mock\\MockData.cs",
-              "ViewState": "AgIAAD4BAAAAAAAAAAAmwEwBAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAAsBAAAAAAAAAADwvxUBAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-27T14:14:33.526Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 10,
               "Title": "PaginationLinksDTO.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Data\\Remote\\DTO\\Pagination\\PaginationLinksDTO.cs",
               "RelativeDocumentMoniker": "Core\\Data\\Remote\\DTO\\Pagination\\PaginationLinksDTO.cs",
@@ -336,20 +455,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 8,
               "Title": "WishlistManagerViewModelTest.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.Tests\\WishlistFeatureTests\\Presentation\\Screen\\WishlistManagerViewModelTest.cs",
               "RelativeDocumentMoniker": "Features.Tests\\WishlistFeatureTests\\Presentation\\Screen\\WishlistManagerViewModelTest.cs",
               "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.Tests\\WishlistFeatureTests\\Presentation\\Screen\\WishlistManagerViewModelTest.cs",
               "RelativeToolTip": "Features.Tests\\WishlistFeatureTests\\Presentation\\Screen\\WishlistManagerViewModelTest.cs",
-              "ViewState": "AgIAACUAAAAAAAAAAAAmwC4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACUAAAAAAAAAAAAmwCgAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-27T14:11:03.409Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 12,
               "Title": "WishlistManagerScreenPreview.xaml.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\WishlistFeature\\WishlistManagerScreenPreview.xaml.cs",
               "RelativeDocumentMoniker": "Features.PreviewHost\\Preview\\WishlistFeature\\WishlistManagerScreenPreview.xaml.cs",
@@ -362,7 +481,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 11,
               "Title": "WishlistManagerScreenPreview.xaml",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\WishlistFeature\\WishlistManagerScreenPreview.xaml",
               "RelativeDocumentMoniker": "Features.PreviewHost\\Preview\\WishlistFeature\\WishlistManagerScreenPreview.xaml",
@@ -374,7 +493,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 17,
               "Title": "WishlistFeatureDomainModule.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\WishlistFeature\\Data\\DI\\WishlistFeatureDomainModule.cs",
               "RelativeDocumentMoniker": "WishlistFeature\\Data\\DI\\WishlistFeatureDomainModule.cs",
@@ -387,7 +506,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 14,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "Features.PreviewHost\\MainWindow.xaml.cs",
@@ -400,7 +519,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 13,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\MainWindow.xaml",
               "RelativeDocumentMoniker": "Features.PreviewHost\\MainWindow.xaml",
@@ -412,7 +531,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 9,
               "Title": "PreviewViewModel.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Common\\PreviewViewModel.cs",
               "RelativeDocumentMoniker": "Features.PreviewHost\\Common\\PreviewViewModel.cs",
@@ -425,7 +544,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 18,
               "Title": "DeleteWishlistItemDialogContent.xaml.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\WishlistFeature\\Presentation\\Component\\DeleteWishlistItemDialogContent.xaml.cs",
               "RelativeDocumentMoniker": "WishlistFeature\\Presentation\\Component\\DeleteWishlistItemDialogContent.xaml.cs",
@@ -438,7 +557,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 15,
               "Title": "FeaturePreviewDIModule.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\DI\\FeaturePreviewDIModule.cs",
               "RelativeDocumentMoniker": "Features.PreviewHost\\DI\\FeaturePreviewDIModule.cs",
@@ -451,7 +570,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 16,
               "Title": "App.xaml.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\App.xaml.cs",
               "RelativeDocumentMoniker": "Features.PreviewHost\\App.xaml.cs",
@@ -464,7 +583,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 20,
               "Title": "DeleteWishlistItemDialogContent.xaml",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\WishlistFeature\\Presentation\\Component\\DeleteWishlistItemDialogContent.xaml",
               "RelativeDocumentMoniker": "WishlistFeature\\Presentation\\Component\\DeleteWishlistItemDialogContent.xaml",
@@ -476,7 +595,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 21,
               "Title": "WishlistItemView.xaml",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\WishlistFeature\\Presentation\\Component\\WishlistItemView.xaml",
               "RelativeDocumentMoniker": "WishlistFeature\\Presentation\\Component\\WishlistItemView.xaml",
@@ -488,7 +607,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 22,
               "Title": "WishlistItemView.xaml.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\WishlistFeature\\Presentation\\Component\\WishlistItemView.xaml.cs",
               "RelativeDocumentMoniker": "WishlistFeature\\Presentation\\Component\\WishlistItemView.xaml.cs",
@@ -501,7 +620,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 23,
               "Title": "Theme.Light.xaml",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Theme\\Theme.Light.xaml",
               "RelativeDocumentMoniker": "CoreUI\\Theme\\Theme.Light.xaml",
@@ -513,7 +632,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 24,
               "Title": "WishlistManagerScreen.xaml.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\WishlistFeature\\Presentation\\Screen\\WishlistManagerScreen.xaml.cs",
               "RelativeDocumentMoniker": "WishlistFeature\\Presentation\\Screen\\WishlistManagerScreen.xaml.cs",
@@ -526,7 +645,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 19,
               "Title": "WishlistManagerScreen.xaml",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\WishlistFeature\\Presentation\\Screen\\WishlistManagerScreen.xaml",
               "RelativeDocumentMoniker": "WishlistFeature\\Presentation\\Screen\\WishlistManagerScreen.xaml",
@@ -538,7 +657,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 26,
               "Title": "WishlistManagerViewModel.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\WishlistFeature\\Presentation\\Screen\\WishlistManagerViewModel.cs",
               "RelativeDocumentMoniker": "WishlistFeature\\Presentation\\Screen\\WishlistManagerViewModel.cs",
@@ -551,7 +670,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 27,
               "Title": "WishlistManagerScreenEvent.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\WishlistFeature\\Presentation\\Screen\\WishlistManagerScreenEvent.cs",
               "RelativeDocumentMoniker": "WishlistFeature\\Presentation\\Screen\\WishlistManagerScreenEvent.cs",
@@ -564,7 +683,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 25,
               "Title": "WishlistManagerState.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\WishlistFeature\\Presentation\\Screen\\WishlistManagerState.cs",
               "RelativeDocumentMoniker": "WishlistFeature\\Presentation\\Screen\\WishlistManagerState.cs",
@@ -577,7 +696,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 28,
               "Title": "WishlistUseCasesTest.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.Tests\\WishlistFeatureTests\\Domain\\UseCase\\WishlistUseCasesTest.cs",
               "RelativeDocumentMoniker": "Features.Tests\\WishlistFeatureTests\\Domain\\UseCase\\WishlistUseCasesTest.cs",
@@ -590,7 +709,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 29,
               "Title": "WishlistRepositoryImpl.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\WishlistFeature\\Data\\Repository\\WishlistRepositoryImpl.cs",
               "RelativeDocumentMoniker": "WishlistFeature\\Data\\Repository\\WishlistRepositoryImpl.cs",
@@ -603,7 +722,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 31,
               "Title": "WishlistUseCases.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\WishlistFeature\\Domain\\UserCase\\WishlistUseCases.cs",
               "RelativeDocumentMoniker": "WishlistFeature\\Domain\\UserCase\\WishlistUseCases.cs",
@@ -616,7 +735,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 32,
               "Title": "ToggleWishlistUseCase.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\WishlistFeature\\Domain\\UserCase\\ToggleWishlistUseCase.cs",
               "RelativeDocumentMoniker": "WishlistFeature\\Domain\\UserCase\\ToggleWishlistUseCase.cs",
@@ -629,7 +748,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 33,
               "Title": "GetEntireWishlistUseCase.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\WishlistFeature\\Domain\\UserCase\\GetEntireWishlistUseCase.cs",
               "RelativeDocumentMoniker": "WishlistFeature\\Domain\\UserCase\\GetEntireWishlistUseCase.cs",
@@ -642,7 +761,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 30,
               "Title": "IWishlistRepository.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\WishlistFeature\\Domain\\Repository\\IWishlistRepository.cs",
               "RelativeDocumentMoniker": "WishlistFeature\\Domain\\Repository\\IWishlistRepository.cs",
@@ -655,7 +774,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 34,
               "Title": "AuthenticationFeatureDomainModule.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Data\\DI\\AuthenticationFeatureDomainModule.cs",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Data\\DI\\AuthenticationFeatureDomainModule.cs",
@@ -668,7 +787,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 35,
               "Title": "AuthViewModelTest.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.Tests\\AuthenticationFeatureTests\\Presentation\\Screen\\AuthViewModelTest.cs",
               "RelativeDocumentMoniker": "Features.Tests\\AuthenticationFeatureTests\\Presentation\\Screen\\AuthViewModelTest.cs",
@@ -681,7 +800,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 36,
               "Title": "RegisterFormViewModelTest.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.Tests\\AuthenticationFeatureTests\\Presentation\\Screen\\Register\\RegisterFormViewModelTest.cs",
               "RelativeDocumentMoniker": "Features.Tests\\AuthenticationFeatureTests\\Presentation\\Screen\\Register\\RegisterFormViewModelTest.cs",
@@ -694,7 +813,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 38,
               "Title": "LoginFormViewModelTest.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.Tests\\AuthenticationFeatureTests\\Presentation\\Screen\\Login\\LoginFormViewModelTest.cs",
               "RelativeDocumentMoniker": "Features.Tests\\AuthenticationFeatureTests\\Presentation\\Screen\\Login\\LoginFormViewModelTest.cs",
@@ -707,7 +826,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 43,
               "Title": "RegisterFormPreview.xaml.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\RegisterFormPreview.xaml.cs",
               "RelativeDocumentMoniker": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\RegisterFormPreview.xaml.cs",
@@ -720,7 +839,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 37,
               "Title": "LoginFormPreview.xaml.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\LoginFormPreview.xaml.cs",
               "RelativeDocumentMoniker": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\LoginFormPreview.xaml.cs",
@@ -733,7 +852,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 41,
               "Title": "LoginFormPreview.xaml",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\LoginFormPreview.xaml",
               "RelativeDocumentMoniker": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\LoginFormPreview.xaml",
@@ -745,7 +864,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 40,
               "Title": "ToolbarPreview.xaml.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\ToolbarPreview.xaml.cs",
               "RelativeDocumentMoniker": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\ToolbarPreview.xaml.cs",
@@ -758,7 +877,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 39,
               "Title": "ToolbarPreviewViewModel.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Common\\ToolbarPreviewViewModel.cs",
               "RelativeDocumentMoniker": "Features.PreviewHost\\Common\\ToolbarPreviewViewModel.cs",
@@ -771,7 +890,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 44,
               "Title": "RegisterFormPreview.xaml",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\RegisterFormPreview.xaml",
               "RelativeDocumentMoniker": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\RegisterFormPreview.xaml",
@@ -783,7 +902,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 42,
               "Title": "ToolbarPreview.xaml",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\ToolbarPreview.xaml",
               "RelativeDocumentMoniker": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\ToolbarPreview.xaml",
@@ -795,7 +914,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 46,
               "Title": "RegisterFormPreviewViewModel.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Common\\RegisterFormPreviewViewModel.cs",
               "RelativeDocumentMoniker": "Features.PreviewHost\\Common\\RegisterFormPreviewViewModel.cs",
@@ -808,7 +927,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 47,
               "Title": "LoginFormPreviewViewModel.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Common\\LoginFormPreviewViewModel.cs",
               "RelativeDocumentMoniker": "Features.PreviewHost\\Common\\LoginFormPreviewViewModel.cs",
@@ -821,7 +940,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 48,
               "Title": "StreamHelper.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Common\\StreamHelper.cs",
               "RelativeDocumentMoniker": "Features.PreviewHost\\Common\\StreamHelper.cs",
@@ -834,7 +953,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 51,
               "Title": "AuthEvent.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\AuthEvent.cs",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\AuthEvent.cs",
@@ -847,7 +966,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 50,
               "Title": "AuthViewModel.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\AuthViewModel.cs",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\AuthViewModel.cs",
@@ -860,7 +979,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 45,
               "Title": "UserMenuPreview.xaml.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\UserMenuPreview.xaml.cs",
               "RelativeDocumentMoniker": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\UserMenuPreview.xaml.cs",
@@ -873,7 +992,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 55,
               "Title": "EnumToVisibilityConverter.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Converter\\EnumToVisibilityConverter.cs",
               "RelativeDocumentMoniker": "CoreUI\\Converter\\EnumToVisibilityConverter.cs",
@@ -886,7 +1005,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 53,
               "Title": "AuthAccess.xaml.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\AuthAccess.xaml.cs",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\AuthAccess.xaml.cs",
@@ -899,7 +1018,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 54,
               "Title": "AuthAccess.xaml",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\AuthAccess.xaml",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\AuthAccess.xaml",
@@ -911,7 +1030,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 57,
               "Title": "InverseNullToVisibilityConverter.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Converter\\InverseNullToVisibilityConverter.cs",
               "RelativeDocumentMoniker": "CoreUI\\Converter\\InverseNullToVisibilityConverter.cs",
@@ -924,7 +1043,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 49,
               "Title": "Toolbar.xaml.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Toolbar\\Toolbar.xaml.cs",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Toolbar\\Toolbar.xaml.cs",
@@ -937,7 +1056,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 52,
               "Title": "Toolbar.xaml",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Toolbar\\Toolbar.xaml",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Toolbar\\Toolbar.xaml",
@@ -949,7 +1068,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 58,
               "Title": "User.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Core\\Domain\\Model\\User.cs",
               "RelativeDocumentMoniker": "Core\\Domain\\Model\\User.cs",
@@ -962,7 +1081,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 59,
               "Title": "FullNameToInitialsConverter.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Util\\Converter\\FullNameToInitialsConverter.cs",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Util\\Converter\\FullNameToInitialsConverter.cs",
@@ -975,7 +1094,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 61,
               "Title": "FormType.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\FormType.cs",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\FormType.cs",
@@ -988,7 +1107,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 60,
               "Title": "ToolbarViewModel.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Toolbar\\ToolbarViewModel.cs",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Toolbar\\ToolbarViewModel.cs",
@@ -1001,7 +1120,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 66,
               "Title": "AlertTypeToIconConverter.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Util\\Converter\\AlertTypeToIconConverter.cs",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Util\\Converter\\AlertTypeToIconConverter.cs",
@@ -1014,7 +1133,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 56,
               "Title": "UserMenu.xaml.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\UserMenu.xaml.cs",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\UserMenu.xaml.cs",
@@ -1027,7 +1146,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
+              "DocumentIndex": 67,
               "Title": "AlertTypeToBrushConverter.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Util\\Converter\\AlertTypeToBrushConverter.cs",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Util\\Converter\\AlertTypeToBrushConverter.cs",
@@ -1040,7 +1159,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 62,
               "Title": "RegisterForm.xaml.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterForm.xaml.cs",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterForm.xaml.cs",
@@ -1053,7 +1172,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 63,
               "Title": "RegisterForm.xaml",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterForm.xaml",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterForm.xaml",
@@ -1065,7 +1184,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 61,
+              "DocumentIndex": 68,
               "Title": "RegisterFormViewModel.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterFormViewModel.cs",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterFormViewModel.cs",
@@ -1078,7 +1197,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 63,
+              "DocumentIndex": 70,
               "Title": "RegisterFormEvent.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterFormEvent.cs",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterFormEvent.cs",
@@ -1091,7 +1210,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 64,
+              "DocumentIndex": 71,
               "Title": "RegisterFormState.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterFormState.cs",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Register\\RegisterFormState.cs",
@@ -1104,7 +1223,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 65,
               "Title": "LoginForm.xaml.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginForm.xaml.cs",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginForm.xaml.cs",
@@ -1117,7 +1236,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 64,
               "Title": "LoginForm.xaml",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginForm.xaml",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginForm.xaml",
@@ -1129,7 +1248,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 67,
+              "DocumentIndex": 74,
               "Title": "BooleanToIconConverter.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Converter\\BooleanToIconConverter.cs",
               "RelativeDocumentMoniker": "CoreUI\\Converter\\BooleanToIconConverter.cs",
@@ -1142,7 +1261,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 68,
+              "DocumentIndex": 75,
               "Title": "ValidationErrorToColorConverter.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Converter\\ValidationErrorToColorConverter.cs",
               "RelativeDocumentMoniker": "CoreUI\\Converter\\ValidationErrorToColorConverter.cs",
@@ -1155,7 +1274,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 69,
+              "DocumentIndex": 76,
               "Title": "StringResource.resx",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Local\\StringResource.resx",
               "RelativeDocumentMoniker": "CoreUI\\Local\\StringResource.resx",
@@ -1167,7 +1286,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 62,
+              "DocumentIndex": 69,
               "Title": "LoginFromViewModel.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginFromViewModel.cs",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginFromViewModel.cs",
@@ -1180,7 +1299,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 66,
+              "DocumentIndex": 73,
               "Title": "LoginFormEvent.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginFormEvent.cs",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginFormEvent.cs",
@@ -1193,7 +1312,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 65,
+              "DocumentIndex": 72,
               "Title": "LoginFormState.cs",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginFormState.cs",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\Auth\\Login\\LoginFormState.cs",
@@ -1206,7 +1325,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 70,
+              "DocumentIndex": 77,
               "Title": "UserMenuPreview.xaml",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\UserMenuPreview.xaml",
               "RelativeDocumentMoniker": "Features.PreviewHost\\Preview\\AuthenticationFeaturePreview\\UserMenuPreview.xaml",
@@ -1218,7 +1337,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 71,
+              "DocumentIndex": 78,
               "Title": "UserMenu.xaml",
               "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\AuthenticationFeature\\Presentation\\Component\\UserMenu.xaml",
               "RelativeDocumentMoniker": "AuthenticationFeature\\Presentation\\Component\\UserMenu.xaml",

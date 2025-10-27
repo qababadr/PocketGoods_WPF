@@ -69,8 +69,8 @@ namespace Features.PreviewHost.Preview {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/Features.PreviewHost;component/preview/productfeature/productsearchresultscreenp" +
-                    "review.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/Features.PreviewHost;V1.0.0.0;component/preview/productfeature/productsearchresu" +
+                    "ltscreenpreview.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\..\Preview\ProductFeature\ProductSearchResultScreenPreview.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

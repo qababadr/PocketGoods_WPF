@@ -271,6 +271,15 @@ public static class MockData
         }
     };
 
+    public static async Task SeedAppSettings(PocketGoodsDatabaseContext context)
+    {
+        await context
+            .AppSettingsEntities
+            .AddAsync(SavedAppSetting.ToAppSettingsEntity());
+
+        await context.SaveChangesAsync();
+    }
+
     public static async Task SeedUserData(PocketGoodsDatabaseContext context)
     {
         UserDTO userDTO = UserDTO;

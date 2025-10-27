@@ -65,8 +65,8 @@ namespace Features.PreviewHost.Preview.AuthenticationFeaturePreview {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/Features.PreviewHost;component/preview/authenticationfeaturepreview/toolbarprevi" +
-                    "ew.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/Features.PreviewHost;V1.0.0.0;component/preview/authenticationfeaturepreview/too" +
+                    "lbarpreview.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\..\Preview\AuthenticationFeaturePreview\ToolbarPreview.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

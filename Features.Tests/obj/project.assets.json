@@ -2697,6 +2697,22 @@
           "Microsoft.WindowsDesktop.App.WPF"
         ]
       },
+      "SettingsFeature/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "Core": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/SettingsFeature.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/SettingsFeature.dll": {}
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WPF"
+        ]
+      },
       "WishlistFeature/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
@@ -7972,6 +7988,11 @@
       "path": "../ProductFeature/ProductFeature.csproj",
       "msbuildProject": "../ProductFeature/ProductFeature.csproj"
     },
+    "SettingsFeature/1.0.0": {
+      "type": "project",
+      "path": "../SettingsFeature/SettingsFeature.csproj",
+      "msbuildProject": "../SettingsFeature/SettingsFeature.csproj"
+    },
     "WishlistFeature/1.0.0": {
       "type": "project",
       "path": "../WishlistFeature/WishlistFeature.csproj",
@@ -7986,6 +8007,7 @@
       "Microsoft.EntityFrameworkCore.InMemory >= 9.0.10",
       "Microsoft.NET.Test.Sdk >= 17.8.0",
       "ProductFeature >= 1.0.0",
+      "SettingsFeature >= 1.0.0",
       "WishlistFeature >= 1.0.0",
       "coverlet.collector >= 6.0.0",
       "xunit >= 2.5.3",
@@ -8030,6 +8052,9 @@
             },
             "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\ProductFeature\\ProductFeature.csproj": {
               "projectPath": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\ProductFeature\\ProductFeature.csproj"
+            },
+            "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\SettingsFeature\\SettingsFeature.csproj": {
+              "projectPath": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\SettingsFeature\\SettingsFeature.csproj"
             },
             "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\WishlistFeature\\WishlistFeature.csproj": {
               "projectPath": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\WishlistFeature\\WishlistFeature.csproj"
