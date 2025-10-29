@@ -56,8 +56,8 @@ namespace ProductFeature.Presentation.Component {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/ProductFeature;component/presentation/component/productdetailpageloadingindicato" +
-                    "r.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/ProductFeature;V1.0.0.0;component/presentation/component/productdetailpageloadin" +
+                    "gindicator.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\..\Presentation\Component\ProductDetailPageLoadingIndicator.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

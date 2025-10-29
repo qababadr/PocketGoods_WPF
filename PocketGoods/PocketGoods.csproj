@@ -11,6 +11,14 @@
     <PackageReference Include="DotNetProjects.SVGImage" Version="5.2.12" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\AuthenticationFeature\AuthenticationFeature.csproj" />
+    <ProjectReference Include="..\CoreUI\CoreUI.csproj" />
+    <ProjectReference Include="..\Core\Core.csproj" />
+    <ProjectReference Include="..\ProductFeature\ProductFeature.csproj" />
+    <ProjectReference Include="..\SettingsFeature\SettingsFeature.csproj" />
+    <ProjectReference Include="..\WishlistFeature\WishlistFeature.csproj" />
+  </ItemGroup>
+  <ItemGroup>
     <Resource Include="Assets/app_icon.ico" />
   </ItemGroup>
 </Project>

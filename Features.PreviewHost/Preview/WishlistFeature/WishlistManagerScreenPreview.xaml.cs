@@ -1,4 +1,5 @@
-﻿using Core.Domain.Model;
+﻿using Core.DI.Container;
+using Core.Domain.Model;
 using CoreUI.Component.Dialog;
 using CoreUI.Component.Snackbar;
 using CoreUI.Util;
@@ -20,6 +21,10 @@ public partial class WishlistManagerScreenPreview : Window
     public WishlistManagerScreenPreview()
     {
         InitializeComponent();
+
+        _snackbarController = AppContainer
+            .Shared
+            .Resolve<SnackbarController>();
 
         Snackbar.DataContext = _snackbarController;
 

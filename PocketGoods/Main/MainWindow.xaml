@@ -1,0 +1,54 @@
+﻿<Window x:Class="PocketGoods.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PocketGoods"
+        xmlns:MaterialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        xmlns:Strings="clr-namespace:CoreUI.Local;assembly=CoreUI"
+        xmlns:Util="clr-namespace:CoreUI.Util;assembly=CoreUI"
+        xmlns:AID="clr-namespace:CoreUI.Util;assembly=CoreUI" 
+        xmlns:LocalLayout="clr-namespace:PocketGoods.Main"
+        mc:Ignorable="d"
+        Title="{x:Static Strings:StringResource.AppName}"
+        MinWidth="{StaticResource XSScreen}"
+        MaterialDesign:TransitionAssist.DisableTransitions="False"
+        Style="{StaticResource MaterialDesignWindow}"
+        WindowStartupLocation="CenterScreen"
+        WindowState="Maximized"
+        FontFamily="{StaticResource LatoRegular}"
+        Icon="/Assets/app_icon.ico">
+    <MaterialDesign:DialogHost
+        x:Name="AppDialogHostName"
+        Identifier="{x:Static Util:UIConstants.AppDialogHost}"
+        Style="{StaticResource MaterialDesignEmbeddedDialogHost}">
+
+        <Grid>
+            <ScrollViewer
+                x:Name="MainScrollViewer"
+                AutomationProperties.AutomationId="{x:Static AID:UIConstants.AIMainScrollViewer}">
+
+                <LocalLayout:Layout
+                    x:Name="MainLayout"
+                    SearchClick="OnSearchClick"
+                    SearchClear="OnSearchClear"
+                    LogoClick="OnLogoClick"
+                    SuggestedProductSelected="OnSuggestedProductSelected"
+                    WishlistManagerClick="OnWishlistManagerClick"/>
+            </ScrollViewer>
+
+            <MaterialDesign:Snackbar
+                x:Name="AppSnackbar"
+                Margin="10,0,26,16"
+                HorizontalAlignment="Right"
+                VerticalAlignment="Bottom"
+                Background="{Binding 
+                State.BackgroundBrush}"
+                IsActive="{Binding 
+                State.IsVisible}"
+                MessageQueue="{Binding 
+                MessageQueue}" />
+        </Grid>
+        
+    </MaterialDesign:DialogHost>
+</Window>

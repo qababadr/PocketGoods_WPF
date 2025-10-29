@@ -1,0 +1,96 @@
+﻿<Window x:Class="PocketGoods.SplashScreen.SplashScreenWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PocketGoods.SplashScreen" 
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes" 
+        xmlns:svgl="https://github.com/dotnetprojects/SVGImage"
+        xmlns:Images="clr-namespace:CoreUI.Assets.Images;assembly=CoreUI" 
+        xmlns:Strings="clr-namespace:CoreUI.Local;assembly=CoreUI"
+        xmlns:AID="clr-namespace:CoreUI.Util;assembly=CoreUI"
+        xmlns:Converter="clr-namespace:CoreUI.Converter;assembly=CoreUI"
+        mc:Ignorable="d"
+        Title="SplashScreen"
+        Height="450"
+        Width="{StaticResource XSScreen}"
+        WindowStartupLocation="CenterScreen"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="{x:Null}">
+
+    <Window.Resources>
+        <Converter:StringResourceConverter
+            x:Key="StringResourceConverter" />
+    </Window.Resources>
+
+    <Window.Triggers>
+        <EventTrigger RoutedEvent="Window.Loaded">
+            <BeginStoryboard>
+                <Storyboard>
+                    <DoubleAnimation
+                        Storyboard.TargetName="AnimatedScaleTransform"
+                        Storyboard.TargetProperty="(ScaleTransform.ScaleY)"
+                        To="1.0"
+                        Duration="0:0:1" />
+                    <DoubleAnimation
+                        Storyboard.TargetName="AnimatedScaleTransform"
+                        Storyboard.TargetProperty="(ScaleTransform.ScaleX)"
+                        To="1.0"
+                        Duration="0:0:1" />
+                </Storyboard>
+            </BeginStoryboard>
+        </EventTrigger>
+    </Window.Triggers>
+
+    <materialDesign:Card
+        UniformCornerRadius="12"
+        Background="{StaticResource SplashScreenBackgroundColor}"
+        materialDesign:ElevationAssist.Elevation="Dp8"
+        Margin="25">
+
+        <Grid>
+            <Grid
+                VerticalAlignment="Center"
+                HorizontalAlignment="Center"
+                RenderTransformOrigin="0.5,0.5">
+
+                <Grid.RenderTransform>
+                    <ScaleTransform
+                        x:Name="AnimatedScaleTransform"
+                        ScaleX="0"
+                        ScaleY="0"/>
+                </Grid.RenderTransform>
+                
+                <svgl:SVGImage
+                    Width="160"
+                    Height="160"
+                    Source="{x:Static Images:ImageResources.FullLogo}"/>
+            </Grid>
+
+            <TextBlock
+                Text="{Binding 
+                TextLoader, 
+                RelativeSource={RelativeSource AncestorType=Window}}"
+                Style="{StaticResource MaterialDesignBody1TextBlock}"
+                Foreground="{StaticResource MaterialDesign.Brush.Primary.Foreground}"
+                HorizontalAlignment="Center" 
+                VerticalAlignment="Center"
+                Margin="0,100,0,0"/>
+
+            <TextBlock
+                Text="{Binding 
+                Source={x:Static Strings:StringResource.AppName},
+                Converter={StaticResource StringResourceConverter},
+                ConverterParameter={x:Static Strings:StringResource.TxtCopyRight}}"
+                Style="{StaticResource MaterialDesignBody2TextBlock}"
+                Foreground="{StaticResource MaterialDesign.Brush.Primary.Foreground}"
+                HorizontalAlignment="Right"
+                VerticalAlignment="Bottom"
+                Margin="0,0,15,5"
+                FontStyle="Italic"
+                AutomationProperties.AutomationId="{x:Static AID:UIConstants.AITextCopyRight}"/>
+
+        </Grid>
+    </materialDesign:Card>
+</Window>

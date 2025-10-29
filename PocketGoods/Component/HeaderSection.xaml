@@ -1,0 +1,46 @@
+﻿<UserControl x:Class="PocketGoods.Component.HeaderSection"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:PocketGoods.Component" 
+             xmlns:CoreUI="clr-namespace:CoreUI.Component;assembly=CoreUI"
+             xmlns:ProductFeature="clr-namespace:ProductFeature.Presentation.Component;assembly=ProductFeature"
+             xmlns:Strings="clr-namespace:CoreUI.Local;assembly=CoreUI" 
+             xmlns:Auth="clr-namespace:AuthenticationFeature.Presentation.Component.Auth.Toolbar;assembly=AuthenticationFeature"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+    <CoreUI:Header
+        Height="800"
+        VerticalAlignment="Top"
+        LogoClick="OnLogoClick">
+
+        <CoreUI:Header.SearchInput>
+            <ProductFeature:SearchInput
+                DataContext="{Binding ProductViewModel}"
+                Margin="15,15,0,0"
+                HorizontalAlignment="Left"
+                VerticalAlignment="Top"
+                Clear="OnSearchClear"
+                IsProcessing="{Binding 
+                State.IsSearching}"
+                Query="{Binding 
+                SearchQuery,
+                UpdateSourceTrigger=PropertyChanged,
+                Mode=TwoWay}"
+                RequiredWidth="300"
+                Search="OnSearch"
+                SearchLabel="{x:Static Strings:StringResource.LblSearch}"
+                SuggestedProductSelected="OnSuggestedProductSelected"
+                SuggestedProducts="{Binding 
+                State.SuggestedProducts}" 
+                Loaded="OnSearchTextFieldLoaded"/>
+        </CoreUI:Header.SearchInput>
+
+        <CoreUI:Header.Toolbar>
+            <Auth:Toolbar
+                Loaded="OnToolbarLoaded"
+                Margin="10,20,10,10"/>
+        </CoreUI:Header.Toolbar>
+    </CoreUI:Header>
+</UserControl>
