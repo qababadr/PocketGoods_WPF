@@ -55,8 +55,7 @@ namespace Features.PreviewHost.Preview {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/Features.PreviewHost;V1.0.0.0;component/preview/productfeature/searchinputprevie" +
-                    "w.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/Features.PreviewHost;component/preview/productfeature/searchinputpreview.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\..\Preview\ProductFeature\SearchInputPreview.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

@@ -54,7 +54,9 @@ public partial class HomeScreen : Page
 
     private void InitializeHomeScreenDependencies()
     {
-        if (_authViewModel == null || _productViewModel == null || _mainViewModel == null)
+        if (_authViewModel == null
+            || _productViewModel == null
+            || _mainViewModel == null)
             return;
 
         _mainViewModel.OnUnAuthenticated += () =>

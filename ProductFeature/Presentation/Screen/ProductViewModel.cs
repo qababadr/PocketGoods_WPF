@@ -31,8 +31,8 @@ public partial class ProductViewModel(
                 OnLoadProduct(loadProduct.ProductId, loadProduct.OnError);
                 break;
 
-            case SearchProducts:
-                OnSearchProducts();
+            case SearchProducts searchProducts:
+                SearchProductsCommand.Execute(searchProducts.Page);
                 break;
 
             case ClearSearch:
@@ -50,52 +50,6 @@ public partial class ProductViewModel(
                 };
                 break;
         }
-    }
-
-    private void OnSearchProducts()
-    {
-        if (State.CurrentPage > State.LastPage)
-            return;
-
-        State.SearchResult.Clear();
-
-        useCases
-            .SearchProducts
-            .Invoke(query: SearchQuery, page: State.CurrentPage)
-            .Subscribe(resource =>
-            {
-                switch (resource)
-                {
-                    case Resource<PaginationResponse<ProductPreview>>.Loading:
-                        State = State with
-                        {
-                            IsPageLoading = true,
-                            SearchResult = []
-                        };
-                        break;
-
-                    case Resource<PaginationResponse<ProductPreview>>.Success response:
-                        var responseData = response?.Data;
-                        if (responseData != null)
-                        {
-                            State = State with
-                            {
-                                IsPageLoading = false,
-                                SearchResult = [.. responseData.Data],
-                                LastPage = responseData.LastPage
-                            };
-                        }
-                        break;
-
-                    case Resource<PaginationResponse<ProductPreview>>.Error error:
-                        State = State with { IsPageLoading = false };
-                        break;
-
-                    default:
-                        State = State with { IsPageLoading = false };
-                        break;
-                }
-            });
     }
 
     [RelayCommand(CanExecute = nameof(CanSearch))]
@@ -173,9 +127,60 @@ public partial class ProductViewModel(
     }
 
     [RelayCommand]
+    private void OnSearchProducts(int? page)
+    {
+        if (State.CurrentPage > State.LastPage
+            || page == null || State.IsPageLoading)
+            return;
+
+        State.SearchResult.Clear();
+
+        useCases
+            .SearchProducts
+            .Invoke(query: SearchQuery, page: page.Value)
+            .Subscribe(resource =>
+            {
+                switch (resource)
+                {
+                    case Resource<PaginationResponse<ProductPreview>>.Loading:
+                        State = State with
+                        {
+                            IsPageLoading = true,
+                            CurrentPage = page.Value,
+                            SearchResult = []
+                        };
+                        break;
+
+                    case Resource<PaginationResponse<ProductPreview>>.Success response:
+                        var responseData = response?.Data;
+                        if (responseData != null)
+                        {
+                            State = State with
+                            {
+                                IsPageLoading = false,
+                                SearchResult = [.. responseData.Data],
+                                LastPage = responseData.LastPage
+                            };
+                        }
+                        break;
+
+                    case Resource<PaginationResponse<ProductPreview>>.Error error:
+                        State = State with { IsPageLoading = false };
+                        break;
+
+                    default:
+                        State = State with { IsPageLoading = false };
+                        break;
+                }
+            });
+    }
+
+    [RelayCommand]
     private void OnGetProducts(int? page)
     {
-        if (State.CurrentPage > State.LastPage || page == null || State.IsPageLoading)
+        if (State.CurrentPage > State.LastPage
+            || page == null
+            || State.IsPageLoading)
             return;
 
         useCases

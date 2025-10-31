@@ -57,7 +57,7 @@ namespace PocketGoods.Component {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/PocketGoods;V1.0.0.0;component/component/headersection.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/PocketGoods;component/component/headersection.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\Component\HeaderSection.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

@@ -232,7 +232,7 @@ public class ProductRepositoryImpl(
                     {
                         PaginationResponseDTO<ProductPreviewDTO> response =
                             await apiService.RawPost<PaginationResponseDTO<ProductPreviewDTO>>(
-                                url: $"product/search?={page}",
+                                url: $"product/search?page={page}",
                                 data: new { search_query = query }
                             );
 

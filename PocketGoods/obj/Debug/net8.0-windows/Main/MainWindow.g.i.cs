@@ -91,7 +91,7 @@ namespace PocketGoods {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/PocketGoods;V1.0.0.0;component/main/mainwindow.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/PocketGoods;component/main/mainwindow.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\Main\MainWindow.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

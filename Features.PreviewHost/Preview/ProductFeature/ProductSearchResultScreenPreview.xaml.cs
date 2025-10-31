@@ -16,7 +16,7 @@ public partial class ProductSearchResultScreenPreview : Window
     {
         InitializeComponent();
 
-        _viewModel.SearchQuery = "s";
+        _viewModel.SearchQuery = "";
 
         ProductSearchResultScreen screen = new();
 
@@ -51,7 +51,7 @@ public partial class ProductSearchResultScreenPreview : Window
 
         screen.Loaded += (_, _) =>
         {
-            _viewModel.OnProductEvent(new SearchProducts());
+            _viewModel.OnProductEvent(new SearchProducts(1));
         };
 
         screen.BreadcrumbItemClickTriggered += (sender, breadcrumb) =>

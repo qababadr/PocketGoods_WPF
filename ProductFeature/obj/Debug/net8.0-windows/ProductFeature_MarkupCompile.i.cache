@@ -16,5 +16,5 @@ TRACE;DEBUG;NET;NET8_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR
 236-2111918348
 Presentation\Component\CardSkeleton.xaml;Presentation\Component\ProductCard.xaml;Presentation\Component\ProductDetailPageLoadingIndicator.xaml;Presentation\Component\ProductsLoadingIndicator.xaml;Presentation\Component\SearchInput.xaml;Presentation\Component\SearchSuggestionItem.xaml;Presentation\Component\ToggleWishlistButton.xaml;Presentation\Screen\ProductDetailScreen.xaml;Presentation\Screen\ProductSearchResultScreen.xaml;Presentation\Screen\ProductsFragment.xaml;
 
-True
+False
 

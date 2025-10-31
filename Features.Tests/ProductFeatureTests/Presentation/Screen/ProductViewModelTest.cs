@@ -233,7 +233,7 @@ public class ProductViewModelTest : IntegrationTest
         };
 
         viewModel.SearchQuery = query;
-        viewModel.OnEvent(new SearchProducts());
+        viewModel.OnEvent(new SearchProducts(1));
 
         var result = await Task.WhenAny(
             tcs.Task,
@@ -273,7 +273,7 @@ public class ProductViewModelTest : IntegrationTest
         };
 
         viewModel.SearchQuery = query;
-        viewModel.OnEvent(new SearchProducts());
+        viewModel.OnEvent(new SearchProducts(1));
 
         var result = await Task.WhenAny(
             tcs.Task,

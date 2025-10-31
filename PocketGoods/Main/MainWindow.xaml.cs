@@ -235,13 +235,15 @@ public partial class MainWindow : Window
 
     private void OnSearchClick(object sender, NavigationData<string> navigationData)
     {
-        if (navigationData.NavigationService == null || _productViewModel == null)
+        if (navigationData.NavigationService == null
+            || _productViewModel == null
+            || _authViewModel == null
+            || _mainViewModel == null)
             return;
 
         ProductSearchResultScreen screen = new()
         {
             DataContext = _productViewModel,
-            PaginationTriggerCommand = _productViewModel.NextCommand
         };
 
         screen.Loaded += (_, _) =>
@@ -249,7 +251,7 @@ public partial class MainWindow : Window
             _productViewModel.OnEvent(
                 new SetCurrentBreadcrumbNavigation(StringResource.LblSearch)
             );
-            _productViewModel.OnEvent(new SearchProducts());
+            _productViewModel.OnEvent(new SearchProducts(1));
         };
 
         screen.BreadcrumbItemClickTriggered += (_, breadcrumb) =>
@@ -265,6 +267,30 @@ public partial class MainWindow : Window
             targetProp: ProductSearchResultScreen.StateProperty,
             source: _productViewModel,
             sourcePropName: nameof(_productViewModel.State),
+            mode: BindingMode.OneWay
+        );
+
+        BindingMaker.Bind(
+            target: screen,
+            targetProp: ProductSearchResultScreen.PaginationTriggerCommandProperty,
+            source: _productViewModel,
+            sourcePropName: nameof(_productViewModel.SearchProductsCommand),
+            mode: BindingMode.OneWay
+        );
+
+        BindingMaker.Bind(
+            target: screen,
+            targetProp: ProductSearchResultScreen.AuthenticatedUserProperty,
+            source: _authViewModel,
+            sourcePropName: nameof(_authViewModel.AuthenticatedUser),
+            mode: BindingMode.OneWay
+        );
+
+        BindingMaker.Bind(
+            target: screen,
+            targetProp: ProductSearchResultScreen.ToggleWishlistCommandProperty,
+            source: _mainViewModel,
+            sourcePropName: nameof(_mainViewModel.ToggleWishlistCommand),
             mode: BindingMode.OneWay
         );
 

@@ -54,8 +54,8 @@ namespace Features.PreviewHost.Preview.AuthenticationFeaturePreview {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/Features.PreviewHost;V1.0.0.0;component/preview/authenticationfeaturepreview/use" +
-                    "rmenupreview.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/Features.PreviewHost;component/preview/authenticationfeaturepreview/usermenuprev" +
+                    "iew.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\..\Preview\AuthenticationFeaturePreview\UserMenuPreview.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

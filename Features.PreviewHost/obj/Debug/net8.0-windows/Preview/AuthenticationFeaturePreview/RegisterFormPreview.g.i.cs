@@ -78,8 +78,8 @@ namespace Features.PreviewHost.AuthenticationFeaturePreview {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/Features.PreviewHost;V1.0.0.0;component/preview/authenticationfeaturepreview/reg" +
-                    "isterformpreview.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/Features.PreviewHost;component/preview/authenticationfeaturepreview/registerform" +
+                    "preview.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\..\Preview\AuthenticationFeaturePreview\RegisterFormPreview.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

@@ -54,7 +54,7 @@ namespace ProductFeature.Presentation.Component {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/ProductFeature;V1.0.0.0;component/presentation/component/cardskeleton.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/ProductFeature;component/presentation/component/cardskeleton.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\..\Presentation\Component\CardSkeleton.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

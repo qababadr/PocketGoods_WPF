@@ -60,8 +60,7 @@ namespace ProductFeature.Presentation.Screen {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/ProductFeature;V1.0.0.0;component/presentation/screen/productsearchresultscreen." +
-                    "xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/ProductFeature;component/presentation/screen/productsearchresultscreen.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\..\Presentation\Screen\ProductSearchResultScreen.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);
