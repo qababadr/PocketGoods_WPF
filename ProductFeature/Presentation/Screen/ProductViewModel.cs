@@ -57,6 +57,8 @@ public partial class ProductViewModel(
         if (State.CurrentPage > State.LastPage)
             return;
 
+        State.SearchResult.Clear();
+
         useCases
             .SearchProducts
             .Invoke(query: SearchQuery, page: State.CurrentPage)
@@ -68,7 +70,7 @@ public partial class ProductViewModel(
                         State = State with
                         {
                             IsPageLoading = true,
-                            Products = []
+                            SearchResult = []
                         };
                         break;
 
@@ -79,7 +81,7 @@ public partial class ProductViewModel(
                             State = State with
                             {
                                 IsPageLoading = false,
-                                Products = [.. responseData.Data],
+                                SearchResult = [.. responseData.Data],
                                 LastPage = responseData.LastPage
                             };
                         }

@@ -46,7 +46,7 @@ public partial class Form : UserControl
 
     private void Close_Click(object sender, System.Windows.RoutedEventArgs e)
     {
-        DialogController.Close(UIConstants.AppDialogHost);
+        DialogController.TryClose(UIConstants.AppDialogHost);
     }
 
     private void OnTogglePasswordVisible(object sender, System.Windows.Input.MouseButtonEventArgs e)

@@ -180,3 +180,8 @@ C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Featur
 C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.Tests\bin\Debug\net8.0-windows\WishlistFeature.pdb
 C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.Tests\bin\Debug\net8.0-windows\SettingsFeature.dll
 C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.Tests\bin\Debug\net8.0-windows\SettingsFeature.pdb
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.Tests\bin\Debug\net8.0-windows\PocketGoods.deps.json
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.Tests\bin\Debug\net8.0-windows\PocketGoods.runtimeconfig.json
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.Tests\bin\Debug\net8.0-windows\PocketGoods.exe
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.Tests\bin\Debug\net8.0-windows\PocketGoods.dll
+C:\Users\backu\Documents\apps\projects\windows apps\Tutorials\PocketGoods\Features.Tests\bin\Debug\net8.0-windows\PocketGoods.pdb

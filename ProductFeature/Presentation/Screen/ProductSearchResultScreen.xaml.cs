@@ -64,23 +64,16 @@ public partial class ProductSearchResultScreen : Page
         );
 
     public event EventHandler<long>? LearnMoreClick;
-    public event EventHandler<string>? Mounted;
     public event EventHandler<string>? BreadcrumbItemClickTriggered;
 
-    public ProductSearchResultScreen(string searchQuery)
+    public ProductSearchResultScreen()
     {
         InitializeComponent();
-        Loaded += (s, e) => OnLoaded(searchQuery);
     }
 
     private void OnLearMoreClick(object sender, long productId)
     {
         LearnMoreClick?.Invoke(this, productId);
-    }
-
-    private void OnLoaded(string searchQuery)
-    {
-        Mounted?.Invoke(this, searchQuery);
     }
 
     private void OnBreadcrumbItemClick(object sender, RoutedEventArgs e, string itemName)

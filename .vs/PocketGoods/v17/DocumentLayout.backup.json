@@ -3,72 +3,44 @@
   "WorkspaceRootPath": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{0FEFA089-C0E2-43F2-92C3-0A2DD3AFAD17}|PocketGoodsEnd2EndTests\\PocketGoodsEnd2EndTests.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\pocketgoodsend2endtests\\endtoendtests\\authenticationendtoendtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FEFA089-C0E2-43F2-92C3-0A2DD3AFAD17}|PocketGoodsEnd2EndTests\\PocketGoodsEnd2EndTests.csproj|solutionrelative:pocketgoodsend2endtests\\endtoendtests\\authenticationendtoendtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\coreui\\component\\themeswitch.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|solutionrelative:coreui\\component\\themeswitch.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\coreui\\component\\themeswitch.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|solutionrelative:coreui\\component\\themeswitch.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\coreui\\component\\dialog\\dialogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|solutionrelative:coreui\\component\\dialog\\dialogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\coreui\\component\\skeleton.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|solutionrelative:coreui\\component\\skeleton.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\coreui\\component\\skeleton.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|solutionrelative:coreui\\component\\skeleton.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\coreui\\component\\textfield.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|solutionrelative:coreui\\component\\textfield.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1EF1969-DF8E-4EB6-923B-36165457C800}|WishlistFeature\\WishlistFeature.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\wishlistfeature\\presentation\\screen\\wishlistmanagerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1EF1969-DF8E-4EB6-923B-36165457C800}|WishlistFeature\\WishlistFeature.csproj|solutionrelative:wishlistfeature\\presentation\\screen\\wishlistmanagerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\pocketgoods\\main\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|solutionrelative:pocketgoods\\main\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\pocketgoods\\main\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|solutionrelative:pocketgoods\\main\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\pocketgoods\\di\\apptestmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|solutionrelative:pocketgoods\\di\\apptestmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\pocketgoods\\di\\appmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|solutionrelative:pocketgoods\\di\\appmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\pocketgoods\\di\\appdependencies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|solutionrelative:pocketgoods\\di\\appdependencies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\pocketgoods\\splashscreen\\splashscreenwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|solutionrelative:pocketgoods\\splashscreen\\splashscreenwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\pocketgoods\\splashscreen\\splashscreenwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|solutionrelative:pocketgoods\\splashscreen\\splashscreenwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\pocketgoods\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|solutionrelative:pocketgoods\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\pocketgoods\\main\\layout.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|solutionrelative:pocketgoods\\main\\layout.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\pocketgoods\\main\\layout.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|solutionrelative:pocketgoods\\main\\layout.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\pocketgoods\\component\\headersection.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|solutionrelative:pocketgoods\\component\\headersection.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\pocketgoods\\component\\headersection.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|solutionrelative:pocketgoods\\component\\headersection.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\pocketgoods\\main\\homescreen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|solutionrelative:pocketgoods\\main\\homescreen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\pocketgoods\\main\\homescreen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|solutionrelative:pocketgoods\\main\\homescreen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\pocketgoods\\util\\viewhelperextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|solutionrelative:pocketgoods\\util\\viewhelperextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\pocketgoods\\routes\\destination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|solutionrelative:pocketgoods\\routes\\destination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\pocketgoods\\main\\pocketgoodsappevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{691BA9DA-5F73-4F13-82C0-179AE15CEF2E}|PocketGoods\\PocketGoods.csproj|solutionrelative:pocketgoods\\main\\pocketgoodsappevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|c:\\users\\backu\\documents\\apps\\projects\\windows apps\\tutorials\\pocketgoods\\coreui\\component\\snackbar\\snackbarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0B34351-E6C3-4AD7-BDB1-46E4A6739D04}|CoreUI\\CoreUI.csproj|solutionrelative:coreui\\component\\snackbar\\snackbarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -91,216 +63,129 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Main\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "PocketGoods\\Main\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Main\\MainWindow.xaml.cs",
-              "RelativeToolTip": "PocketGoods\\Main\\MainWindow.xaml.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAqwMgAAABKAAAAAAAAAA==",
+              "Title": "AuthenticationEndToEndTest.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoodsEnd2EndTests\\EndToEndTests\\AuthenticationEndToEndTest.cs",
+              "RelativeDocumentMoniker": "PocketGoodsEnd2EndTests\\EndToEndTests\\AuthenticationEndToEndTest.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoodsEnd2EndTests\\EndToEndTests\\AuthenticationEndToEndTest.cs",
+              "RelativeToolTip": "PocketGoodsEnd2EndTests\\EndToEndTests\\AuthenticationEndToEndTest.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowBAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T21:07:40.499Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Main\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "PocketGoods\\Main\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Main\\MainWindow.xaml",
-              "RelativeToolTip": "PocketGoods\\Main\\MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-28T20:59:53.658Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "SplashScreenWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\SplashScreen\\SplashScreenWindow.xaml.cs",
-              "RelativeDocumentMoniker": "PocketGoods\\SplashScreen\\SplashScreenWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\SplashScreen\\SplashScreenWindow.xaml.cs",
-              "RelativeToolTip": "PocketGoods\\SplashScreen\\SplashScreenWindow.xaml.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAqwBAAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T20:36:30.508Z",
+              "WhenOpened": "2025-10-30T22:35:57.382Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "SplashScreenWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\SplashScreen\\SplashScreenWindow.xaml",
-              "RelativeDocumentMoniker": "PocketGoods\\SplashScreen\\SplashScreenWindow.xaml",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\SplashScreen\\SplashScreenWindow.xaml",
-              "RelativeToolTip": "PocketGoods\\SplashScreen\\SplashScreenWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-28T20:36:23.851Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "AppTestModule.cs",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\DI\\AppTestModule.cs",
-              "RelativeDocumentMoniker": "PocketGoods\\DI\\AppTestModule.cs",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\DI\\AppTestModule.cs",
-              "RelativeToolTip": "PocketGoods\\DI\\AppTestModule.cs",
-              "ViewState": "AgIAAHkAAAAAAAAAAAAqwIYAAAAAAAAAAAAAAA==",
+              "Title": "TextField.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Component\\TextField.xaml.cs",
+              "RelativeDocumentMoniker": "CoreUI\\Component\\TextField.xaml.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Component\\TextField.xaml.cs",
+              "RelativeToolTip": "CoreUI\\Component\\TextField.xaml.cs",
+              "ViewState": "AgIAAI0CAAAAAAAAAAAmwIMAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T20:24:26.826Z",
+              "WhenOpened": "2025-10-30T22:09:24.931Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "AppDependencies.cs",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\DI\\AppDependencies.cs",
-              "RelativeDocumentMoniker": "PocketGoods\\DI\\AppDependencies.cs",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\DI\\AppDependencies.cs",
-              "RelativeToolTip": "PocketGoods\\DI\\AppDependencies.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAgwB0AAAAVAAAAAAAAAA==",
+              "Title": "Skeleton.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Component\\Skeleton.xaml.cs",
+              "RelativeDocumentMoniker": "CoreUI\\Component\\Skeleton.xaml.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Component\\Skeleton.xaml.cs",
+              "RelativeToolTip": "CoreUI\\Component\\Skeleton.xaml.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAcwFIAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T20:21:49.913Z",
+              "WhenOpened": "2025-10-30T22:07:04.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Skeleton.xaml",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Component\\Skeleton.xaml",
+              "RelativeDocumentMoniker": "CoreUI\\Component\\Skeleton.xaml",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Component\\Skeleton.xaml",
+              "RelativeToolTip": "CoreUI\\Component\\Skeleton.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-30T22:07:01.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ThemeSwitch.xaml",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Component\\ThemeSwitch.xaml",
+              "RelativeDocumentMoniker": "CoreUI\\Component\\ThemeSwitch.xaml",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Component\\ThemeSwitch.xaml",
+              "RelativeToolTip": "CoreUI\\Component\\ThemeSwitch.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-30T22:05:47.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ThemeSwitch.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Component\\ThemeSwitch.xaml.cs",
+              "RelativeDocumentMoniker": "CoreUI\\Component\\ThemeSwitch.xaml.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Component\\ThemeSwitch.xaml.cs",
+              "RelativeToolTip": "CoreUI\\Component\\ThemeSwitch.xaml.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAgwEwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T22:05:43.318Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "AppModule.cs",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\DI\\AppModule.cs",
-              "RelativeDocumentMoniker": "PocketGoods\\DI\\AppModule.cs",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\DI\\AppModule.cs",
-              "RelativeToolTip": "PocketGoods\\DI\\AppModule.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAAABEAAAAMAAAAAAAAAA==",
+              "Title": "DialogController.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Component\\Dialog\\DialogController.cs",
+              "RelativeDocumentMoniker": "CoreUI\\Component\\Dialog\\DialogController.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Component\\Dialog\\DialogController.cs",
+              "RelativeToolTip": "CoreUI\\Component\\Dialog\\DialogController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowBUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T20:19:39.814Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "HeaderSection.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Component\\HeaderSection.xaml.cs",
-              "RelativeDocumentMoniker": "PocketGoods\\Component\\HeaderSection.xaml.cs",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Component\\HeaderSection.xaml.cs",
-              "RelativeToolTip": "PocketGoods\\Component\\HeaderSection.xaml.cs",
-              "ViewState": "AgIAAE4AAAAAAAAAAAAAwGUAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T17:11:37.633Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "HeaderSection.xaml",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Component\\HeaderSection.xaml",
-              "RelativeDocumentMoniker": "PocketGoods\\Component\\HeaderSection.xaml",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Component\\HeaderSection.xaml",
-              "RelativeToolTip": "PocketGoods\\Component\\HeaderSection.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-28T17:10:36.029Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Layout.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Main\\Layout.xaml.cs",
-              "RelativeDocumentMoniker": "PocketGoods\\Main\\Layout.xaml.cs",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Main\\Layout.xaml.cs",
-              "RelativeToolTip": "PocketGoods\\Main\\Layout.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T17:08:20.901Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Layout.xaml",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Main\\Layout.xaml",
-              "RelativeDocumentMoniker": "PocketGoods\\Main\\Layout.xaml",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Main\\Layout.xaml",
-              "RelativeToolTip": "PocketGoods\\Main\\Layout.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-28T17:05:49.045Z",
+              "WhenOpened": "2025-10-30T22:04:31.709Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "App.xaml",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\App.xaml",
-              "RelativeDocumentMoniker": "PocketGoods\\App.xaml",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\App.xaml",
-              "RelativeToolTip": "PocketGoods\\App.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-28T14:43:18.576Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "ViewHelperExtension.cs",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Util\\ViewHelperExtension.cs",
-              "RelativeDocumentMoniker": "PocketGoods\\Util\\ViewHelperExtension.cs",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Util\\ViewHelperExtension.cs",
-              "RelativeToolTip": "PocketGoods\\Util\\ViewHelperExtension.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Title": "WishlistManagerViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\WishlistFeature\\Presentation\\Screen\\WishlistManagerViewModel.cs",
+              "RelativeDocumentMoniker": "WishlistFeature\\Presentation\\Screen\\WishlistManagerViewModel.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\WishlistFeature\\Presentation\\Screen\\WishlistManagerViewModel.cs",
+              "RelativeToolTip": "WishlistFeature\\Presentation\\Screen\\WishlistManagerViewModel.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAWwDwAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T16:04:33.4Z",
+              "WhenOpened": "2025-10-30T22:02:01.832Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "HomeScreen.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Main\\HomeScreen.xaml.cs",
-              "RelativeDocumentMoniker": "PocketGoods\\Main\\HomeScreen.xaml.cs",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Main\\HomeScreen.xaml.cs",
-              "RelativeToolTip": "PocketGoods\\Main\\HomeScreen.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Main\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PocketGoods\\Main\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Main\\MainWindow.xaml.cs",
+              "RelativeToolTip": "PocketGoods\\Main\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAArwJ8AAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T15:58:21.565Z",
+              "WhenOpened": "2025-10-30T22:01:47.567Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "HomeScreen.xaml",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Main\\HomeScreen.xaml",
-              "RelativeDocumentMoniker": "PocketGoods\\Main\\HomeScreen.xaml",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Main\\HomeScreen.xaml",
-              "RelativeToolTip": "PocketGoods\\Main\\HomeScreen.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-28T15:58:11.162Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "Destination.cs",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Routes\\Destination.cs",
-              "RelativeDocumentMoniker": "PocketGoods\\Routes\\Destination.cs",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Routes\\Destination.cs",
-              "RelativeToolTip": "PocketGoods\\Routes\\Destination.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAXAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "SnackbarController.cs",
+              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Component\\Snackbar\\SnackbarController.cs",
+              "RelativeDocumentMoniker": "CoreUI\\Component\\Snackbar\\SnackbarController.cs",
+              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\CoreUI\\Component\\Snackbar\\SnackbarController.cs",
+              "RelativeToolTip": "CoreUI\\Component\\Snackbar\\SnackbarController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAwwEgAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T15:02:24.642Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "PocketGoodsAppEvent.cs",
-              "DocumentMoniker": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Main\\PocketGoodsAppEvent.cs",
-              "RelativeDocumentMoniker": "PocketGoods\\Main\\PocketGoodsAppEvent.cs",
-              "ToolTip": "C:\\Users\\backu\\Documents\\apps\\projects\\windows apps\\Tutorials\\PocketGoods\\PocketGoods\\Main\\PocketGoodsAppEvent.cs",
-              "RelativeToolTip": "PocketGoods\\Main\\PocketGoodsAppEvent.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAQwAoAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T14:47:48.139Z",
+              "WhenOpened": "2025-10-30T21:48:01.139Z",
               "EditorCaption": ""
             }
           ]

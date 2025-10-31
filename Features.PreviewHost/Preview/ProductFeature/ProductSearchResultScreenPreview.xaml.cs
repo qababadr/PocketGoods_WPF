@@ -18,10 +18,7 @@ public partial class ProductSearchResultScreenPreview : Window
 
         _viewModel.SearchQuery = "s";
 
-        ProductSearchResultScreen screen = new(_viewModel.SearchQuery)
-        {
-            DataContext = _viewModel
-        };
+        ProductSearchResultScreen screen = new();
 
         BindingMaker.Bind(
             target: screen,
@@ -52,7 +49,7 @@ public partial class ProductSearchResultScreenPreview : Window
 
         screen.PaginationTriggerCommand = _viewModel.NextPageCommand;
 
-        screen.Mounted += (s, productId) =>
+        screen.Loaded += (_, _) =>
         {
             _viewModel.OnProductEvent(new SearchProducts());
         };

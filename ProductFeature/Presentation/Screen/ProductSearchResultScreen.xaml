@@ -16,19 +16,22 @@
     <Page.Resources>
 
         <Converter:BooleanToVisibilityConverter
-                x:Key="BooleanToVisibilityConverter" />
+            x:Key="BooleanToVisibilityConverter" />
+
+        <Converter:InverseBooleanToVisibilityConverter
+            x:Key="InverseBooleanToVisibilityConverter" />
 
         <LocalConverter:WishlistContainsProductMultiConverter
             x:Key="WishlistContainsProductMultiConverter" />
 
         <Converter:InverseNullToBoolConverter
-                x:Key="InverseNullToBoolConverter" />
+            x:Key="InverseNullToBoolConverter" />
 
         <LocalConverter:EmptySearchResultToVisibilityConverter
-                x:Key="EmptySearchResultToVisibilityConverter" />
+            x:Key="EmptySearchResultToVisibilityConverter" />
 
-        <LocalConverter:ReadyProductsToVisibilityConverter
-                x:Key="ReadyProductsToVisibilityConverter" />
+        <LocalConverter:NonEmptySearchResultToVisibilityConverter
+            x:Key="NonEmptySearchResultToVisibilityConverter" />
 
     </Page.Resources>
     <Grid>
@@ -58,89 +61,86 @@
                 Converter={StaticResource BooleanToVisibilityConverter}, 
                 RelativeSource={RelativeSource AncestorType=Page}}" />
 
-            <CoreUI:WarningMessage
-                Background="{DynamicResource MaterialDesign.Brush.Warning}"
-                MaxWidth="{StaticResource XLModal}"
-                Height="60"
-                IsVisible="True"
-                Margin="16,30,16, 26"
-                IconName="{x:Static CoreUIImages:ImageResources.Information}"
-                IconSize="40"
-                Text="{x:Static Strings:StringResource.TxtEmptyProductList}"
-                AID="{x:Static AID:UIConstants.AIWarningMessage}">
-                <CoreUI:WarningMessage.Visibility>
-                    <MultiBinding Converter="{StaticResource EmptySearchResultToVisibilityConverter}">
-                        <Binding
-                            Path="State.IsPageLoading"
-                            RelativeSource="{RelativeSource AncestorType=Page}" />
-                        <Binding
-                            Path="State.Products"
-                            RelativeSource="{RelativeSource AncestorType=Page}" />
-                    </MultiBinding>
-                </CoreUI:WarningMessage.Visibility>
-            </CoreUI:WarningMessage>
+            <Grid Visibility="{Binding
+                State.IsPageLoading,
+                RelativeSource={RelativeSource AncestorType=Page},
+                Converter={StaticResource InverseBooleanToVisibilityConverter}}">
 
-            <ItemsControl
-                HorizontalAlignment="Center"
-                ItemsSource="{Binding
-                State.Products,
-                RelativeSource={RelativeSource AncestorType=Page}}"
-                VirtualizingPanel.IsVirtualizing="True"
-                VirtualizingPanel.VirtualizationMode="Recycling">
-                <ItemsControl.Visibility>
-                    <MultiBinding Converter="{StaticResource ReadyProductsToVisibilityConverter}">
-                        <Binding
-                            Path="State.IsPageLoading"
-                            RelativeSource="{RelativeSource AncestorType=Page}" />
+                <CoreUI:WarningMessage
+                    DelayAperture="3500"
+                    Background="{DynamicResource MaterialDesign.Brush.Warning}"
+                    MaxWidth="{StaticResource XLModal}"
+                    Height="60"
+                    IsVisible="True"
+                    Visibility="{Binding
+                    State.SearchResult,
+                    RelativeSource={RelativeSource AncestorType=Page},
+                    Converter={StaticResource EmptySearchResultToVisibilityConverter}}"
+                    Margin="16,30,16, 26"
+                    IconName="{x:Static CoreUIImages:ImageResources.Information}"
+                    IconSize="40"
+                    Text="{x:Static Strings:StringResource.TxtEmptyProductList}"
+                    AID="{x:Static AID:UIConstants.AIWarningMessage}"/>
 
-                        <Binding
-                            Path="State.Products"
-                            RelativeSource="{RelativeSource AncestorType=Page}" />
+                <ItemsControl
+                    HorizontalAlignment="Center"
+                    ItemsSource="{Binding
+                    State.SearchResult,
+                    RelativeSource={RelativeSource AncestorType=Page}}"
+                    VirtualizingPanel.IsVirtualizing="True"
+                    VirtualizingPanel.VirtualizationMode="Recycling"
+                    Visibility="{Binding
+                    State.SearchResult,
+                    RelativeSource={RelativeSource AncestorType=Page},
+                    Converter={StaticResource NonEmptySearchResultToVisibilityConverter}}">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <WrapPanel />
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Component:ProductCard
+                                Product="{Binding}"
+                                IsAuthenticated="{Binding 
+                                AuthenticatedUser,
+                                RelativeSource={RelativeSource AncestorType=Page}, 
+                                Converter={StaticResource InverseNullToBoolConverter}}"
+                                ToggleWishlistCommand="{Binding 
+                                ToggleWishlistCommand,
+                                RelativeSource={RelativeSource AncestorType=Page}}"
+                                ToggleWishlistCommandParameter="{Binding Path=Id}"
+                                LearMoreClick="OnLearMoreClick"
+                                AutomationProperties.AutomationId="{Binding 
+                                Id, 
+                                StringFormat={x:Static AID:UIConstants.AIProductPreviewID}}">
 
-                    </MultiBinding>
-                </ItemsControl.Visibility>
-                <ItemsControl.ItemsPanel>
-                    <ItemsPanelTemplate>
-                        <WrapPanel />
-                    </ItemsPanelTemplate>
-                </ItemsControl.ItemsPanel>
-                <ItemsControl.ItemTemplate>
-                    <DataTemplate>
-                        <Component:ProductCard
-                            Product="{Binding}"
-                            IsAuthenticated="{Binding 
-                            AuthenticatedUser,
-                            RelativeSource={RelativeSource AncestorType=Page}, 
-                            Converter={StaticResource InverseNullToBoolConverter}}"
-                            ToggleWishlistCommand="{Binding 
-                            ToggleWishlistCommand,
-                            RelativeSource={RelativeSource AncestorType=Page}}"
-                            ToggleWishlistCommandParameter="{Binding Path=Id}"
-                            LearMoreClick="OnLearMoreClick"
-                            AutomationProperties.AutomationId="{Binding 
-                            Id, 
-                            StringFormat={x:Static AID:UIConstants.AIProductPreviewID}}">
+                                <Component:ProductCard.InWishlist>
+                                    <MultiBinding
+                                            Converter="{StaticResource WishlistContainsProductMultiConverter}">
+                                        <Binding
+                                            Path="AuthenticatedUser.ProductsIdFromWishlist"
+                                            RelativeSource="{RelativeSource AncestorType=Page}" />
+                                        <Binding
+                                            Path="Id"
+                                            UpdateSourceTrigger="PropertyChanged"/>
+                                    </MultiBinding>
+                                </Component:ProductCard.InWishlist>
+                            </Component:ProductCard>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
 
-                            <Component:ProductCard.InWishlist>
-                                <MultiBinding
-                                    Converter="{StaticResource WishlistContainsProductMultiConverter}">
-                                    <Binding
-                                        Path="AuthenticatedUser.ProductsIdFromWishlist"
-                                        RelativeSource="{RelativeSource AncestorType=Page}" />
-                                    <Binding
-                                        Path="Id"
-                                        UpdateSourceTrigger="PropertyChanged"/>
-                                </MultiBinding>
-                            </Component:ProductCard.InWishlist>
-                        </Component:ProductCard>
-                    </DataTemplate>
-                </ItemsControl.ItemTemplate>
-            </ItemsControl>
+            </Grid>
+
         </Grid>
+
         <CoreUI:Pagination
             Grid.Row="2"
-            Margin="0,8,0,8"
+            Margin="0,50,0,8"
             HorizontalAlignment="Center"
+            PaginationButtonWidth="35"
+            PaginationButtonHeight="35"
             Command="{Binding 
             PaginationTriggerCommand, 
             RelativeSource={RelativeSource AncestorType=Page}}"
@@ -150,18 +150,10 @@
             LastVisiblePageIndex="5"
             PaginationCount="{Binding 
             State.LastPage, 
-            RelativeSource={RelativeSource AncestorType=Page}}">
-            <CoreUI:Pagination.Visibility>
-                <MultiBinding
-                    Converter="{StaticResource ReadyProductsToVisibilityConverter}">
-                    <Binding
-                        Path="State.IsPageLoading"
-                        RelativeSource="{RelativeSource AncestorType=Page}" />
-                    <Binding
-                        Path="State.Products"
-                        RelativeSource="{RelativeSource AncestorType=Page}" />
-                </MultiBinding>
-            </CoreUI:Pagination.Visibility>
-        </CoreUI:Pagination>
+            RelativeSource={RelativeSource AncestorType=Page}}"
+            Visibility="{Binding 
+            State.IsPageLoading, 
+            RelativeSource={RelativeSource AncestorType=Page}, 
+            Converter={StaticResource InverseBooleanToVisibilityConverter}}"/>
     </Grid>
 </Page>

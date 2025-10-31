@@ -17,7 +17,6 @@
 
         <CoreUI:Header.SearchInput>
             <ProductFeature:SearchInput
-                DataContext="{Binding ProductViewModel}"
                 Margin="15,15,0,0"
                 HorizontalAlignment="Left"
                 VerticalAlignment="Top"
@@ -29,6 +28,7 @@
                 UpdateSourceTrigger=PropertyChanged,
                 Mode=TwoWay}"
                 RequiredWidth="300"
+                MaxHeight="450"
                 Search="OnSearch"
                 SearchLabel="{x:Static Strings:StringResource.LblSearch}"
                 SuggestedProductSelected="OnSuggestedProductSelected"

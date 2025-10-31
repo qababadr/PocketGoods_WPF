@@ -23,6 +23,9 @@
     <CoreUI:TextField
         Type="AutoComplete"
         x:Name="SearchTextField"
+        MaxHeight="{Binding 
+        AutoCompleteMaxHeight, 
+        RelativeSource={RelativeSource AncestorType=UserControl}}"
         Width="{Binding 
         RequiredWidth, 
         RelativeSource={RelativeSource AncestorType=UserControl}}"

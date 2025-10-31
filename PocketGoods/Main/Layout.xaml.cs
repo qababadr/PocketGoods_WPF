@@ -104,7 +104,7 @@ public partial class Layout : UserControl
         LogoClick?.Invoke(this, e);
     }
 
-    private void OnWishlistClick(object sender, EventArgs e)
+    private void OnWishlistManagerClick(object sender, EventArgs e)
     {
         WishlistManagerClick?.Invoke(this, e);
     }

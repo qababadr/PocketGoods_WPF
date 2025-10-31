@@ -20,8 +20,11 @@ public class DialogController : INotifyPropertyChanged
             closingAction
         );
 
-    public static void Close(object? dialogHostId = null)
-        => DialogHost.Close(dialogHostId);
+    public static void TryClose(object? dialogHostId = null)
+    {
+        try { DialogHost.Close(dialogHostId); }
+        catch { }
+    }
 
     public static async Task<object?> ShowDialog(
         object? content,

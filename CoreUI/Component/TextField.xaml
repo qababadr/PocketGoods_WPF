@@ -157,7 +157,10 @@
 
                                     <ScrollViewer
                                         Margin="4,6,4,6"
-                                        SnapsToDevicePixels="True">
+                                        SnapsToDevicePixels="True"
+                                        MaxHeight="{Binding 
+                                        AutoCompleteMaxHeight, 
+                                        RelativeSource={RelativeSource AncestorType=UserControl}}">
 
                                         <ItemsPresenter
                                             KeyboardNavigation.DirectionalNavigation="Contained"/>
@@ -223,7 +226,7 @@
                     <Grid>
 
                         <Label
-                            Padding="0,4"
+                            Padding="0.4"
                             Name="TextLabel"
                             Margin="4,0,0,8"
                             HorizontalAlignment="Left"

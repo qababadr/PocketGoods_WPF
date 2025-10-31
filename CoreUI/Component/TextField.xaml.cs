@@ -374,6 +374,18 @@ public partial class TextField : UserControl
             new PropertyMetadata(true)
         );
 
+    public double AutoCompleteMaxHeight
+    {
+        get { return (double)GetValue(AutoCompleteMaxHeightProperty); }
+        set { SetValue(AutoCompleteMaxHeightProperty, value); }
+    }
+
+    // Using a DependencyProperty as the backing store for AutoCompleteMaxHeight.  This enables animation, styling, binding, etc...
+    public static readonly DependencyProperty AutoCompleteMaxHeightProperty =
+        DependencyProperty.Register("AutoCompleteMaxHeight", typeof(double), typeof(TextField), new PropertyMetadata(400d));
+
+
+
     public event EventHandler<bool>? HasFocusChanged;
     public event EventHandler<object>? SuggestedItemSelected;
 
@@ -527,6 +539,8 @@ public partial class TextField : UserControl
             HasFocusChanged?.Invoke(this, true);
 
             AnimateLabelUp();
+
+            UpdateDropdown();
         };
     }
 

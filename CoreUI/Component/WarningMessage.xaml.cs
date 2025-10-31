@@ -85,6 +85,20 @@ public partial class WarningMessage : UserControl
         new PropertyMetadata(false, OnIsVisibleChanged)
     );
 
+
+
+    public int DelayAperture
+    {
+        get { return (int)GetValue(DelayApertureProperty); }
+        set { SetValue(DelayApertureProperty, value); }
+    }
+
+    // Using a DependencyProperty as the backing store for DelayAperture.  This enables animation, styling, binding, etc...
+    public static readonly DependencyProperty DelayApertureProperty =
+        DependencyProperty.Register("DelayAperture", typeof(int), typeof(WarningMessage), new PropertyMetadata(0));
+
+
+
     public WarningMessage()
     {
         InitializeComponent();
@@ -105,7 +119,7 @@ public partial class WarningMessage : UserControl
         }
     }
 
-    private void Animate()
+    private async void Animate()
     {
         if (AnimatedScaleTransform == null)
             return;
@@ -113,13 +127,16 @@ public partial class WarningMessage : UserControl
         var show = IsVisible;
 
         if (show)
+        {
+            await Task.Delay(DelayAperture);
             Root.Visibility = Visibility.Visible;
+        }
 
         var animation = new DoubleAnimation
         {
             To = show ? 1 : 0,
             Duration = TimeSpan.FromSeconds(0.3),
-            FillBehavior = FillBehavior.HoldEnd
+            FillBehavior = FillBehavior.HoldEnd,
         };
 
         animation.Completed += (_, _) =>

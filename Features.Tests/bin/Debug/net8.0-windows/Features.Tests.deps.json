@@ -13,6 +13,7 @@
           "Microsoft.EntityFrameworkCore": "9.0.10",
           "Microsoft.EntityFrameworkCore.InMemory": "9.0.10",
           "Microsoft.NET.Test.Sdk": "17.8.0",
+          "PocketGoods": "1.0.0",
           "ProductFeature": "1.0.0",
           "SettingsFeature": "1.0.0",
           "WishlistFeature": "1.0.0",
@@ -1658,6 +1659,23 @@
           }
         }
       },
+      "PocketGoods/1.0.0": {
+        "dependencies": {
+          "AuthenticationFeature": "1.0.0",
+          "Core": "1.0.0",
+          "CoreUI": "1.0.0",
+          "DotNetProjects.SVGImage": "5.2.12",
+          "ProductFeature": "1.0.0",
+          "SettingsFeature": "1.0.0",
+          "WishlistFeature": "1.0.0"
+        },
+        "runtime": {
+          "PocketGoods.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
       "ProductFeature/1.0.0": {
         "dependencies": {
           "Core": "1.0.0",
@@ -2667,6 +2685,11 @@
       "sha512": ""
     },
     "CoreUI/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PocketGoods/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

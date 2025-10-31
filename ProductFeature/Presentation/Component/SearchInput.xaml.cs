@@ -85,6 +85,17 @@ public partial class SearchInput : UserControl
             new PropertyMetadata()
         );
 
+    public double AutoCompleteMaxHeight
+    {
+        get { return (double)GetValue(AutoCompleteMaxHeightProperty); }
+        set { SetValue(AutoCompleteMaxHeightProperty, value); }
+    }
+
+    // Using a DependencyProperty as the backing store for AutoCompleteMaxHeight.  This enables animation, styling, binding, etc...
+    public static readonly DependencyProperty AutoCompleteMaxHeightProperty =
+        DependencyProperty.Register("AutoCompleteMaxHeight", typeof(double), typeof(SearchInput), new PropertyMetadata(400d));
+
+
 
     public event EventHandler<string>? Search;
 

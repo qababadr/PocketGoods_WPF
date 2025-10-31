@@ -74,7 +74,7 @@ namespace PocketGoods.SplashScreen {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/PocketGoods;component/splashscreen/splashscreenwindow.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/PocketGoods;V1.0.0.0;component/splashscreen/splashscreenwindow.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\SplashScreen\SplashScreenWindow.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

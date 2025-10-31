@@ -114,6 +114,22 @@ public static class ThemeSwitcher
         .TryFindResource(key)
         ?? (defaultBrush ?? Brushes.Transparent);
 
+    public static Color GetColorFromTheme(
+        string key,
+        Color? defaultColor = null
+    )
+    {
+        var resource = Application.Current.TryFindResource(key);
+
+        if (resource is Color color)
+            return color;
+
+        if (resource is SolidColorBrush brush)
+            return brush.Color;
+
+        return defaultColor ?? Colors.Transparent;
+    }
+
     public static Color GetThemeBackgroundColor()
     {
         if (Application.Current.Resources["MaterialDesign.Background"] is SolidColorBrush bgBrush)

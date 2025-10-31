@@ -44,6 +44,9 @@ public partial class LoginFormViewModel(
     public Action<User>? OnLoggedIn;
     public Action<Exception?>? OnLoginError;
 
+    private bool authSuccessTrigeredFlag = false;
+    private bool authErrorTrigeredFlag = false;
+
     public void OnEvent(LoginFormEvent e)
     {
         switch (e)
@@ -97,17 +100,26 @@ public partial class LoginFormViewModel(
 
                                     User? user = resource.Data;
 
-                                    if (user != null)
+                                    if (user != null && !authSuccessTrigeredFlag)
+                                    {
                                         OnLoggedIn?.Invoke(user);
+                                        authSuccessTrigeredFlag = true;
+                                    }
 
                                     OnEvent(new ResetTextFields());
                                     break;
 
                                 case Resource<User?>.Error:
                                     State = State with { IsLoading = false, AlertVisible = true };
-                                    OnLoginError?.Invoke(
-                                        new Exception(StringResource.TxtWrongLoginCredentials)
-                                    );
+
+                                    if (!authErrorTrigeredFlag)
+                                    {
+                                        OnLoginError?.Invoke(
+                                            new Exception(StringResource.TxtWrongLoginCredentials)
+                                        );
+                                        authErrorTrigeredFlag = true;
+                                    }
+
                                     break;
 
                                 default:

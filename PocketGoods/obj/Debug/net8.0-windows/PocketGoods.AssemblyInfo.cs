@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PocketGoods")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+11276d7ffe66a4fe1cdef9fdd3578da8c577395b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1f68565a429e99be703de4b7993afe39457f23aa")]
 [assembly: System.Reflection.AssemblyProductAttribute("PocketGoods")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PocketGoods")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -6,25 +6,18 @@ using System.Windows.Data;
 
 namespace ProductFeature.Util.Converter;
 
-public class EmptySearchResultToVisibilityConverter : IMultiValueConverter
+public class EmptySearchResultToVisibilityConverter : IValueConverter
 {
-    public object Convert(object[] values, Type targetType, object parameter, CultureInfo culture)
+    public object Convert(object value, Type targetType, object parameter, CultureInfo culture)
     {
-        if (values == null || values.Length != 2)
+        if (value is not ObservableCollection<ProductPreview> collection)
             return Visibility.Collapsed;
 
-        if (values[0] is not bool isPageLoading)
-            return Visibility.Collapsed;
-
-        if (values[1] is not ObservableCollection<ProductPreview> products || products == null)
-            return Visibility.Collapsed;
-
-        return (!isPageLoading && products.Count == 0)
-            ? Visibility.Visible
-            : Visibility.Collapsed;
+        return collection.Count == 0 ? Visibility.Visible : Visibility.Collapsed;
     }
 
-    public object[] ConvertBack(object value, Type[] targetTypes, object parameter, CultureInfo culture)
-        => throw new NotImplementedException();
+    public object ConvertBack(object value, Type targetType, object parameter, CultureInfo culture)
+    {
+        throw new NotImplementedException();
+    }
 }
-

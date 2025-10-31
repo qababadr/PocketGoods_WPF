@@ -40,6 +40,7 @@ public class UIConstants
     public const string AIRegisterFormRegisterButton = "AIRegisterFormRegisterButton";
     public const string AIWishlistManagerMenuItem = "AIWishlistManagerMenuItem";
     public const string AIThemeToggle = "AIThemeToggle";
+    public const string AILogoutMenuItem = "AILogoutMenuItem";
     public const string AIDialogConfirmButton = "AIDialogConfirmButton";
     public const string AIWishlistItemDeleteButton = "wishlist_item_delete_button_{0}";
 }

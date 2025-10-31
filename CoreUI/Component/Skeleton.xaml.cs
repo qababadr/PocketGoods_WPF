@@ -1,4 +1,5 @@
-﻿using System.Windows;
+﻿using CoreUI.Theme;
+using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Media;
 using System.Windows.Media.Animation;
@@ -79,10 +80,13 @@ public partial class Skeleton : UserControl
     {
         InitializeComponent();
         Loaded += OnLoaded;
+        ThemeSwitcher.ThemeChanged += OnThemeChanged;
     }
 
     private void OnLoaded(object sender, RoutedEventArgs e)
     {
+        ApplyColors();
+
         if (TryFindResource("SkeletonAnimation") is DoubleAnimation animation)
         {
             animation.Duration = AnimationDuration;
@@ -100,5 +104,20 @@ public partial class Skeleton : UserControl
                 }
             }
         }
+    }
+
+    private void ApplyColors()
+    {
+        ColorStart = ThemeSwitcher.GetColorFromTheme("ColorStart", Colors.LightGray);
+        ColorMiddle = ThemeSwitcher.GetColorFromTheme("ColorMiddle", Colors.LightGray);
+        ColorEnd = ThemeSwitcher.GetColorFromTheme("ColorEnd", Colors.LightGray);
+    }
+
+    private void OnThemeChanged(object? sender, ThemeDictionary e)
+    {
+        Dispatcher.Invoke(() =>
+        {
+            ApplyColors();
+        });
     }
 }

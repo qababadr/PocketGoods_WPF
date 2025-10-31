@@ -226,7 +226,7 @@ public class ProductViewModelTest : IntegrationTest
 
                 if (!state.IsPageLoading)
                 {
-                    if (state.Products.Count > 0)
+                    if (state.SearchResult.Count > 0)
                         tcs.TrySetResult(state);
                 }
             }
@@ -245,9 +245,9 @@ public class ProductViewModelTest : IntegrationTest
 
         ProductState? finalState = await tcs.Task;
 
-        finalState.Products.Should().NotBeNull();
-        finalState.Products.Should().NotBeEmpty("Expected at least one product");
-        finalState.Products.Should().BeEquivalentTo(correctProducts);
+        finalState.SearchResult.Should().NotBeNull();
+        finalState.SearchResult.Should().NotBeEmpty("Expected at least one product");
+        finalState.SearchResult.Should().BeEquivalentTo(correctProducts);
     }
 
     [Fact]
@@ -266,7 +266,7 @@ public class ProductViewModelTest : IntegrationTest
 
                 if (!state.IsPageLoading)
                 {
-                    if (state.Products.Count == 0)
+                    if (state.SearchResult.Count == 0)
                         tcs.TrySetResult(state);
                 }
             }
@@ -285,7 +285,7 @@ public class ProductViewModelTest : IntegrationTest
 
         ProductState? finalState = await tcs.Task;
 
-        finalState.Products.Should().NotBeNull();
-        finalState.Products.Should().BeEmpty();
+        finalState.SearchResult.Should().NotBeNull();
+        finalState.SearchResult.Should().BeEmpty();
     }
 }

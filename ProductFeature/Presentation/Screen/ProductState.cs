@@ -6,6 +6,7 @@ namespace ProductFeature.Presentation.Screen;
 public record ProductState
 {
     public ObservableCollection<ProductPreview> Products { get; init; } = [];
+    public ObservableCollection<ProductPreview> SearchResult { get; init; } = [];
     public int LastPage { get; init; } = 1;
     public bool IsPageLoading { get; init; } = false;
     public int CurrentPage { get; init; } = 1;

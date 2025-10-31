@@ -152,6 +152,7 @@
                 <Separator />
 
                 <MenuItem
+                    AutomationProperties.AutomationId="{x:Static AID:UIConstants.AILogoutMenuItem}"
                     Margin="0,10,0,10"
                     Command="{Binding LogoutCommand}"
                     Header="{x:Static Strings:StringResource.LblLogout}">

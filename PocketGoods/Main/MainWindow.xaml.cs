@@ -148,7 +148,8 @@ public partial class MainWindow : Window
 
     public void NavigateToWishlistManagerScreen(bool isUnAuthenticated)
     {
-        if (_wishlistManagerViewModel == null || MainLayout.NavigationService == null)
+        if (_wishlistManagerViewModel == null
+            || MainLayout.NavigationService == null)
             return;
 
         if (isUnAuthenticated)
@@ -158,7 +159,7 @@ public partial class MainWindow : Window
         {
             _wishlistManagerViewModel.OnWishlistItemDeleteSuccess += (_) =>
             {
-                DialogController.Close(UIConstants.AppDialogHost);
+                DialogController.TryClose(UIConstants.AppDialogHost);
 
                 _snackbarController?.TryShowSnackbar(
                     SnackbarSeverity.Success,
@@ -237,13 +238,13 @@ public partial class MainWindow : Window
         if (navigationData.NavigationService == null || _productViewModel == null)
             return;
 
-        ProductSearchResultScreen screen = new(navigationData.Data)
+        ProductSearchResultScreen screen = new()
         {
             DataContext = _productViewModel,
             PaginationTriggerCommand = _productViewModel.NextCommand
         };
 
-        screen.Mounted += (_, productId) =>
+        screen.Loaded += (_, _) =>
         {
             _productViewModel.OnEvent(
                 new SetCurrentBreadcrumbNavigation(StringResource.LblSearch)
@@ -258,6 +259,14 @@ public partial class MainWindow : Window
         };
 
         screen.LearnMoreClick += OnLearnMoreClick;
+
+        BindingMaker.Bind(
+            target: screen,
+            targetProp: ProductSearchResultScreen.StateProperty,
+            source: _productViewModel,
+            sourcePropName: nameof(_productViewModel.State),
+            mode: BindingMode.OneWay
+        );
 
         _mainViewModel?.OnEvent(
             new OnSetCurrentDestination(new ProductSearchResultScreenDestination())
@@ -359,7 +368,7 @@ public partial class MainWindow : Window
 
         confirmDialog.CloseDialogClick += (_, _) =>
         {
-            DialogController.Close(UIConstants.AppDialogHost);
+            DialogController.TryClose(UIConstants.AppDialogHost);
         };
 
         await DialogController

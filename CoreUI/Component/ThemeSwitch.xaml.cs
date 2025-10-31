@@ -1,8 +1,10 @@
 ﻿using CoreUI.Local;
+using CoreUI.Theme;
 using System.Windows;
 using System.Windows.Automation;
 using System.Windows.Controls;
 using System.Windows.Input;
+using System.Windows.Media;
 
 namespace CoreUI.Component;
 
@@ -55,6 +57,31 @@ public partial class ThemeSwitch : UserControl
     public ThemeSwitch()
     {
         InitializeComponent();
+        Loaded += OnLoaded;
+        ThemeSwitcher.ThemeChanged += OnThemeChanged;
+    }
+
+    private void OnThemeChanged(object? sender, ThemeDictionary e)
+    {
+        Dispatcher.Invoke(ApplyBackgroundColor);
+    }
+
+    private void OnLoaded(object sender, RoutedEventArgs e)
+    {
+        ApplyBackgroundColor();
+    }
+
+    private void ApplyBackgroundColor()
+    {
+        if (PART_ToggleButton.Template.FindName("Track", PART_ToggleButton)
+            is Border trackBorder)
+        {
+            trackBorder.Background
+                = ThemeSwitcher.GetBrushFromTheme(
+                    "MaterialDesign.Brush.Surface",
+                    defaultBrush: Brushes.White
+                );
+        }
     }
 
     public override void OnApplyTemplate()

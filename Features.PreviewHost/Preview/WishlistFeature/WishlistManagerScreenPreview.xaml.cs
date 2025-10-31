@@ -30,7 +30,7 @@ public partial class WishlistManagerScreenPreview : Window
 
         _viewModel.OnWishlistItemDeleteSuccess += (string _) =>
         {
-            DialogController.Close(UIConstants.AppDialogHost);
+            DialogController.TryClose(UIConstants.AppDialogHost);
 
             ShowSnackbar(
                 SnackbarSeverity.Success,
@@ -106,7 +106,7 @@ public partial class WishlistManagerScreenPreview : Window
 
         confirmDialog.CloseDialogClick += (s, e) =>
         {
-            DialogController.Close(UIConstants.AppDialogHost);
+            DialogController.TryClose(UIConstants.AppDialogHost);
         };
 
         await DialogController.ShowDialog(

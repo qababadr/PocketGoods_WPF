@@ -75,20 +75,20 @@ public partial class PreviewViewModel : ObservableValidator
         {
             IsPageLoading = true,
             NavigationItems = ["Home", "Search"],
-            Products = []
+            SearchResult = []
         };
+        var products = MockData
+            .SearchPaginationResponse(SearchQuery)
+            .Data
+            .Select((item) => item.ToProductPreview())
+            .ToList();
         _ = Task.Run(async () =>
         {
-            var products = MockData
-                .SearchPaginationResponse(SearchQuery)
-                .Data.Select((item) => item.ToProductPreview())
-                .ToList();
-
             await Task.Delay(2000);
 
             PState = PState with
             {
-                Products = [.. products],
+                SearchResult = [.. products],
                 IsPageLoading = false
             };
 
