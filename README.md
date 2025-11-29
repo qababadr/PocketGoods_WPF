@@ -1,7 +1,7 @@
 # PocketGoods (Windows - WPF/C#)
 
 PocketGoods is a Windows application built with **C#** and **WPF**, designed as the native Windows version of PocketGoods.  
-The project follows a modular architecture with **Core**, **CoreUI**, **ProductFeature**, **AuthenticationFeature**, **WishlistFeature** modules and **SettingsFeature** modules, focusing on scalability, maintainability, and modern best practices.
+The project follows a modular architecture with **Core**, **CoreUI**, **ProductFeature**, **AuthenticationFeature**, **WishlistFeature** , **SettingsFeature** modules, focusing on scalability, maintainability, and modern best practices.
 
 ---
 
