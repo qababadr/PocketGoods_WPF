@@ -7,7 +7,7 @@ The project follows a modular architecture with **Core**, **CoreUI**, **ProductF
 
 ## 🚀 Tech Stack
 - **Language:** C#  
-- **UI Framework:** WPF
+- **UI Framework:** WPF/MaterialDesignInXamlToolkit
 - **Dependency Injection:** Microsoft.Extensions.DependencyInjection
 - **Networking:** System.Net.Http  
 - **State Management:** CommunityToolkit.Mvvm  
